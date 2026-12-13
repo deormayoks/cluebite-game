@@ -1,0 +1,2375 @@
+[
+{
+"id": "inventions",
+"title": "Inventions That Changed the World",
+"pillar": "History, Science & Life",
+"ageTag": "All Ages",
+"icon": "bulb",
+"cards": [
+{
+"id": "in-1",
+"clues": [
+"Around 1440 in Mainz, Germany, Johannes Gutenberg combined movable metal type with a wine-press mechanism.",
+"My first major European production was a 42-line Latin Bible.",
+"I sparked a mass communication revolution by making books affordable."
+],
+"options": ["The Typewriter", "The Printing Press", "The Telegraph", "The Paper Mill"],
+"answerIndex": 1,
+"funFact": "Within 50 years of Gutenberg's press, over 20 million books had been printed across Europe—more than scribes had copied in the previous 1,000 years."
+},
+{
+"id": "in-2",
+"clues": [
+"On December 17, 1903, brothers Orville and Wilbur tested me on the windy dunes of Kitty Hawk, North Carolina.",
+"My first successful powered flight lasted just 12 seconds and covered 120 feet.",
+"I am the heavier-than-air flying machine."
+],
+"options": ["The Hot Air Balloon", "The Airplane", "The Helicopter", "The Zeppelin"],
+"answerIndex": 1,
+"funFact": "The Wright brothers funded their aviation experiments using profits from their bicycle repair and manufacturing shop in Dayton, Ohio."
+},
+{
+"id": "in-3",
+"clues": [
+"British computer scientist Tim Berners-Lee invented me at CERN in 1989 to help physicists share data.",
+"I rely on HTTP, HTML, and URLs to link hypertext documents across the globe.",
+"I am the system of websites you browse every day."
+],
+"options": ["The World Wide Web", "Bluetooth", "Wi-Fi", "Email"],
+"answerIndex": 0,
+"funFact": "Tim Berners-Lee made the World Wide Web royalty-free in 1993 so anyone in the world could build upon it."
+},
+{
+"id": "in-4",
+"clues": [
+"On March 10, 1876, Scottish-born inventor Alexander Graham Bell transmitted the first words over me.",
+"His famous first message to his assistant was: 'Mr. Watson, come here, I want to see you.'",
+"I am the device that carries human voices across wires."
+],
+"options": ["The Radio", "The Telephone", "The Phonograph", "The Telegraph"],
+"answerIndex": 1,
+"funFact": "When Alexander Graham Bell died in 1922, every telephone in North America was silenced for one minute in his honor."
+},
+{
+"id": "in-5",
+"clues": [
+"Early Mesopotamians used me around 3500 BC for pottery shaping before attaching me to chariots.",
+"Paired with an axle, I drastically reduced friction for transporting heavy loads.",
+"I am the circular invention foundational to almost all land vehicles."
+],
+"options": ["The Compass", "The Wheel", "The Pulley", "The Plow"],
+"answerIndex": 1,
+"funFact": "Ironically, the wheel was invented for making pottery roughly 300 years before anyone thought to put it on a cart!"
+},
+{
+"id": "in-6",
+"clues": [
+"In 1928, Scottish scientist Alexander Fleming noticed a blue-green mold killing bacteria on a messy petri dish.",
+"My discovery turned once-fatal bacterial infections like pneumonia and strep into treatable conditions.",
+"I am the world's first mass-produced antibiotic."
+],
+"options": ["Aspirin", "Penicillin", "Insulin", "The Polio Vaccine"],
+"answerIndex": 1,
+"funFact": "Fleming originally called his accidental discovery 'mold juice' before naming it penicillin after the Penicillium fungus."
+},
+{
+"id": "in-7",
+"clues": [
+"Inventors like Joseph Swan and Thomas Edison competed in the late 1870s to make me practical for homes.",
+"Edison tested over 6,000 plant fibers—including carbonized bamboo—to find a long-lasting filament.",
+"I replaced gas lamps and candles by turning electricity into indoor light."
+],
+"options": ["The Incandescent Lightbulb", "The Battery", "The Solar Panel", "The Television"],
+"answerIndex": 0,
+"funFact": "A hand-blown lightbulb in a Livermore, California fire station—known as the Centennial Light—has been burning almost continuously since 1901."
+},
+{
+"id": "in-8",
+"clues": [
+"Invented during China's Han Dynasty using magnetized lodestone.",
+"My needle always aligns with Earth's magnetic field, pointing north-south.",
+"I enabled sailors to navigate open oceans even on cloudy nights."
+],
+"options": ["The Astrolabe", "The Magnetic Compass", "The Sextant", "The Sundial"],
+"answerIndex": 1,
+"funFact": "Early Chinese compasses were actually used for fortune-telling and Feng Shui alignment before being adopted for sea navigation."
+},
+{
+"id": "in-9",
+"clues": [
+"In 1796, English doctor Edward Jenner tested me using cowpox material to protect against a deadly disease.",
+"My name comes from 'vacca', the Latin word for cow.",
+"I train the human immune system to fight off infectious viruses."
+],
+"options": ["The X-Ray", "The Vaccine", "The Stethoscope", "Anesthesia"],
+"answerIndex": 1,
+"funFact": "Thanks to global vaccination campaigns, smallpox became the first human disease to be completely eradicated in 1980."
+},
+{
+"id": "in-10",
+"clues": [
+"German physicist Wilhelm Röntgen accidentally discovered me in 1895 while experimenting with cathode rays.",
+"The very first image he captured showed the bones of his wife's hand and her wedding ring.",
+"Doctors use my invisible electromagnetic waves to see broken bones inside the body."
+],
+"options": ["Ultrasound", "The X-Ray", "MRI Scanner", "Microscope"],
+"answerIndex": 1,
+"funFact": "Röntgen named them 'X-rays' using the mathematical symbol 'X' for an unknown quantity—and refused to patent his discovery so medicine could use it freely."
+},
+{
+"id": "in-11",
+"clues": [
+"Scottish engineer James Watt dramatically improved my efficiency in the 1760s by adding a separate condenser.",
+"I powered factories, locomotives, and paddleboats during the Industrial Revolution.",
+"I convert heat from boiling water into mechanical motion."
+],
+"options": ["The Internal Combustion Engine", "The Steam Engine", "The Windmill", "The Electric Motor"],
+"answerIndex": 1,
+"funFact": "James Watt coined the unit 'horsepower' to help customers compare the output of his steam engines to draft horses."
+},
+{
+"id": "in-12",
+"clues": [
+"Dutch spectacle makers Hans and Zacharias Janssen created early versions of me around 1590.",
+"Antonie van Leeuwenhoek used me to discover 'animalcules'—bacteria and single-celled organisms—in pond water.",
+"Scientists use me to magnify objects invisible to the naked eye."
+],
+"options": ["The Telescope", "The Microscope", "Binoculars", "The Periscope"],
+"answerIndex": 1,
+"funFact": "Van Leeuwenhoek's single-lens microscopes were smaller than a postage stamp yet could magnify over 200 times!"
+},
+{
+"id": "in-13",
+"clues": [
+"In 1800, Italian physicist Alessandro Volta stacked alternating discs of zinc and copper separated by brine-soaked cloth.",
+"My invention provided the first continuous, reliable flow of electric current.",
+"You put portable versions of me inside flashlights, remotes, and toys."
+],
+"options": ["The Generator", "The Electric Battery", "The Capacitor", "The Transformer"],
+"answerIndex": 1,
+"funFact": "The electrical unit 'Volt' is named after Alessandro Volta in honor of his Voltaic Pile."
+},
+{
+"id": "in-14",
+"clues": [
+"French physician René Laennec invented me in 1816 because he felt awkward pressing his ear directly against a female patient's chest.",
+"His first prototype was simply a rolled-up tube of paper, later carved from wood.",
+"Doctors wear me around their necks to listen to heartbeats and lungs."
+],
+"options": ["The Otoscope", "The Stethoscope", "The Thermometer", "The Syringe"],
+"answerIndex": 1,
+"funFact": "The word 'stethoscope' comes from the Greek words for 'chest' (stethos) and 'to look at' (skopos)."
+},
+{
+"id": "in-15",
+"clues": [
+"Around 105 AD during China's Han Dynasty, court official Cai Lun standardized my production using tree bark, hemp, and rags.",
+"I replaced heavy bamboo strips and expensive silk scrolls for writing.",
+"Books, notebooks, and newspapers are printed on sheets of me."
+],
+"options": ["Papyrus", "Paper", "Parchment", "Cardboard"],
+"answerIndex": 1,
+"funFact": "The English word 'paper' derives from 'papyrus', the Egyptian reed material used earlier in the Mediterranean."
+},
+{
+"id": "in-16",
+"clues": [
+"In 1886, German engineer Karl Benz patented the Motorwagen, widely considered the first modern version of me.",
+"Henry Ford later made me affordable for everyday families using moving assembly lines.",
+"I am a four-wheeled motor vehicle driven on roads."
+],
+"options": ["The Motorcycle", "The Automobile (Car)", "The Train", "The Tractor"],
+"answerIndex": 1,
+"funFact": "Karl Benz's wife, Bertha Benz, took the first long-distance road trip in 1888 without telling him—buying fuel at pharmacies along the way!"
+},
+{
+"id": "in-17",
+"clues": [
+"In 1867, Swedish chemist Alfred Nobel stabilized nitroglycerin using diatomaceous earth so it wouldn't explode accidentally.",
+"Intended for mining and tunnel construction, my military use deeply troubled my inventor.",
+"Profits from my patent funded the famous Nobel Prizes."
+],
+"options": ["Gunpowder", "Dynamite", "TNT", "C-4"],
+"answerIndex": 1,
+"funFact": "Alfred Nobel created the Nobel Prizes after a French newspaper mistakenly published his obituary calling him 'The Merchant of Death'."
+},
+{
+"id": "in-18",
+"clues": [
+"In 1826, French inventor Nicéphore Niépce captured the earliest surviving example of me—a view from his window that took 8 hours of exposure.",
+"George Eastman later popularized handheld Kodak versions with the slogan 'You press the button, we do the rest.'",
+"I capture still images using light."
+],
+"options": ["The Movie Projector", "The Camera", "The Scanner", "The Photocopier"],
+"answerIndex": 1,
+"funFact": "The word 'camera' comes from the Latin 'camera obscura', which literally means 'dark chamber'."
+},
+{
+"id": "in-19",
+"clues": [
+"Invented in 1947 at Bell Labs by John Bardeen, Walter Brattain, and William Shockley.",
+"I replaced bulky, fragile vacuum tubes by acting as a tiny microscopic electronic switch.",
+"Modern computer chips contain billions of me."
+],
+"options": ["The Resistor", "The Transistor", "The Diode", "The Vacuum Tube"],
+"answerIndex": 1,
+"funFact": "The transistor is widely considered the single most important invention of the 20th century, powering every smartphone and computer."
+},
+{
+"id": "in-20",
+"clues": [
+"In 1901, Italian inventor Guglielmo Marconi transmitted the first wireless signal across the Atlantic Ocean.",
+"Before television became widespread, families gathered around me in living rooms to hear news, music, and dramas.",
+"I broadcast audio using electromagnetic waves."
+],
+"options": ["The Walkie-Talkie", "The Radio", "The Phonograph", "The Radar"],
+"answerIndex": 1,
+"funFact": "Early radio technology saved over 700 lives during the sinking of the RMS Titanic in 1912 by transmitting distress signals."
+},
+{
+"id": "in-21",
+"clues": [
+"In 1844, Samuel Morse sent the famous message 'What hath God wrought?' between Washington, D.C., and Baltimore.",
+"I transmitted messages over long wires using short 'dots' and long 'dashes'.",
+"I preceded the telephone as the fastest long-distance communication tool."
+],
+"options": ["The Fax Machine", "The Telegraph", "The Typewriter", "The Pager"],
+"answerIndex": 1,
+"funFact": "In Morse code, the universal distress signal SOS (... --- ...) wasn't chosen as an acronym—it was simply easy to tap out clearly!"
+},
+{
+"id": "in-22",
+"clues": [
+"Developed in the 1970s by the U.S. Department of Defense and opened to civilians in the 1980s.",
+"I use a constellation of over 24 orbiting satellites to pinpoint your exact location on Earth.",
+"Your smartphone map app relies on me for turn-by-turn directions."
+],
+"options": ["Radar", "GPS (Global Positioning System)", "Sonar", "Bluetooth"],
+"answerIndex": 1,
+"funFact": "GPS satellites have to account for Einstein's Theory of Relativity—without relativistic time corrections, GPS locations would drift by 10 kilometers every day!"
+},
+{
+"id": "in-23",
+"clues": [
+"In 1945, Raytheon engineer Percy Spencer noticed a chocolate bar melting in his pocket while standing near an active radar magnetron.",
+"His first intentional test involved popping popcorn kernels, followed by an exploding egg!",
+"I heat food rapidly using electromagnetic radiation."
+],
+"options": ["The Toaster", "The Microwave Oven", "The Air Fryer", "The Induction Stove"],
+"answerIndex": 1,
+"funFact": "The first commercial microwave oven, the 1947 'Radarange', stood nearly 6 feet tall and weighed 750 pounds!"
+},
+{
+"id": "in-24",
+"clues": [
+"In 1941, Swiss engineer George de Mestral inspected burrs stuck to his dog's fur under a microscope.",
+"He noticed tiny hooks catching onto loops of fabric and patented his synthetic version in 1955.",
+"My name combines the French words 'velours' (velvet) and 'crochet' (hook)."
+],
+"options": ["The Zipper", "Velcro", "Duct Tape", "Super Glue"],
+"answerIndex": 1,
+"funFact": "NASA used Velcro extensively inside Apollo spacecraft to keep tools and food packets from floating away in zero gravity."
+},
+{
+"id": "in-25",
+"clues": [
+"In 1926, Scottish inventor John Logie Baird demonstrated the first working system transmitting moving silhouette images.",
+"Philo Farnsworth soon developed the all-electronic version in the United States.",
+"I brought live news, sports, and entertainment screens into living rooms worldwide."
+],
+"options": ["The Cinema", "The Television", "The Computer Monitor", "The Projector"],
+"answerIndex": 1,
+"funFact": "John Logie Baird built his very first television prototype out of a tea chest, a biscuit tin, bicycle lamp lenses, and knitting needles!"
+},
+{
+"id": "in-26",
+"clues": [
+"Scottish chemist Charles Macintosh patented a waterproof rubberized fabric in 1823.",
+"Centuries earlier, Indigenous peoples of Mesoamerica coated cloaks with natural latex tree sap.",
+"You wear me over your clothes to stay dry in a downpour."
+],
+"options": ["The Umbrella", "The Raincoat (Mackintosh)", "Wellington Boots", "The Poncho"],
+"answerIndex": 1,
+"funFact": "In Britain, a raincoat is still affectionately called a 'mac' after inventor Charles Macintosh."
+},
+{
+"id": "in-27",
+"clues": [
+"In 1852, American inventor Elisha Otis demonstrated a safety brake that stopped a platform from falling when its hoisting rope was cut.",
+"His invention made tall skyscrapers practical because people no longer had to climb dozens of flights of stairs.",
+"I carry passengers vertically between floors of a building."
+],
+"options": ["The Escalator", "The Elevator (Lift)", "The Cable Car", "The Pulley"],
+"answerIndex": 1,
+"funFact": "Before elevators were invented, the top floors of buildings were the cheapest to rent because nobody wanted to walk up all those stairs!"
+},
+{
+"id": "in-28",
+"clues": [
+"Developed in the 1990s by engineers at Ericsson, I allow devices to exchange data over short distances using UHF radio waves.",
+"I am named after a 10th-century Danish king who united Denmark and Norway.",
+"My logo combines the Nordic runes for his initials, H and B."
+],
+"options": ["Wi-Fi", "Bluetooth", "NFC", "Infrared"],
+"answerIndex": 1,
+"funFact": "King Harald 'Bluetooth' Gormsson got his nickname because he had a dead tooth that looked dark blue!"
+},
+{
+"id": "in-29",
+"clues": [
+"In 1902, engineer Willis Carrier designed a system to control humidity inside a Brooklyn printing plant.",
+"His invention cooled and dehumidified indoor air, transforming hot climates and summer movie theaters.",
+"My initials are AC."
+],
+"options": ["The Refrigerator", "Air Conditioning", "The Dehumidifier", "Central Heating"],
+"answerIndex": 1,
+"funFact": "Movie theaters were among the first public buildings to install air conditioning, which is why summer became peak blockbuster season!"
+},
+{
+"id": "in-30",
+"clues": [
+"In 1824, 15-year-old French student Louis Braille developed a tactile reading system after losing his sight in a childhood accident.",
+"Inspired by a military 'night writing' code, my characters use grids of up to six raised dots.",
+"I allow blind and visually impaired readers to read with their fingertips."
+],
+"options": ["Morse Code", "Braille", "Sign Language", "Shorthand"],
+"answerIndex": 1,
+"funFact": "Louis Braille used an awl—the exact same type of leather-working tool that had injured his eye—to punch his raised-dot alphabet!"
+}
+]
+},
+{
+"id": "scientists",
+"title": "Famous Scientists & Trailblazers",
+"pillar": "History, Science & Life",
+"ageTag": "All Ages",
+"icon": "flask",
+"cards": [
+{
+"id": "sc-1",
+"clues": [
+"While working as a patent clerk in Bern, Switzerland, I published four groundbreaking papers in 1905.",
+"I formulated the Theory of Relativity and the famous equation E = mc².",
+"I am the wild-haired theoretical physicist who won the 1921 Nobel Prize."
+],
+"options": ["Isaac Newton", "Albert Einstein", "Nikola Tesla", "Niels Bohr"],
+"answerIndex": 1,
+"funFact": "In 1952, Albert Einstein was offered the presidency of Israel, which he politely declined."
+},
+{
+"id": "sc-2",
+"clues": [
+"Born in Warsaw, Poland, I coined the term 'radioactivity' and discovered polonium and radium.",
+"I am the only person in history to win Nobel Prizes in two different scientific fields (Physics and Chemistry).",
+"My original laboratory notebooks are still radioactive and stored in lead-lined boxes."
+],
+"options": ["Rosalind Franklin", "Marie Curie", "Ada Lovelace", "Jane Goodall"],
+"answerIndex": 1,
+"funFact": "During World War I, Marie Curie equipped mobile X-ray vans—nicknamed 'Little Curies'—and drove them to the front lines to help wounded soldiers."
+},
+{
+"id": "sc-3",
+"clues": [
+"During the 1665 Great Plague, I retreated to my family farm in Woolsthorpe and developed calculus and optics.",
+"Legend says watching a falling fruit inspired my Law of Universal Gravitation.",
+"I formulated the Three Laws of Motion."
+],
+"options": ["Galileo Galilei", "Isaac Newton", "Johannes Kepler", "Michael Faraday"],
+"answerIndex": 1,
+"funFact": "Isaac Newton also invented the reflecting telescope and served as Warden of the Royal Mint in London."
+},
+{
+"id": "sc-4",
+"clues": [
+"As a NASA mathematician, I calculated the orbital trajectories for Alan Shepard and John Glenn.",
+"John Glenn refused to launch into orbit until I personally verified the electronic computer's numbers.",
+"My story was celebrated in the 2016 film 'Hidden Figures'."
+],
+"options": ["Katherine Johnson", "Sally Ride", "Mae Jemison", "Grace Hopper"],
+"answerIndex": 0,
+"funFact": "Katherine Johnson graduated high school at age 14 and college at 18, later receiving the Presidential Medal of Freedom at age 97."
+},
+{
+"id": "sc-5",
+"clues": [
+"I championed Alternating Current (AC) electrical systems and wireless energy transmission.",
+"I invented the induction motor and a high-voltage resonant transformer coil named after me.",
+"I am the Serbian-American futurist inventor who rivaled Thomas Edison."
+],
+"options": ["Nikola Tesla", "Guglielmo Marconi", "George Westinghouse", "Alessandro Volta"],
+"answerIndex": 0,
+"funFact": "Nikola Tesla spoke eight languages and possessed a photographic memory capable of visualizing complete machines in his mind before building them."
+},
+{
+"id": "sc-6",
+"clues": [
+"In 1831, I sailed aboard HMS Beagle as a naturalist, studying finches and giant tortoises on the Galápagos Islands.",
+"In 1859, I published 'On the Origin of Species'.",
+"I proposed the scientific theory of evolution by natural selection."
+],
+"options": ["Gregor Mendel", "Charles Darwin", "Louis Pasteur", "Carl Linnaeus"],
+"answerIndex": 1,
+"funFact": "Charles Darwin waited more than 20 years after his Galápagos voyage before publishing his theory of evolution."
+},
+{
+"id": "sc-7",
+"clues": [
+"I improved the telescope in 1609 and discovered Jupiter's four largest moons.",
+"My observations proved that Earth revolves around the Sun, putting me under house arrest by the Inquisition.",
+"I am the Italian astronomer known as the 'Father of Modern Observational Astronomy'."
+],
+"options": ["Nicolaus Copernicus", "Galileo Galilei", "Tycho Brahe", "Leonardo da Vinci"],
+"answerIndex": 1,
+"funFact": "In 1971, Apollo 15 astronaut David Scott dropped a hammer and a falcon feather on the Moon to prove Galileo's law of falling bodies."
+},
+{
+"id": "sc-8",
+"clues": [
+"In 1960, I traveled to Gombe Stream National Park in Tanzania with no formal university degree.",
+"I discovered that wild chimpanzees make and use tools to fish for termites.",
+"I am the world's foremost primatologist and conservationist."
+],
+"options": ["Dian Fossey", "Jane Goodall", "Rachel Carson", "Sylvia Earle"],
+"answerIndex": 1,
+"funFact": "Jane Goodall broke scientific convention by giving the chimpanzees she studied names (like David Greybeard) instead of numbers."
+},
+{
+"id": "sc-9",
+"clues": [
+"Diagnosed with ALS at age 21, I communicated using a cheek-controlled speech synthesizer.",
+"I discovered that black holes emit thermal radiation, now named after me.",
+"I wrote the global bestseller 'A Brief History of Time'."
+],
+"options": ["Carl Sagan", "Stephen Hawking", "Richard Feynman", "Neil deGrasse Tyson"],
+"answerIndex": 1,
+"funFact": "Stephen Hawking was born on January 8, 1942—the exact 300th anniversary of Galileo's death—and died on March 14 (Einstein's birthday)."
+},
+{
+"id": "sc-10",
+"clues": [
+"Daughter of poet Lord Byron, I collaborated with Charles Babbage on his mechanical Analytical Engine.",
+"In 1843, I wrote the first algorithm intended to be carried out by a machine.",
+"I am widely recognized as the world's first computer programmer."
+],
+"options": ["Ada Lovelace", "Hedy Lamarr", "Margaret Hamilton", "Alan Turing"],
+"answerIndex": 0,
+"funFact": "Ada Lovelace prophetically predicted that computers would one day compose complex music and create graphics, not just crunch numbers."
+},
+{
+"id": "sc-11",
+"clues": [
+"I proved that microorganisms cause fermentation and disease, disproving 'spontaneous generation'.",
+"I developed vaccines for rabies and anthrax, as well as a heating process to keep milk and wine safe.",
+"That heating process—pasteurization—is named after me."
+],
+"options": ["Robert Koch", "Louis Pasteur", "Joseph Lister", "Edward Jenner"],
+"answerIndex": 1,
+"funFact": "Louis Pasteur initially studied painting and drawing as a young man before dedicating his life to chemistry and microbiology."
+},
+{
+"id": "sc-12",
+"clues": [
+"During World War II at Bletchley Park, I helped crack the German Enigma cipher machine.",
+"I proposed a famous test to determine whether a machine can exhibit human-like intelligence.",
+"I am the British mathematician considered the father of theoretical computer science and AI."
+],
+"options": ["John von Neumann", "Alan Turing", "Claude Shannon", "Tim Berners-Lee"],
+"answerIndex": 1,
+"funFact": "The Turing Award—often called the 'Nobel Prize of Computing'—is named in Alan Turing's honor."
+},
+{
+"id": "sc-13",
+"clues": [
+"In 1952 at King's College London, I captured 'Photo 51' using X-ray diffraction.",
+"My crystal-clear X-ray image revealed the double-helix structure of DNA.",
+"My first name is Rosalind."
+],
+"options": ["Barbara McClintock", "Rosalind Franklin", "Dorothy Hodgkin", "Lise Meitner"],
+"answerIndex": 1,
+"funFact": "In addition to her work on DNA, Rosalind Franklin made vital discoveries about the molecular structures of coal and viruses."
+},
+{
+"id": "sc-14",
+"clues": [
+"Working as an Augustinian friar in Brno, I bred over 28,000 pea plants in my monastery garden.",
+"I discovered dominant and recessive traits, laying the foundation for modern genetics.",
+"My surname is Mendel."
+],
+"options": ["Gregor Mendel", "Charles Darwin", "Thomas Hunt Morgan", "Francis Crick"],
+"answerIndex": 0,
+"funFact": "Gregor Mendel's 1866 paper on pea plant inheritance was largely ignored for 34 years until three botanists independently rediscovered his work in 1900."
+},
+{
+"id": "sc-15",
+"clues": [
+"In 1869, I organized the 63 known chemical elements by atomic weight into rows and columns.",
+"I boldly left blank spaces in my chart and accurately predicted the properties of undiscovered elements like gallium and germanium.",
+"I am the Russian chemist who created the Periodic Table."
+],
+"options": ["Dmitri Mendeleev", "Antoine Lavoisier", "Robert Boyle", "Linus Pauling"],
+"answerIndex": 0,
+"funFact": "Element 101, Mendelevium (Md), is named in Dmitri Mendeleev's honor."
+},
+{
+"id": "sc-16",
+"clues": [
+"Born into slavery in Missouri, I became a renowned agricultural scientist at Tuskegee Institute.",
+"To help Southern farmers restore nitrogen-depleted soil, I promoted crop rotation with peanuts and sweet potatoes.",
+"I developed hundreds of practical uses for peanuts, though contrary to myth I did NOT invent peanut butter!"
+],
+"options": ["George Washington Carver", "Booker T. Washington", "Percy Julian", "Garrett Morgan"],
+"answerIndex": 0,
+"funFact": "George Washington Carver was nicknamed the 'Plant Doctor' as a child because neighbors brought him sick houseplants to nurse back to health."
+},
+{
+"id": "sc-17",
+"clues": [
+"Born in Lismore Castle, County Waterford, Ireland, I was a 17th-century natural philosopher.",
+"I formulated a foundational gas law stating that pressure and volume are inversely proportional at constant temperature.",
+"I am widely regarded as the first modern chemist."
+],
+"options": ["Robert Boyle", "Ernest Rutherford", "William Rowan Hamilton", "John Tyndall"],
+"answerIndex": 0,
+"funFact": "Robert Boyle's 1661 book 'The Sceptical Chymist' marked the transition from medieval alchemy to modern chemistry."
+},
+{
+"id": "sc-18",
+"clues": [
+"In 1543, on my deathbed, I published 'On the Revolutions of the Heavenly Spheres'.",
+"I challenged 1,400 years of Ptolemaic astronomy by placing the Sun—not Earth—at the center of our universe.",
+"I was a Renaissance mathematician and astronomer from Poland."
+],
+"options": ["Johannes Kepler", "Nicolaus Copernicus", "Tycho Brahe", "Giordano Bruno"],
+"answerIndex": 1,
+"funFact": "Copernicus also worked as a physician, church canon, and economist who formulated an early version of Gresham's Law."
+},
+{
+"id": "sc-19",
+"clues": [
+"I was an English chemist and physicist with little formal schooling who began as a bookbinder's apprentice.",
+"In 1831, I discovered electromagnetic induction, paving the way for electric generators and transformers.",
+"The unit of electrical capacitance—the farad—and a protective 'cage' are named after me."
+],
+"options": ["James Clerk Maxwell", "Michael Faraday", "André-Marie Ampère", "Georg Ohm"],
+"answerIndex": 1,
+"funFact": "Albert Einstein kept framed portraits of Isaac Newton, James Clerk Maxwell, and Michael Faraday on his study wall."
+},
+{
+"id": "sc-20",
+"clues": [
+"Born in New Zealand, I am known as the 'Father of Nuclear Physics'.",
+"Through my famous gold-foil experiment, I discovered that atoms have a tiny, dense positively charged nucleus.",
+"I also discovered alpha and beta radiation and split the atom in 1917."
+],
+"options": ["Niels Bohr", "Ernest Rutherford", "J.J. Thomson", "Enrico Fermi"],
+"answerIndex": 1,
+"funFact": "Surprisingly, Ernest Rutherford won the 1908 Nobel Prize in Chemistry—not Physics!"
+},
+{
+"id": "sc-21",
+"clues": [
+"I was a U.S. Navy Rear Admiral and computer pioneer who helped develop the COBOL programming language.",
+"In 1947, my team found an actual moth trapped inside a Harvard Mark II relay, popularizing the term 'debugging'.",
+"I was nicknamed 'Amazing Grace'."
+],
+"options": ["Grace Hopper", "Margaret Hamilton", "Hedy Lamarr", "Radia Perlman"],
+"answerIndex": 0,
+"funFact": "Grace Hopper famously handed out 11.8-inch pieces of wire in lectures to visually show how far light travels in a single nanosecond!"
+},
+{
+"id": "sc-22",
+"clues": [
+"In 1962, I published 'Silent Spring', exposing the environmental harm of indiscriminate pesticide use like DDT.",
+"My book sparked the modern global environmental movement and led to the creation of the U.S. EPA.",
+"I was an American marine biologist and conservationist."
+],
+"options": ["Jane Goodall", "Rachel Carson", "Sylvia Earle", "Wangari Maathai"],
+"answerIndex": 1,
+"funFact": "Before writing Silent Spring, Rachel Carson wrote bestselling poetic books about ocean life, including 'The Sea Around Us'."
+},
+{
+"id": "sc-23",
+"clues": [
+"I was a 1940s Hollywood glamour actress who co-invented a 'frequency-hopping' radio guidance system during WWII.",
+"Designed to prevent Axis powers from jamming Allied torpedoes, my patent laid groundwork for modern Wi-Fi, GPS, and Bluetooth.",
+"My name is Hedy Lamarr."
+],
+"options": ["Hedy Lamarr", "Greta Garbo", "Marlene Dietrich", "Ingrid Bergman"],
+"answerIndex": 0,
+"funFact": "Hedy Lamarr invented her frequency-hopping technology in her spare time between filming movies in Hollywood!"
+},
+{
+"id": "sc-24",
+"clues": [
+"In 1953 at Cambridge University, Francis Crick and I built a 3D molecular model of DNA using cardboard cutouts and metal plates.",
+"We shared the 1962 Nobel Prize in Physiology or Medicine with Maurice Wilkins.",
+"My surname is Watson."
+],
+"options": ["James Watson", "Linus Pauling", "Craig Venter", "Jonas Salk"],
+"answerIndex": 0,
+"funFact": "When Watson and Crick walked into The Eagle pub in Cambridge on February 28, 1953, Crick famously announced they had 'found the secret of life'!"
+},
+{
+"id": "sc-25",
+"clues": [
+"In 1955, I developed the first safe and effective vaccine against polio.",
+"When asked on television who owned the patent to the vaccine, I replied: 'Well, the people, I would say. There is no patent. Could you patent the sun?'",
+"My name is Jonas Salk."
+],
+"options": ["Albert Sabin", "Jonas Salk", "Alexander Fleming", "Edward Jenner"],
+"answerIndex": 1,
+"funFact": "Jonas Salk tested his experimental polio vaccine on himself, his wife, and their three sons before nationwide trials began."
+},
+{
+"id": "sc-26",
+"clues": [
+"I am a Chinese pharmaceutical chemist awarded the 2015 Nobel Prize in Physiology or Medicine.",
+"Inspired by a 1,600-year-old traditional Chinese herbal text, I extracted artemisinin from sweet wormwood.",
+"My discovery has saved millions of lives from malaria worldwide."
+],
+"options": ["Tu Youyou", "Chien-Shiung Wu", "Flossie Wong-Staal", "Yuan Longping"],
+"answerIndex": 0,
+"funFact": "Tu Youyou was the first mainland Chinese scientist to win a Nobel Prize in a scientific category—and did so without a doctorate or overseas training."
+},
+{
+"id": "sc-27",
+"clues": [
+"I was an ancient Greek mathematician and inventor from Syracuse who shouted 'Eureka!' in my bath.",
+"I discovered the principle of buoyancy and designed defensive war machines and a water-lifting screw.",
+"I famously said, 'Give me a place to stand, and I shall move the Earth.'"
+],
+"options": ["Pythagoras", "Archimedes", "Euclid", "Aristotle"],
+"answerIndex": 1,
+"funFact": "Archimedes calculated a remarkably accurate approximation of pi (pi) using polygons with 96 sides."
+},
+{
+"id": "sc-28",
+"clues": [
+"I led the software engineering team at MIT that wrote the onboard flight software for NASA's Apollo Moon landings.",
+"Minutes before Apollo 11 touched down, my priority-display software prevented an overloaded computer from aborting the landing.",
+"A famous 1969 photo shows me standing beside a stack of code printouts as tall as I am."
+],
+"options": ["Margaret Hamilton", "Katherine Johnson", "Dorothy Vaughan", "Sally Ride"],
+"answerIndex": 0,
+"funFact": "Margaret Hamilton is credited with coining the modern term 'software engineering'."
+},
+{
+"id": "sc-29",
+"clues": [
+"I was a 10th-century Arab polymath born in Basra, known in Europe as 'Alhazen'.",
+"I proved that vision occurs when light bounces off objects and enters the eye, rather than rays shooting out of the eyes.",
+"I am known as the 'Father of Modern Optics'."
+],
+"options": ["Ibn Sina (Avicenna)", "Ibn al-Haytham", "Al-Khwarizmi", "Al-Biruni"],
+"answerIndex": 1,
+"funFact": "Ibn al-Haytham's 'Book of Optics' (1021) profoundly influenced European scientists including Roger Bacon, Kepler, and Newton."
+},
+{
+"id": "sc-30",
+"clues": [
+"I was an 18th-century French nobleman and chemist who proved that mass is neither created nor destroyed in chemical reactions.",
+"I identified and named both oxygen and hydrogen.",
+"I am known as the 'Father of Modern Chemistry'."
+],
+"options": ["Antoine Lavoisier", "Joseph Priestley", "John Dalton", "Amedeo Avogadro"],
+"answerIndex": 0,
+"funFact": "Antoine Lavoisier's wife, Marie-Anne Pierrette Paulze, illustrated his scientific instruments and translated English chemistry papers into French for him."
+}
+]
+},
+{
+"id": "leaders",
+"title": "World Leaders & History Makers",
+"pillar": "History, Science & Life",
+"ageTag": "Challenge",
+"icon": "crown",
+"cards": [
+{
+"id": "wl-h1",
+"clues": [
+"I spent 27 years imprisoned—mostly on Robben Island—for opposing apartheid.",
+"I shared the 1993 Nobel Peace Prize with F.W. de Klerk.",
+"In 1994, I became South Africa's first Black president."
+],
+"options": ["Desmond Tutu", "Nelson Mandela", "Kwame Nkrumah", "Julius Nyerere"],
+"answerIndex": 1,
+"funFact": "Nelson Mandela's clan name 'Madiba' is used across South Africa as a sign of deep respect and affection."
+},
+{
+"id": "wl-h2",
+"clues": [
+"Trained as a lawyer in London and South Africa, I pioneered 'Satyagraha'—nonviolent civil resistance.",
+"In 1930, I led a 240-mile Salt March to the sea to protest British colonial salt taxes.",
+"I am honored in India as 'Mahatma' (Great Soul) and Father of the Nation."
+],
+"options": ["Jawaharlal Nehru", "Mahatma Gandhi", "Subhas Chandra Bose", "B.R. Ambedkar"],
+"answerIndex": 1,
+"funFact": "Mahatma Gandhi's birthday, October 2, is celebrated globally as the International Day of Non-Violence."
+},
+{
+"id": "wl-h3",
+"clues": [
+"I ascended to the throne in 1952 at age 25 following the death of my father, King George VI.",
+"My reign spanned 70 years and 214 days—the longest of any British monarch.",
+"I was succeeded by my eldest son, King Charles III, in September 2022."
+],
+"options": ["Queen Victoria", "Queen Elizabeth II", "Queen Elizabeth I", "Princess Diana"],
+"answerIndex": 1,
+"funFact": "During World War II, a young Princess Elizabeth served as a military truck driver and mechanic in the Auxiliary Territorial Service."
+},
+{
+"id": "wl-h4",
+"clues": [
+"Self-educated in a log cabin in Kentucky and Illinois, I served as the 16th U.S. President.",
+"I preserved the Union during the American Civil War and signed the Emancipation Proclamation.",
+"I was assassinated at Ford's Theatre in April 1865."
+],
+"options": ["George Washington", "Abraham Lincoln", "Thomas Jefferson", "Ulysses S. Grant"],
+"answerIndex": 1,
+"funFact": "Abraham Lincoln is the only U.S. President to hold a patent—for a device designed to lift riverboats over shoals."
+},
+{
+"id": "wl-h5",
+"clues": [
+"On December 1, 1955, in Montgomery, Alabama, I refused to give up my bus seat in the 'colored' section.",
+"My arrest sparked a 381-day bus boycott led by a young Dr. Martin Luther King Jr.",
+"The U.S. Congress honored me as 'the first lady of civil rights'."
+],
+"options": ["Harriet Tubman", "Rosa Parks", "Coretta Scott King", "Maya Angelou"],
+"answerIndex": 1,
+"funFact": "Contrary to the myth that she was simply physically tired, Rosa Parks was a trained NAACP secretary taking a deliberate stand against segregation."
+},
+{
+"id": "wl-h6",
+"clues": [
+"I led the Convention People's Party and championed Pan-African unity.",
+"In 1957, I led the Gold Coast to become the first sub-Saharan African colony to gain independence.",
+"I served as the first Prime Minister and President of Ghana."
+],
+"options": ["Kwame Nkrumah", "Jomo Kenyatta", "Haile Selassie", "Patrice Lumumba"],
+"answerIndex": 0,
+"funFact": "Kwame Nkrumah renamed the Gold Coast 'Ghana' after the ancient West African Empire of Ghana."
+},
+{
+"id": "wl-h7",
+"clues": [
+"I rallied Britain during the Blitz with speeches declaring we would 'never surrender'.",
+"I won the 1953 Nobel Prize in Literature for my historical writings and oratory.",
+"I served as Prime Minister of the United Kingdom during World War II."
+],
+"options": ["Winston Churchill", "Neville Chamberlain", "Clement Attlee", "Margaret Thatcher"],
+"answerIndex": 0,
+"funFact": "Winston Churchill was an accomplished oil painter who completed over 500 canvases in his lifetime."
+},
+{
+"id": "wl-h8",
+"clues": [
+"At age 19, I claimed heavenly visions guided me to lead the French army during the Hundred Years' War.",
+"I lifted the Siege of Orléans in 1429 before being captured and burned at the stake.",
+"I am the 'Maid of Orléans' and a patron saint of France."
+],
+"options": ["Marie Antoinette", "Joan of Arc", "Catherine de' Medici", "Eleanor of Aquitaine"],
+"answerIndex": 1,
+"funFact": "Joan of Arc was completely illiterate and dictated all of her famous letters to scribes."
+},
+{
+"id": "wl-h9",
+"clues": [
+"I was the last active ruler of the Ptolemaic Kingdom of Egypt, speaking nine languages including Egyptian.",
+"I formed political and romantic alliances with both Julius Caesar and Mark Antony.",
+"I am the legendary ancient Egyptian queen."
+],
+"options": ["Nefertiti", "Cleopatra", "Hatshepsut", "Nefertari"],
+"answerIndex": 1,
+"funFact": "Cleopatra actually lived closer in time to the 1969 Moon landing than she did to the construction of the Great Pyramid of Giza!"
+},
+{
+"id": "wl-h10",
+"clues": [
+"On August 28, 1963, I delivered my 'I Have a Dream' speech from the steps of the Lincoln Memorial.",
+"At age 35, I became the youngest person at the time to receive the Nobel Peace Prize.",
+"I was the defining leader of the American Civil Rights Movement."
+],
+"options": ["Malcolm X", "Martin Luther King Jr.", "John Lewis", "Frederick Douglass"],
+"answerIndex": 1,
+"funFact": "The iconic 'I Have a Dream' refrain wasn't in King's prepared text—gospel singer Mahalia Jackson called out from behind him: 'Tell them about the dream, Martin!'"
+},
+{
+"id": "wl-h11",
+"clues": [
+"I commanded the Continental Army during the American Revolutionary War.",
+"I presided over the 1787 Constitutional Convention and voluntarily stepped down after two terms in office.",
+"I served as the first President of the United States."
+],
+"options": ["John Adams", "George Washington", "Thomas Jefferson", "Benjamin Franklin"],
+"answerIndex": 1,
+"funFact": "Contrary to the famous myth, George Washington never had wooden teeth—his dentures were made from ivory, gold, and human teeth!"
+},
+{
+"id": "wl-h12",
+"clues": [
+"I am the only leader to have served as both a military head of state (1976–1979) and a democratically elected president of Nigeria (1999–2007).",
+"In 1979, I became the first military ruler in Nigeria's history to hand over power peacefully to a civilian government.",
+"My surname is Obasanjo."
+],
+"options": ["Olusegun Obasanjo", "Yakubu Gowon", "Nnamdi Azikiwe", "Muhammadu Buhari"],
+"answerIndex": 0,
+"funFact": "Olusegun Obasanjo later earned a PhD in Christian Theology from the National Open University of Nigeria at age 80!"
+},
+{
+"id": "wl-h13",
+"clues": [
+"Born on the island of Corsica, I rose through the French military during the French Revolution.",
+"I crowned myself Emperor of the French in 1804 and created a legal code still influential across Europe.",
+"I was finally defeated at the Battle of Waterloo in 1815."
+],
+"options": ["Louis XIV", "Napoleon Bonaparte", "Charles de Gaulle", "Maximilien Robespierre"],
+"answerIndex": 1,
+"funFact": "Napoleon was actually around 5 feet 6 inches tall—average height for a Frenchman of his era—not unusually short!"
+},
+{
+"id": "wl-h14",
+"clues": [
+"I was born into slavery in Maryland around 1822 and escaped north in 1849.",
+"I returned south 13 times to guide roughly 70 enslaved people to freedom along the Underground Railroad.",
+"Known as 'Moses', I also served as a Union scout and spy during the Civil War."
+],
+"options": ["Sojourner Truth", "Harriet Tubman", "Frederick Douglass", "Ida B. Wells"],
+"answerIndex": 1,
+"funFact": "Harriet Tubman proudly noted she never ran her 'train' off the track and never lost a single passenger."
+},
+{
+"id": "wl-h15",
+"clues": [
+"I was a Roman general and statesman who conquered Gaul and crossed the Rubicon River in 49 BC.",
+"I reformed the Roman calendar—introducing the leap year—and named the month of July after myself.",
+"I was assassinated on the Ides of March (March 15, 44 BC) in the Roman Senate."
+],
+"options": ["Augustus", "Julius Caesar", "Marcus Aurelius", "Pompey"],
+"answerIndex": 1,
+"funFact": "When Julius Caesar was captured by Cilician pirates as a young man, he insulted them for asking too small a ransom and joked he would crucify them once freed—which he later did!"
+},
+{
+"id": "wl-h16",
+"clues": [
+"Tutored by the philosopher Aristotle as a teenager, I became King of Macedon at age 20.",
+"By age 30, I had created one of the largest empires in history, stretching from Greece to northwestern India—never losing a battle.",
+"I founded over 20 cities named after myself, most famously in Egypt."
+],
+"options": ["Cyrus the Great", "Alexander the Great", "Genghis Khan", "Hannibal Barca"],
+"answerIndex": 1,
+"funFact": "Alexander the Great named a city in India 'Bucephala' after his beloved warhorse Bucephalus."
+},
+{
+"id": "wl-h17",
+"clues": [
+"Born Temüjin on the Mongolian steppe, I united nomadic tribes into the largest contiguous land empire in history.",
+"My empire promoted religious tolerance, paper money, and safe Silk Road trade routes.",
+"I am the founder of the Mongol Empire."
+],
+"options": ["Kublai Khan", "Genghis Khan", "Attila the Hun", "Tamerlane"],
+"answerIndex": 1,
+"funFact": "Genghis Khan established one of the world's first international postal relay networks, called the Yam."
+},
+{
+"id": "wl-h18",
+"clues": [
+"I became the first female Prime Minister of the United Kingdom in 1979, serving until 1990.",
+"A Soviet journalist nicknamed me the 'Iron Lady' for my uncompromising politics and leadership.",
+"Before entering politics, I studied chemistry at Oxford and helped develop soft-serve ice cream!"
+],
+"options": ["Theresa May", "Margaret Thatcher", "Indira Gandhi", "Golda Meir"],
+"answerIndex": 1,
+"funFact": "Margaret Thatcher was the longest-serving British Prime Minister of the 20th century."
+},
+{
+"id": "wl-h19",
+"clues": [
+"Known as 'El Libertador', I led independence movements across Venezuela, Colombia, Ecuador, Peru, and Bolivia.",
+"Two South American countries—and Venezuela's currency—are named in my honor.",
+"My name is Simón Bolívar."
+],
+"options": ["José de San Martín", "Simón Bolívar", "Che Guevara", "Miguel Hidalgo"],
+"answerIndex": 1,
+"funFact": "Both Bolivia (the country) and Venezuela (officially the Bolivarian Republic of Venezuela) are named after Simón Bolívar."
+},
+{
+"id": "wl-h20",
+"clues": [
+"I was a Kenyan environmental and political activist who founded the Green Belt Movement in 1977.",
+"My organization mobilized rural women to plant over 50 million trees across Kenya.",
+"In 2004, I became the first African woman to win the Nobel Peace Prize."
+],
+"options": ["Ellen Johnson Sirleaf", "Wangari Maathai", "Ngozi Okonjo-Iweala", "Graça Machel"],
+"answerIndex": 1,
+"funFact": "Wangari Maathai was also the first woman in East and Central Africa to earn a doctoral degree (PhD)."
+},
+{
+"id": "wl-h21",
+"clues": [
+"I survived being shot in the head by the Taliban at age 15 in Pakistan's Swat Valley for advocating girls' education.",
+"At age 17 in 2014, I became the youngest Nobel Prize laureate in history.",
+"My first name is Malala."
+],
+"options": ["Greta Thunberg", "Malala Yousafzai", "Nadia Murad", "Benazir Bhutto"],
+"answerIndex": 1,
+"funFact": "Malala Yousafzai went on to graduate from Oxford University with a degree in Philosophy, Politics, and Economics."
+},
+{
+"id": "wl-h22",
+"clues": [
+"I was a 14th-century ruler of the Mali Empire, widely estimated to be the wealthiest individual in human history.",
+"During my famous 1324 pilgrimage to Mecca, I gave away so much gold in Cairo that I temporarily depressed its value across the region.",
+"My name is Mansa Musa."
+],
+"options": ["Sundiata Keita", "Mansa Musa", "Askia the Great", "Shaka Zulu"],
+"answerIndex": 1,
+"funFact": "Mansa Musa transformed Timbuktu into a world-renowned center of Islamic scholarship, libraries, and architecture."
+},
+{
+"id": "wl-h23",
+"clues": [
+"I served as the first female Prime Minister of India from 1966 to 1977 and again from 1980 until my assassination in 1984.",
+"I was the daughter of India's first Prime Minister, Jawaharlal Nehru (no relation to Mahatma Gandhi).",
+"My name is Indira Gandhi."
+],
+"options": ["Sarojini Naidu", "Indira Gandhi", "Sirimavo Bandaranaike", "Benazir Bhutto"],
+"answerIndex": 1,
+"funFact": "Indira Gandhi was voted 'Woman of the Millennium' in a 1999 BBC online poll."
+},
+{
+"id": "wl-h24",
+"clues": [
+"I was an Irish nationalist revolutionary, soldier, and politician who helped negotiate the Anglo-Irish Treaty in 1921.",
+"Known as 'The Big Fellow', I directed intelligence operations during the Irish War of Independence.",
+"I was killed in an ambush at Béal na Bláth in County Cork in August 1922."
+],
+"options": ["Éamon de Valera", "Michael Collins", "Patrick Pearse", "James Connolly"],
+"answerIndex": 1,
+"funFact": "Before leading the Irish independence struggle, Michael Collins worked as a post office clerk and bank clerk in London."
+},
+{
+"id": "wl-h25",
+"clues": [
+"In 2006, I became Africa's first elected female head of state, serving as President of Liberia.",
+"I shared the 2011 Nobel Peace Prize for my nonviolent struggle for women's safety and peacebuilding.",
+"I am known affectionately as 'Ma Ellen'."
+],
+"options": ["Ellen Johnson Sirleaf", "Joyce Banda", "Samia Suluhu Hassan", "Sahle-Work Zewde"],
+"answerIndex": 0,
+"funFact": "Ellen Johnson Sirleaf earned a Master of Public Administration degree from Harvard University."
+},
+{
+"id": "wl-h26",
+"clues": [
+"I was the principal author of the 1776 U.S. Declaration of Independence.",
+"As the 3rd U.S. President, I completed the 1803 Louisiana Purchase, doubling the size of the United States.",
+"I founded the University of Virginia and designed my estate, Monticello."
+],
+"options": ["John Adams", "Thomas Jefferson", "James Madison", "Alexander Hamilton"],
+"answerIndex": 1,
+"funFact": "Both Thomas Jefferson and his rival-turned-friend John Adams died on the exact same day—July 4, 1826, the 50th anniversary of the Declaration of Independence!"
+},
+{
+"id": "wl-h27",
+"clues": [
+"I served as the founding Prime Minister of Singapore from 1959 to 1990.",
+"Under my leadership, Singapore transformed from a resource-poor port into one of the world's wealthiest financial hubs.",
+"My initials are LKY."
+],
+"options": ["Lee Kuan Yew", "Mahathir Mohamad", "Deng Xiaoping", "Park Chung Hee"],
+"answerIndex": 0,
+"funFact": "Lee Kuan Yew championed bilingual education in Singapore, making English the common working language alongside mother tongues."
+},
+{
+"id": "wl-h28",
+"clues": [
+"I was an Anglican archbishop in South Africa who campaigned tirelessly against apartheid.",
+"I popularized the phrase 'Rainbow Nation' to describe post-apartheid South Africa and won the 1984 Nobel Peace Prize.",
+"My surname is Tutu."
+],
+"options": ["Desmond Tutu", "Steve Biko", "Oliver Tambo", "Cyril Ramaphosa"],
+"answerIndex": 0,
+"funFact": "Desmond Tutu later chaired South Africa's Truth and Reconciliation Commission to help heal the nation after apartheid."
+},
+{
+"id": "wl-h29",
+"clues": [
+"I was a Carthaginian general who famously marched war elephants across the Pyrenees and the Alps to invade Italy in 218 BC.",
+"I inflicted devastating defeats on Rome at Trebia, Lake Trasimene, and Cannae during the Second Punic War.",
+"My name is Hannibal Barca."
+],
+"options": ["Scipio Africanus", "Hannibal Barca", "Attila", "Spartacus"],
+"answerIndex": 1,
+"funFact": "Hannibal's double-envelopment tactics at the Battle of Cannae are still studied in military academies around the world today."
+},
+{
+"id": "wl-h30",
+"clues": [
+"I served as the first President of independent Kenya from 1964 until my death in 1978.",
+"Known as 'Mzee' (respected elder), Nairobi's international airport and main university bear my name.",
+"My surname is Kenyatta."
+],
+"options": ["Jomo Kenyatta", "Daniel arap Moi", "Tom Mboya", "Julius Nyerere"],
+"answerIndex": 0,
+"funFact": "Jomo Kenyatta earned a degree in anthropology from the London School of Economics and wrote 'Facing Mount Kenya' in 1938."
+}
+]
+},
+{
+"id": "mythology",
+"title": "Mythology & World Folklore",
+"pillar": "History, Science & Life",
+"ageTag": "Challenge",
+"icon": "scroll",
+"cards": [
+{
+"id": "my-1",
+"clues": [
+"I overthrew my father Cronus and ruled from the peak of Mount Olympus.",
+"My symbols include the eagle, the oak tree, and the thunderbolt.",
+"I am the king of the gods in ancient Greek mythology."
+],
+"options": ["Poseidon", "Zeus", "Hades", "Apollo"],
+"answerIndex": 1,
+"funFact": "The ancient Olympic Games were held every four years at Olympia specifically to honor Zeus."
+},
+{
+"id": "my-2",
+"clues": [
+"I ride a chariot pulled by two magical goats named Tanngrisnir and Tanngnjóstr.",
+"I wield Mjölnir, a short-handled warhammer forged by dwarves.",
+"I am the Norse god of thunder and protector of Midgard."
+],
+"options": ["Odin", "Thor", "Loki", "Freyr"],
+"answerIndex": 1,
+"funFact": "The English weekday 'Thursday' literally comes from 'Thor's Day'."
+},
+{
+"id": "my-3",
+"clues": [
+"Originating in West African Akan folklore, I am a clever trickster who often takes the shape of a spider.",
+"According to legend, I outsmarted a python, a leopard, and hornets to buy all the world's stories from the Sky God Nyame.",
+"My stories traveled across the Atlantic to the Caribbean and Americas."
+],
+"options": ["Anansi", "Eshu", "Shango", "Ogun"],
+"answerIndex": 0,
+"funFact": "In many West African languages, traditional folktales as an entire genre are called 'Anansesem' (Anansi stories)."
+},
+{
+"id": "my-4",
+"clues": [
+"I have the body of a human and the head of a jackal.",
+"I weigh the hearts of the deceased against the feather of Ma'at in the Hall of Two Truths.",
+"I am the ancient Egyptian god of mummification and the afterlife."
+],
+"options": ["Horus", "Anubis", "Osiris", "Ra"],
+"answerIndex": 1,
+"funFact": "Ancient Egyptians associated jackals with cemetery protection because wild jackals prowled desert edges near graves."
+},
+{
+"id": "my-5",
+"clues": [
+"My father Daedalus crafted wings out of feathers and beeswax so we could escape Crete.",
+"Ignoring my father's warning, I flew too close to the sun, melting the wax.",
+"I plunged into the Aegean Sea."
+],
+"options": ["Perseus", "Icarus", "Theseus", "Bellerophon"],
+"answerIndex": 1,
+"funFact": "The sea into which Icarus fell was named the Icarian Sea after him."
+},
+{
+"id": "my-6",
+"clues": [
+"Athena cursed me after a transgression in her temple, turning my hair into venomous snakes.",
+"Anyone who gazes directly into my eyes is instantly turned to stone.",
+"Perseus defeated me by viewing my reflection in his polished bronze shield."
+],
+"options": ["Medusa", "Hydra", "Chimera", "Siren"],
+"answerIndex": 0,
+"funFact": "Medusa was the only mortal among the three Gorgon sisters in Greek myth."
+},
+{
+"id": "my-7",
+"clues": [
+"I am a legendary firebird that lives for 500 to 1,000 years.",
+"At the end of my life, I build a nest of cinnamon twigs, ignite in flames, and rise reborn from the ashes.",
+"I symbolize renewal and immortality across Greek and Egyptian lore."
+],
+"options": ["Griffin", "Phoenix", "Pegasus", "Roc"],
+"answerIndex": 1,
+"funFact": "The Phoenix inspired Fawkes, Albus Dumbledore's loyal companion in the Harry Potter series."
+},
+{
+"id": "my-8",
+"clues": [
+"I am a mischievous Irish fairy shoemaker who hides a pot of gold at the end of the rainbow.",
+"According to folklore, if you catch me, I must grant you three wishes—unless you blink and I vanish.",
+"I am traditionally depicted wearing a green coat and buckled hat."
+],
+"options": ["Banshee", "Leprechaun", "Pixie", "Gnome"],
+"answerIndex": 1,
+"funFact": "In early Irish folklore, leprechauns actually wore red coats before green became Ireland's national color."
+},
+{
+"id": "my-9",
+"clues": [
+"I was a demigod son of Zeus forced to perform Twelve Labors as penance.",
+"My labors included slaying the Nemean Lion and capturing the three-headed dog Cerberus.",
+"I am the strongest hero in Greco-Roman mythology."
+],
+"options": ["Achilles", "Hercules (Heracles)", "Odysseus", "Jason"],
+"answerIndex": 1,
+"funFact": "Heracles is his original Greek name, while Hercules is the Roman adaptation."
+},
+{
+"id": "my-10",
+"clues": [
+"I pulled the legendary sword Excalibur from a stone to prove my rightful claim to Britain.",
+"I ruled from Camelot alongside Queen Guinevere and the Knights of the Round Table.",
+"Wizard Merlin served as my mentor and advisor."
+],
+"options": ["King Arthur", "Beowulf", "Robin Hood", "Lancelot"],
+"answerIndex": 0,
+"funFact": "The Round Table had no 'head' seat so that all knights sitting around it would be considered equals."
+},
+{
+"id": "my-11",
+"clues": [
+"I am the All-Father of the Norse gods who sacrificed one of my eyes at Mímir's well to gain cosmic wisdom.",
+"I ride an eight-legged horse named Sleipnir and am accompanied by two ravens, Huginn and Muninn.",
+"The weekday 'Wednesday' is named after me."
+],
+"options": ["Thor", "Odin", "Baldur", "Heimdall"],
+"answerIndex": 1,
+"funFact": "Odin's two ravens, Huginn ('Thought') and Muninn ('Memory'), fly around the world each day and whisper news into his ears."
+},
+{
+"id": "my-12",
+"clues": [
+"My mother Thetis dipped me into the River Styx as a baby to make me invulnerable—holding me by one heel.",
+"I was the greatest Greek warrior of the Trojan War, until Paris shot a poisoned arrow into my single weak spot.",
+"A tendon in the human ankle is named after me."
+],
+"options": ["Hector", "Achilles", "Ajax", "Agamemnon"],
+"answerIndex": 1,
+"funFact": "Today, any critical vulnerability in a strong person or system is called an 'Achilles' heel'."
+},
+{
+"id": "my-13",
+"clues": [
+"I am the Greek goddess of wisdom, strategic warfare, and handicrafts, born fully armored from Zeus's forehead.",
+"My symbols include the owl and the olive tree.",
+"The capital city of Greece is named in my honor."
+],
+"options": ["Hera", "Athena", "Artemis", "Aphrodite"],
+"answerIndex": 1,
+"funFact": "Athena won patronage of Athens over Poseidon by gifting the citizens the first domesticated olive tree."
+},
+{
+"id": "my-14",
+"clues": [
+"In Japanese Shinto mythology, I am the sun goddess and ruler of the High Celestial Plain.",
+"When I hid inside a cave in anger, the world plunged into darkness until other deities lured me out with a mirror and dance.",
+"The Japanese imperial family traditionally traces its ancestry to me."
+],
+"options": ["Amaterasu", "Susanoo", "Izanami", "Inari"],
+"answerIndex": 0,
+"funFact": "The sacred mirror Yata no Kagami, one of Japan's three Imperial Regalia, represents the mirror used to draw Amaterasu from the cave."
+},
+{
+"id": "my-15",
+"clues": [
+"I am a half-man, half-bull monster imprisoned inside a twisting Labyrinth beneath Crete.",
+"Athenian hero Theseus slew me and escaped the maze using a ball of thread from Princess Ariadne.",
+"My name combines King Minos with the Greek word for bull."
+],
+"options": ["Centaur", "Minotaur", "Satyr", "Cyclops"],
+"answerIndex": 1,
+"funFact": "The Labyrinth was designed by the master craftsman Daedalus, father of Icarus."
+},
+{
+"id": "my-16",
+"clues": [
+"In Yoruba religion and folklore, I am the Orisha of thunder, lightning, fire, and justice.",
+"Once a historical fourth king (Alaafin) of the Oyo Empire, I wield a double-headed battle axe.",
+"My name is Shango (Ṣàngó)."
+],
+"options": ["Ogun", "Shango", "Obatala", "Orunmila"],
+"answerIndex": 1,
+"funFact": "Shango's worship traveled with the Yoruba diaspora to the Americas, thriving in Afro-Brazilian Candomblé and Cuban Santería."
+},
+{
+"id": "my-17",
+"clues": [
+"I am a monstrous three-headed hound who guards the gates of the Greek Underworld.",
+"My job is to prevent the dead from leaving and the living from entering without permission.",
+"Musician Orpheus lulled me to sleep with his lyre."
+],
+"options": ["Orthrus", "Cerberus", "Fenrir", "Chimera"],
+"answerIndex": 1,
+"funFact": "Cerberus inspired Fluffy, Hagrid's giant three-headed guard dog in 'Harry Potter and the Philosopher's Stone'."
+},
+{
+"id": "my-18",
+"clues": [
+"Born in 16th-century Chinese novel 'Journey to the West', I am a mischievous Monkey King hatched from a magic stone.",
+"I wield a magical size-changing iron staff and travel on clouds while escorting the monk Xuanzang.",
+"My name is Sun Wukong."
+],
+"options": ["Sun Wukong", "Nezha", "Jade Emperor", "Zhu Bajie"],
+"answerIndex": 0,
+"funFact": "Sun Wukong directly inspired Goku in Akira Toriyama's 'Dragon Ball' series!"
+},
+{
+"id": "my-19",
+"clues": [
+"I was the clever King of Ithaca who devised the Trojan Horse trick to end the Trojan War.",
+"Because I angered Poseidon, my journey home took ten long years past Cyclopes, Sirens, and witches.",
+"Homer's epic poem 'The Odyssey' chronicles my voyage."
+],
+"options": ["Achilles", "Odysseus (Ulysses)", "Aeneas", "Jason"],
+"answerIndex": 1,
+"funFact": "Today, any long, eventful, wandering journey is called an 'odyssey' after him."
+},
+{
+"id": "my-20",
+"clues": [
+"I am the ancient Egyptian god of the sun, often depicted with the head of a falcon crowned by a solar disc.",
+"Ancient Egyptians believed I sailed across the sky by day in a solar barque and journeyed through the underworld by night.",
+"My two-letter name is Ra."
+],
+"options": ["Horus", "Ra", "Set", "Thoth"],
+"answerIndex": 1,
+"funFact": "Pharaohs frequently called themselves 'Sons of Ra' to signify their divine right to rule."
+},
+{
+"id": "my-21",
+"clues": [
+"In Irish mythology, I was a boy named Setanta who killed a fierce guard dog in self-defense and offered to guard his home in its place.",
+"My new name literally means 'Hound of Culann', and I wielded the barbed spear Gáe Bulg.",
+"I am the legendary hero of Ulster."
+],
+"options": ["Fionn mac Cumhaill", "Cú Chulainn", "Oisín", "Lugh"],
+"answerIndex": 1,
+"funFact": "A famous bronze statue of the dying Cú Chulainn stands inside Dublin's General Post Office (GPO) on O'Connell Street."
+},
+{
+"id": "my-22",
+"clues": [
+"In Greek myth, Zeus gifted me a jar (often mistranslated as a box) and warned me never to open it.",
+"Overcome by curiosity, I lifted the lid—releasing sickness, sorrow, and evil into the world, leaving only Hope inside.",
+"I was the first mortal woman in Greek mythology."
+],
+"options": ["Helen", "Pandora", "Psyche", "Persephone"],
+"answerIndex": 1,
+"funFact": "The original Greek word 'pithos' actually meant a large clay storage jar—translator Erasmus accidentally turned it into a 'box' in the 1500s!"
+},
+{
+"id": "my-23",
+"clues": [
+"I am a shape-shifting Norse trickster god, father of the wolf Fenrir and the Midgard Serpent.",
+"Though often traveling alongside Odin and Thor, my mischief eventually leads to Ragnarök.",
+"My name is Loki."
+],
+"options": ["Baldur", "Loki", "Tyr", "Freyr"],
+"answerIndex": 1,
+"funFact": "In Norse mythology, Loki once transformed into a mare and gave birth to Odin's eight-legged horse, Sleipnir!"
+},
+{
+"id": "my-24",
+"clues": [
+"I am a winged divine stallion in Greek mythology, pure white in color.",
+"I sprang forth from the neck of Medusa when Perseus beheaded her, and later carried Bellerophon.",
+"A famous northern constellation is named after me."
+],
+"options": ["Chiron", "Pegasus", "Griffin", "Unicorn"],
+"answerIndex": 1,
+"funFact": "According to myth, wherever Pegasus struck his hoof on Mount Helicon, a magical spring of poetic inspiration burst forth."
+},
+{
+"id": "my-25",
+"clues": [
+"In Hindu mythology, I am the beloved elephant-headed god of wisdom, new beginnings, and remover of obstacles.",
+"I am the son of Lord Shiva and Goddess Parvati, and my vehicle is a tiny mouse.",
+"Millions celebrate my annual festival with vibrant statues across India."
+],
+"options": ["Hanuman", "Ganesha", "Krishna", "Vishnu"],
+"answerIndex": 1,
+"funFact": "According to legend, Ganesha broke off one of his own tusks to use as a pen to transcribe the epic Mahabharata!"
+},
+{
+"id": "my-26",
+"clues": [
+"I am the Greek god of the sea, earthquakes, and horses, brother to Zeus and Hades.",
+"I dwell in an underwater palace and stir up ocean storms with my three-pronged trident.",
+"My Roman counterpart is Neptune."
+],
+"options": ["Triton", "Poseidon", "Apollo", "Hermes"],
+"answerIndex": 1,
+"funFact": "Ancient Greek sailors prayed and sacrificed horses to Poseidon before long voyages for calm seas."
+},
+{
+"id": "my-27",
+"clues": [
+"I am a legendary winged serpent deity worshipped across ancient Mesoamerica by the Aztecs and Maya.",
+"My name translates to 'Feathered Serpent', and I was associated with wind, learning, and Venus.",
+"In Aztec lore I am Quetzalcóatl; in Maya lore I am Kukulcán."
+],
+"options": ["Tezcatlipoca", "Quetzalcóatl", "Huitzilopochtli", "Tlaloc"],
+"answerIndex": 1,
+"funFact": "The resplendent quetzal bird—whose iridescent green tail feathers inspired the deity's name—is the national bird of Guatemala."
+},
+{
+"id": "my-28",
+"clues": [
+"In Scottish folklore, I am an elusive aquatic monster said to inhabit a deep freshwater lake in the Highlands.",
+"Nicknamed 'Nessie', a famous 1934 photograph sparked decades of worldwide fascination.",
+"I live in Loch Ness."
+],
+"options": ["Bigfoot", "Loch Ness Monster", "Kraken", "Kelpie"],
+"answerIndex": 1,
+"funFact": "The famous 1934 'Surgeon's Photograph' was later revealed to be a clever hoax made using a toy submarine and wood putty!"
+},
+{
+"id": "my-29",
+"clues": [
+"I am the Phrygian king who was granted a wish by Dionysus that everything I touched would turn to gold.",
+"My gift quickly turned into a curse when my food, drink, and even my own daughter turned into solid gold.",
+"Today, someone with effortless financial success is said to have my 'touch'."
+],
+"options": ["King Croesus", "King Midas", "King Minos", "King Solomon"],
+"answerIndex": 1,
+"funFact": "King Midas cured his golden curse by washing his hands in the Pactolus River, which Greeks claimed explained why the river had gold-bearing sands!"
+},
+{
+"id": "my-30",
+"clues": [
+"In Polynesian and Māori mythology, I am a clever demigod and cultural hero.",
+"Using a magical fishhook made from my grandmother's jawbone, I fished up the North Island of New Zealand from the ocean.",
+"I also lassoed the Sun to slow it down so people would have longer daylight hours."
+],
+"options": ["Tangaroa", "Māui", "Tāne", "Kanaloa"],
+"answerIndex": 1,
+"funFact": "In Māori, the North Island of New Zealand is traditionally called 'Te Ika-a-Māui'—literally 'The Fish of Māui'!"
+}
+]
+},
+{
+"id": "brands",
+"title": "Global Brands & Famous Logos",
+"pillar": "History, Science & Life",
+"ageTag": "All Ages",
+"icon": "tag",
+"cards": [
+{
+"id": "gb-1",
+"clues": [
+"Founded in 1964 as 'Blue Ribbon Sports', I took my current name from the Greek goddess of victory.",
+"Graphic design student Carolyn Davidson was paid just $35 in 1971 to draw my iconic 'Swoosh' logo.",
+"My famous slogan is 'Just Do It'."
+],
+"options": ["Adidas", "Nike", "Puma", "Reebok"],
+"answerIndex": 1,
+"funFact": "Nike co-founder Bill Bowerman created the famous 'Waffle' shoe sole by pouring rubber into his wife's waffle iron!"
+},
+{
+"id": "gb-2",
+"clues": [
+"Founded in 1932 by Danish carpenter Ole Kirk Christiansen, I originally made wooden toys.",
+"My name comes from the Danish phrase 'leg godt', meaning 'play well'.",
+"I am the world's largest manufacturer of interlocking plastic bricks—and technically the largest tire maker by unit volume!"
+],
+"options": ["Playmobil", "LEGO", "Mattel", "Hasbro"],
+"answerIndex": 1,
+"funFact": "LEGO bricks manufactured in 1958 still interlock seamlessly with brand-new bricks made today."
+},
+{
+"id": "gb-3",
+"clues": [
+"Pharmacist John Stith Pemberton invented my syrup in Atlanta, Georgia, in 1886.",
+"Bookkeeper Frank Mason Robinson came up with my name and hand-wrote my flowing Spencerian script logo.",
+"I am the red-and-white global soft drink brand."
+],
+"options": ["Pepsi", "Coca-Cola", "Dr Pepper", "Sprite"],
+"answerIndex": 1,
+"funFact": "The contoured glass Coca-Cola bottle was designed in 1915 so consumers could recognize it in the dark just by touch."
+},
+{
+"id": "gb-4",
+"clues": [
+"My very first logo in 1976 showed Isaac Newton sitting beneath a tree with a glowing fruit above his head.",
+"Founded in a Cupertino garage by Steve Jobs, Steve Wozniak, and Ronald Wayne.",
+"My minimalist bitten-fruit logo appears on every iPhone and MacBook."
+],
+"options": ["Apple", "Microsoft", "Samsung", "Sony"],
+"answerIndex": 0,
+"funFact": "Designer Rob Janoff added the 'bite' to the Apple logo specifically so people wouldn't mistake the silhouette for a cherry!"
+},
+{
+"id": "gb-5",
+"clues": [
+"Founded in 1937 by Kiichiro Toyoda, my spelling was tweaked to use eight lucky Japanese brush strokes.",
+"My overlapping oval emblem spells out every single letter of my brand name inside the logo.",
+"I am the Japanese automaker behind the Corolla, Camry, and Prius."
+],
+"options": ["Honda", "Toyota", "Nissan", "Mazda"],
+"answerIndex": 1,
+"funFact": "Before building cars, the Toyoda family business manufactured automatic looms for weaving fabric."
+},
+{
+"id": "gb-6",
+"clues": [
+"German brothers Adolf and Rudolf Dassler started making track shoes in their mother's laundry room.",
+"After a bitter family feud, Rudolf founded Puma while Adolf ('Adi') founded me.",
+"I am famous for my 'Three Stripes' logo."
+],
+"options": ["Adidas", "Puma", "Umbro", "New Balance"],
+"answerIndex": 0,
+"funFact": "Adi Dassler actually bought the 'Three Stripes' trademark from a Finnish sports brand called Karhu for €1,600 and two bottles of whiskey."
+},
+{
+"id": "gb-7",
+"clues": [
+"Founded in 1994 by Jeff Bezos in Bellevue, Washington, I started strictly as an online bookstore.",
+"My yellow curved arrow logo points from 'A' to 'Z' while also forming a smile.",
+"I am the global e-commerce and cloud computing giant."
+],
+"options": ["eBay", "Amazon", "Alibaba", "Shopify"],
+"answerIndex": 1,
+"funFact": "Jeff Bezos originally considered naming the company 'Cadabra' (as in Abracadabra) until his lawyer misheard it as 'Cadaver'."
+},
+{
+"id": "gb-8",
+"clues": [
+"Founded in 1943 in Sweden by 17-year-old Ingvar Kamprad using his initials and family farm name.",
+"My yellow-and-blue stores are famous for flat-packed furniture and Swedish meatballs.",
+"I am the world's largest furniture retailer."
+],
+"options": ["IKEA", "Wayfair", "H&M", "Zara"],
+"answerIndex": 0,
+"funFact": "IKEA names its sofas after Swedish places, its beds after Norwegian places, and its dining tables after Finnish places."
+},
+{
+"id": "gb-9",
+"clues": [
+"My name is a playful misspelling of 'googol'—the number 1 followed by 100 zeros.",
+"Founders Larry Page and Sergey Brin created me as a Stanford PhD research project in 1998.",
+"I am the world's most popular search engine."
+],
+"options": ["Yahoo!", "Google", "Bing", "DuckDuckGo"],
+"answerIndex": 1,
+"funFact": "Google's very first server rack was famously housed inside a custom case built out of LEGO bricks."
+},
+{
+"id": "gb-10",
+"clues": [
+"I started in 1940 as a California barbecue restaurant run by brothers Richard and Maurice.",
+"Architect Stanley Clark Meston designed my iconic 'Golden Arches' in 1953.",
+"I am the global fast-food chain famous for the Big Mac and Happy Meal."
+],
+"options": ["Burger King", "McDonald's", "KFC", "Wendy's"],
+"answerIndex": 1,
+"funFact": "McDonald's actually started out selling hot dogs and barbecue before switching to 15-cent hamburgers in 1948."
+},
+{
+"id": "gb-11",
+"clues": [
+"Founded in 1938 in Daegu, South Korea, by Lee Byung-chul as a small trading company exporting dried fish and noodles.",
+"My name literally translates from Korean to 'Three Stars'.",
+"Today I am a global electronics giant making Galaxy smartphones and TVs."
+],
+"options": ["LG", "Samsung", "Hyundai", "Sony"],
+"answerIndex": 1,
+"funFact": "Samsung's heavy-industries division also built the structural steelwork for Dubai's Burj Khalifa!"
+},
+{
+"id": "gb-12",
+"clues": [
+"Founded in 1889 in Kyoto, Japan, I spent my first 70 years manufacturing handmade Hanafuda playing cards.",
+"My name roughly translates to 'leave luck to heaven'.",
+"I created Mario, Zelda, Pokémon, and the Switch."
+],
+"options": ["Sega", "Nintendo", "Capcom", "Bandai Namco"],
+"answerIndex": 1,
+"funFact": "Nintendo also briefly operated a taxi company and a chain of instant-rice food products in the 1960s before entering video games!"
+},
+{
+"id": "gb-13",
+"clues": [
+"Founded in 1971 in Seattle's Pike Place Market, I was named after the first mate in Herman Melville's novel 'Moby-Dick'.",
+"My green circular emblem features a twin-tailed mermaid (siren).",
+"I am the world's largest coffeehouse chain."
+],
+"options": ["Costa Coffee", "Starbucks", "Dunkin'", "Tim Hortons"],
+"answerIndex": 1,
+"funFact": "When Starbucks first opened in 1971, it only sold roasted whole-bean coffee and brewing equipment—not brewed cups of coffee!"
+},
+{
+"id": "gb-14",
+"clues": [
+"Founded in 1975 in Albuquerque, New Mexico, by childhood friends Bill Gates and Paul Allen.",
+"Our four-colored square window logo represents our flagship operating system.",
+"We created Windows, Office, and Xbox."
+],
+"options": ["IBM", "Microsoft", "Intel", "Oracle"],
+"answerIndex": 1,
+"funFact": "Microsoft's original 1975 name was hyphenated as 'Micro-Soft', short for microcomputer software."
+},
+{
+"id": "gb-15",
+"clues": [
+"Founded in 1919 in Paris, my red-and-blue emblem features a leaping wingless mythical dragon/seahorse.",
+"In 1933, I became the first major airline to serve hot meals in flight—and later operated the supersonic Concorde.",
+"I am the flag carrier airline of France."
+],
+"options": ["Lufthansa", "Air France", "KLM", "British Airways"],
+"answerIndex": 1,
+"funFact": "Air France's winged seahorse logo ('L'Hippocampe Ailé') has been a company emblem since 1933."
+},
+{
+"id": "gb-16",
+"clues": [
+"Founded in 1923 by brothers Walt and Roy in Los Angeles, my castle logo is inspired by Neuschwanstein.",
+"My iconic silhouette consists of three circles forming a famous mouse's head and ears.",
+"I own Pixar, Marvel, Lucasfilm, and ESPN."
+],
+"options": ["Universal", "Disney", "Warner Bros.", "DreamWorks"],
+"answerIndex": 1,
+"funFact": "Walt Disney holds the all-time record for the most Academy Awards won by an individual: 26 Oscars!"
+},
+{
+"id": "gb-17",
+"clues": [
+"Founded in 1929 by Enzo Ferrari in Modena, Italy, originally to sponsor amateur racing drivers.",
+"My yellow shield logo features a black 'Prancing Horse' (Cavallino Rampante) originally painted on a WWI fighter pilot's plane.",
+"I am the legendary Italian luxury sports car and Formula 1 marque."
+],
+"options": ["Lamborghini", "Ferrari", "Maserati", "Alfa Romeo"],
+"answerIndex": 1,
+"funFact": "Ferruccio Lamborghini originally built tractors and only started making rival supercars after Enzo Ferrari insulted his driving and clutch complaints!"
+},
+{
+"id": "gb-18",
+"clues": [
+"Founded in 1997 in Scotts Valley, California, by Reed Hastings and Marc Randolph.",
+"I began as a DVD-by-mail rental service using red envelopes before launching streaming in 2007.",
+"My red 'N' logo opens with a signature 'ta-dum' sound."
+],
+"options": ["Hulu", "Netflix", "HBO Max", "Prime Video"],
+"answerIndex": 1,
+"funFact": "In 2000, Netflix offered to sell itself to Blockbuster for $50 million—Blockbuster laughed them out of the room!"
+},
+{
+"id": "gb-19",
+"clues": [
+"Founded in 2006 in Stockholm, Sweden, by Daniel Ek and Martin Lorentzon.",
+"My green circular logo features three curved black sound waves.",
+"I am the world's largest audio and music streaming platform."
+],
+"options": ["Apple Music", "Spotify", "SoundCloud", "Pandora"],
+"answerIndex": 1,
+"funFact": "The name 'Spotify' was coined by accident when founder Daniel Ek misheard a name shouted across a room by Martin Lorentzon!"
+},
+{
+"id": "gb-20",
+"clues": [
+"Founded in 1973 in Memphis, Tennessee, by Fred Smith after writing a Yale college paper on overnight air freight.",
+"If you look closely between the 'E' and 'x' in my purple-and-orange logo, there is a hidden white arrow!",
+"I am the global courier delivery giant."
+],
+"options": ["UPS", "FedEx", "DHL", "TNT"],
+"answerIndex": 1,
+"funFact": "In FedEx's early days, founder Fred Smith famously took the company's last $5,000 to Las Vegas and won $27,000 playing blackjack to make payroll!"
+},
+{
+"id": "gb-21",
+"clues": [
+"Founded in 1923 in Burbank, California, by four brothers: Harry, Albert, Sam, and Jack.",
+"My golden shield logo features the initials 'WB'.",
+"I produced Harry Potter, Batman, Looney Tunes, and Casablanca."
+],
+"options": ["Paramount", "Warner Bros.", "Columbia Pictures", "20th Century Studios"],
+"answerIndex": 1,
+"funFact": "In 1927, Warner Bros. released 'The Jazz Singer', the first feature-length 'talkie' movie with synchronized dialogue."
+},
+{
+"id": "gb-22",
+"clues": [
+"Founded in 1898 in Clermont-Ferrand, France, by brothers Édouard and André.",
+"My famous mascot, Bibendum, is made of stacked white tires—and I also award coveted dining stars!",
+"I am one of the world's largest tire manufacturers."
+],
+"options": ["Goodyear", "Michelin", "Bridgestone", "Pirelli"],
+"answerIndex": 1,
+"funFact": "Michelin originally launched its restaurant guidebook in 1900 to encourage French motorists to drive more—wearing out their tires faster!"
+},
+{
+"id": "gb-23",
+"clues": [
+"Founded in 1906 by British immigrant William Riley in Boston, Massachusetts.",
+"He got the idea for arch supports by watching chickens balance effortlessly on their three-toed feet.",
+"My sneakers feature a bold slanted letter 'N' on the side."
+],
+"options": ["Asics", "New Balance", "Skechers", "Reebok"],
+"answerIndex": 1,
+"funFact": "New Balance is famous for naming most of its classic running shoes with numbers (like 574, 990, and 327) instead of words."
+},
+{
+"id": "gb-24",
+"clues": [
+"Founded in 2005 by three former PayPal employees: Chad Hurley, Steve Chen, and Jawed Karim.",
+"The very first video uploaded to me was an 18-second clip titled 'Me at the zoo'.",
+"My red rounded-rectangle logo features a white play triangle in the center."
+],
+"options": ["Vimeo", "YouTube", "TikTok", "Twitch"],
+"answerIndex": 1,
+"funFact": "YouTube was originally conceived as a video dating website called 'Tune In Hook Up' before pivoting to open video sharing!"
+},
+{
+"id": "gb-25",
+"clues": [
+"Founded in 1933 by French tennis champion René Lacoste, nicknamed 'The Crocodile' by the press.",
+"I pioneered the breathable cotton piqué polo shirt with an embroidered green reptile on the chest.",
+"I am the iconic French sportswear and fashion house."
+],
+"options": ["Ralph Lauren", "Lacoste", "Fred Perry", "Tommy Hilfiger"],
+"answerIndex": 1,
+"funFact": "Lacoste was the very first clothing brand to put a visible logo on the outside of a shirt!"
+},
+{
+"id": "gb-26",
+"clues": [
+"Founded in 1946 in Tokyo by Masaru Ibuka and Akio Morita as Tokyo Telecommunications Engineering.",
+"We invented the Walkman portable cassette player, co-developed the CD, and created the PlayStation.",
+"My name blends the Latin word 'sonus' (sound) with 'sonny boy'."
+],
+"options": ["Panasonic", "Sony", "Toshiba", "Sharp"],
+"answerIndex": 1,
+"funFact": "Sony's very first consumer product in 1946 was an electric rice cooker that unfortunately burned rice more often than it cooked it!"
+},
+{
+"id": "gb-27",
+"clues": [
+"Founded in 1759 at St. James's Gate Brewery in Dublin, Ireland, on a 9,000-year lease.",
+"My gold harp emblem is the exact same Brian Boru harp used on Ireland's official state coat of arms—facing the opposite direction!",
+"I am the world's most famous dark Irish dry stout—and also publish a world-record book!"
+],
+"options": ["Heineken", "Guinness", "Murphy's", "Budweiser"],
+"answerIndex": 1,
+"funFact": "Guinness registered the harp logo first in 1876, so when the Irish Free State adopted the harp in 1922, the government had to flip it to face left!"
+},
+{
+"id": "gb-28",
+"clues": [
+"Founded in 1932 in Germany by four automakers: Audi, DKW, Horch, and Wanderer.",
+"My emblem consists of four interlocking silver rings representing the merger of those four companies.",
+"My German slogan 'Vorsprung durch Technik' means 'Progress through Technology'."
+],
+"options": ["BMW", "Audi", "Mercedes-Benz", "Volkswagen"],
+"answerIndex": 1,
+"funFact": "Founder August Horch named the company 'Audi' because 'Horch' means 'listen' in German, and 'Audi' is the Latin translation of 'listen'!"
+},
+{
+"id": "gb-29",
+"clues": [
+"Founded in 1916 in Munich, Germany, my blue-and-white checkered roundel honors the flag of Bavaria.",
+"I started out manufacturing aircraft engines before building motorcycles and luxury cars.",
+"My initials stand for Bavarian Motor Works."
+],
+"options": ["Mercedes-Benz", "BMW", "Porsche", "Opel"],
+"answerIndex": 1,
+"funFact": "Contrary to a popular urban legend, the BMW roundel represents the blue-and-white flag of Bavaria—not a spinning airplane propeller!"
+},
+{
+"id": "gb-30",
+"clues": [
+"Founded in 1886 by German chemist Carl Zeiss and later perfected by brands, wait—no! Let's focus on a famous watch & knife icon:",
+"Founded in 1884 in Ibach, Switzerland, by Karl Elsener, my red shield with a white cross appears on multi-tool pocket knives.",
+"Named after the founder's mother Victoria and stainless steel ('Inox'), I make the Swiss Army Knife."
+],
+"options": ["Swatch", "Victorinox", "Rolex", "Tissot"],
+"answerIndex": 1,
+"funFact": "NASA astronauts carry Victorinox Swiss Army Knives as standard equipment aboard space missions."
+}
+]
+},
+{
+"id": "body",
+"title": "The Human Body & Health Facts",
+"pillar": "History, Science & Life",
+"ageTag": "Family & Kids",
+"icon": "heart",
+"cards": [
+{
+"id": "hb-1",
+"clues": [
+"In an average adult, I weigh around 3.6 kilograms (8 pounds) and cover roughly 2 square meters.",
+"I completely renew my outer layer of cells every 28 to 30 days.",
+"I am the largest organ of the human body."
+],
+"options": ["The Liver", "The Skin", "The Lungs", "The Small Intestine"],
+"answerIndex": 1,
+"funFact": "Your skin sheds roughly 30,000 to 40,000 dead skin cells every single minute."
+},
+{
+"id": "hb-2",
+"clues": [
+"I am roughly the size of a closed fist and beat around 100,000 times every single day.",
+"I pump roughly 5 liters of blood every minute through 96,000 kilometers of blood vessels.",
+"I sit slightly to the left of the center of your chest."
+],
+"options": ["The Heart", "The Stomach", "The Kidney", "The Pancreas"],
+"answerIndex": 0,
+"funFact": "The 'lub-dub' sound of a heartbeat is actually the sound of your four heart valves snapping shut."
+},
+{
+"id": "hb-3",
+"clues": [
+"I make up only about 2% of your body weight, yet I consume 20% of your body's oxygen and energy.",
+"I contain roughly 86 billion neurons transmitting electrical impulses.",
+"I am protected inside your skull."
+],
+"options": ["The Brain", "The Spinal Cord", "The Thyroid", "The Cerebellum"],
+"answerIndex": 0,
+"funFact": "The human brain itself has no pain receptors—which is why surgeons can sometimes perform brain surgery while a patient is awake."
+},
+{
+"id": "hb-4",
+"clues": [
+"I am stronger ounce-for-ounce than concrete and support your entire upper body.",
+"I run from your hip down to your knee.",
+"I am the longest and strongest bone in the human body."
+],
+"options": ["The Tibia", "The Femur (Thighbone)", "The Humerus", "The Spine"],
+"answerIndex": 1,
+"funFact": "Babies are born with around 270 to 300 soft bones, which fuse together over time to leave adults with 206 bones."
+},
+{
+"id": "hb-5",
+"clues": [
+"I am a dome-shaped sheet of muscle located right beneath your lungs.",
+"When I suddenly spasm involuntarily, air rushes in and your vocal cords snap shut—causing hiccups!",
+"I am the primary muscle responsible for breathing."
+],
+"options": ["The Diaphragm", "The Bicep", "The Esophagus", "The Trachea"],
+"answerIndex": 0,
+"funFact": "When you inhale, your diaphragm contracts and moves downward to create space for your lungs to expand."
+},
+{
+"id": "hb-6",
+"clues": [
+"Despite my name, I am actually much longer than my 'large' neighbor—measuring around 6 meters (20 feet).",
+"My inner lining is covered in millions of tiny finger-like projections called villi.",
+"I am where 90% of nutrient absorption from food takes place."
+],
+"options": ["The Small Intestine", "The Large Intestine", "The Stomach", "The Liver"],
+"answerIndex": 0,
+"funFact": "If you unfolded all the microscopic villi inside your small intestine, its surface area would cover a full tennis court."
+},
+{
+"id": "hb-7",
+"clues": [
+"I contain 96% mineral content, making me the hardest substance in the entire human body.",
+"Unlike bones, I cannot naturally regrow once I am chipped or worn away.",
+"I am the protective white outer layer of your teeth."
+],
+"options": ["Tooth Enamel", "Cartilage", "Dentin", "Keratin"],
+"answerIndex": 0,
+"funFact": "Your tooth patterns—just like fingerprints and tongue prints—are completely unique to you."
+},
+{
+"id": "hb-8",
+"clues": [
+"Your left version of me is slightly smaller than your right version to make room for your heart.",
+"I contain around 300 to 500 million tiny air sacs called alveoli.",
+"I transfer oxygen from the air into your bloodstream."
+],
+"options": ["The Lungs", "The Kidneys", "The Tonsils", "The Sinuses"],
+"answerIndex": 0,
+"funFact": "Your lungs are the only organs in the human body capable of floating on water."
+},
+{
+"id": "hb-9",
+"clues": [
+"I am the only solid internal organ in the human body capable of regenerating itself even if 75% is removed.",
+"I perform over 500 vital functions, including filtering toxins and producing bile.",
+"I sit in the upper right portion of your abdomen."
+],
+"options": ["The Liver", "The Spleen", "The Gallbladder", "The Appendix"],
+"answerIndex": 0,
+"funFact": "In ancient Greek mythology, Prometheus's eagle-pecked liver regrew every night—surprisingly close to biological reality!"
+},
+{
+"id": "hb-10",
+"clues": [
+"I am the only part of your body that has no direct blood supply—I get oxygen straight from the air and tears.",
+"I focus roughly 65% to 75% of all light entering your eye.",
+"I am the clear, dome-shaped front window of the human eye."
+],
+"options": ["The Cornea", "The Retina", "The Iris", "The Pupil"],
+"answerIndex": 0,
+"funFact": "Human eyes blink an average of 15 to 20 times per minute—over 4 million times a year!"
+},
+{
+"id": "hb-11",
+"clues": [
+"Named after a golden-yellow stone in Latin, I am the liquid portion of your blood making up 55% of its volume.",
+"I am 92% water and carry red blood cells, white blood cells, platelets, and nutrients.",
+"My name is shared with a fourth state of matter."
+],
+"options": ["Hemoglobin", "Plasma", "Lymph", "Serum"],
+"answerIndex": 1,
+"funFact": "Human blood makes up roughly 7% to 8% of your total body weight—about 5 liters in an average adult."
+},
+{
+"id": "hb-12",
+"clues": [
+"We are three tiny bones inside your middle ear—the hammer (malleus), anvil (incus), and stirrup (stapes).",
+"The stapes is no larger than a grain of rice, making us the smallest bones in the human body.",
+"We amplify sound vibrations from your eardrum to your inner ear."
+],
+"options": ["The Ossicles", "The Phalanges", "The Carpals", "The Tarsals"],
+"answerIndex": 0,
+"funFact": "Unlike most bones in your body, the ear ossicles are already fully grown to adult size at birth!"
+},
+{
+"id": "hb-13",
+"clues": [
+"We are two bean-shaped organs located near the middle of your back, just below your rib cage.",
+"We filter around 150 to 180 liters of blood every day to remove waste and extra fluid as urine.",
+"A healthy person can live normally with just one of us."
+],
+"options": ["The Kidneys", "The Adrenal Glands", "The Lungs", "The Ovaries"],
+"answerIndex": 0,
+"funFact": "Each kidney contains around 1 million microscopic filtering units called nephrons."
+},
+{
+"id": "hb-14",
+"clues": [
+"I am a J-shaped muscular sac that churns food using hydrochloric acid strong enough to dissolve metal.",
+"I protect myself from digesting my own walls by producing a fresh layer of mucus every two weeks.",
+"I sit between your esophagus and your small intestine."
+],
+"options": ["The Stomach", "The Pancreas", "The Gallbladder", "The Colon"],
+"answerIndex": 0,
+"funFact": "Your stomach lining completely replaces itself every 3 to 4 days to prevent its own acid from damaging it."
+},
+{
+"id": "hb-15",
+"clues": [
+"I am the colored ring surrounding the black pupil of your eye.",
+"Like a camera aperture, I expand and contract to control how much light enters your eye.",
+"My pattern is so unique that biometric scanners use me for security."
+],
+"options": ["The Iris", "The Retina", "The Sclera", "The Lens"],
+"answerIndex": 0,
+"funFact": "The word 'iris' comes from the Greek goddess of the rainbow because human eyes come in so many colors."
+},
+{
+"id": "hb-16",
+"clues": [
+"I am the tough, flexible fibrous protein that makes up your fingernails, toenails, and hair.",
+"I am the exact same protein that forms rhinoceros horns and bird feathers.",
+"My name starts with 'K'."
+],
+"options": ["Collagen", "Keratin", "Elastin", "Melanin"],
+"answerIndex": 1,
+"funFact": "Fingernails grow roughly three to four times faster than toenails—and grow faster on your dominant hand!"
+},
+{
+"id": "hb-17",
+"clues": [
+"I am the natural pigment produced by melanocyte cells that gives human skin, hair, and eyes their color.",
+"I protect your DNA by absorbing harmful ultraviolet (UV) rays from sunlight.",
+"My name comes from the Greek word 'melas', meaning dark or black."
+],
+"options": ["Keratin", "Melanin", "Carotene", "Hemoglobin"],
+"answerIndex": 1,
+"funFact": "Humans of all skin tones actually have roughly the same number of melanocyte cells—the difference is how much melanin those cells produce!"
+},
+{
+"id": "hb-18",
+"clues": [
+"We are specialized immune system cells—also called leukocytes—that defend your body against bacteria and viruses.",
+"Even though we make up only 1% of your blood, we rush to sites of infection and injury.",
+"We are named after our pale color."
+],
+"options": ["Red Blood Cells", "White Blood Cells", "Platelets", "Neurons"],
+"answerIndex": 1,
+"funFact": "A single drop of human blood contains between 7,000 and 25,000 white blood cells."
+},
+{
+"id": "hb-19",
+"clues": [
+"I am the light-sensitive layer of tissue lining the back inside wall of your eyeball.",
+"I contain millions of photoreceptor cells called 'rods' (for low-light vision) and 'cones' (for color vision).",
+"I convert light images into electrical signals sent along the optic nerve to your brain."
+],
+"options": ["The Cornea", "The Retina", "The Pupil", "The Optic Disc"],
+"answerIndex": 1,
+"funFact": "Images actually project upside-down onto your retina—your brain automatically flips them right-side up!"
+},
+{
+"id": "hb-20",
+"clues": [
+"I am a leaf-shaped organ tucked behind your stomach that produces digestive enzymes and hormones.",
+"My specialized 'Islets of Langerhans' cells produce insulin and glucagon to regulate blood sugar.",
+"When I stop producing enough insulin, diabetes occurs."
+],
+"options": ["The Spleen", "The Pancreas", "The Thyroid", "The Gallbladder"],
+"answerIndex": 1,
+"funFact": "The pancreas is unique because it functions as both an exocrine digestive gland and an endocrine hormone gland."
+},
+{
+"id": "hb-21",
+"clues": [
+"I am a column of 33 interlocking bones (vertebrae) running from the base of your skull to your pelvis.",
+"I protect your spinal cord and allow you to stand upright, bend, and twist.",
+"Because fluid-filled discs compress during the day, you are actually about 1 centimeter taller in the morning than at night!"
+],
+"options": ["The Rib Cage", "The Spine (Backbone)", "The Pelvis", "The Clavicle"],
+"answerIndex": 1,
+"funFact": "Astronauts in space temporarily grow up to 5 centimeters (2 inches) taller because gravity isn't compressing their spinal discs!"
+},
+{
+"id": "hb-22",
+"clues": [
+"We are the tiny cell fragments in your blood that rush together to form a clot whenever you get a cut.",
+"Without us, even a tiny paper cut wouldn't stop bleeding.",
+"Our name comes from our tiny plate-like shape."
+],
+"options": ["Platelets", "Plasma", "Antibodies", "Alveoli"],
+"answerIndex": 0,
+"funFact": "Platelets live for only about 8 to 10 days before being replaced by new ones made in your bone marrow."
+},
+{
+"id": "hb-23",
+"clues": [
+"I am a soft, spongy tissue found inside the hollow centers of large bones like your hips and thighs.",
+"I act as your body's blood-cell factory, producing 200 billion new red blood cells every single day.",
+"My name is Bone..."
+],
+"options": ["Bone Cartilage", "Bone Marrow", "Bone Enamel", "Bone Tendon"],
+"answerIndex": 1,
+"funFact": "Red bone marrow produces red blood cells, white blood cells, and platelets, while yellow marrow stores healthy fats."
+},
+{
+"id": "hb-24",
+"clues": [
+"I am a butterfly-shaped endocrine gland located at the front of your neck just below your Adam's apple.",
+"I produce hormones that control your body's metabolism, heart rate, and energy levels.",
+"I need dietary iodine to function properly."
+],
+"options": ["The Pituitary Gland", "The Thyroid Gland", "The Thymus", "The Pineal Gland"],
+"answerIndex": 1,
+"funFact": "The thyroid is named after the Greek word 'thyreos', meaning 'shield', because of the shape of the cartilage nearby."
+},
+{
+"id": "hb-25",
+"clues": [
+"I am a small, snail-shell-shaped spiral tube deep inside your inner ear.",
+"Filled with fluid and thousands of microscopic hair cells, I translate sound vibrations into nerve impulses.",
+"My name comes from the Greek word for 'snail'."
+],
+"options": ["The Eardrum", "The Cochlea", "The Eustachian Tube", "The Semicircular Canal"],
+"answerIndex": 1,
+"funFact": "Next to the cochlea sit three fluid-filled semicircular canals that act as your body's internal gyroscope for balance!"
+},
+{
+"id": "hb-26",
+"clues": [
+"I am a flexible, rubbery connective tissue that cushions joints and gives shape to your nose and outer ears.",
+"Unlike bone, I contain no blood vessels or nerves.",
+"Sharks have skeletons made entirely out of me."
+],
+"options": ["Tendon", "Cartilage", "Ligament", "Collagen"],
+"answerIndex": 1,
+"funFact": "Your ears and nose appear to keep growing slightly as you age because gravity slowly stretches their cartilage over decades!"
+},
+{
+"id": "hb-27",
+"clues": [
+"I am the iron-containing protein inside red blood cells that binds to oxygen in your lungs.",
+"My iron atoms are the reason human blood looks bright red when oxygenated.",
+"I carry oxygen to every tissue in your body and bring carbon dioxide back."
+],
+"options": ["Insulin", "Hemoglobin", "Keratin", "Adrenaline"],
+"answerIndex": 1,
+"funFact": "Each red blood cell contains around 270 million hemoglobin molecules!"
+},
+{
+"id": "hb-28",
+"clues": [
+"I am a hormone released by your adrenal glands during sudden excitement, fear, or danger.",
+"I trigger the 'fight-or-flight' response—speeding up your heart rate, dilating pupils, and boosting energy.",
+"Thrill-seekers are often called 'junkies' for me."
+],
+"options": ["Melatonin", "Adrenaline (Epinephrine)", "Serotonin", "Dopamine"],
+"answerIndex": 1,
+"funFact": "Adrenaline temporarily redirects blood flow away from your digestive system and straight toward your muscles and brain."
+},
+{
+"id": "hb-29",
+"clues": [
+"I am a clear, watery fluid produced by glands in your mouth—about 1 to 1.5 liters every day.",
+"I contain the enzyme amylase, which starts breaking down starches the moment you chew.",
+"Without me dissolving food molecules, your taste buds couldn't taste anything!"
+],
+"options": ["Bile", "Saliva", "Mucus", "Plasma"],
+"answerIndex": 1,
+"funFact": "Over an average lifetime, a human produces enough saliva to fill two full-sized swimming pools!"
+},
+{
+"id": "hb-30",
+"clues": [
+"I am a pea-sized 'master gland' located at the base of your brain.",
+"I secrete growth hormone and regulate almost every other hormone-producing gland in your body.",
+"My name starts with 'P'."
+],
+"options": ["The Pineal Gland", "The Pituitary Gland", "The Thyroid Gland", "The Hypothalamus"],
+"answerIndex": 1,
+"funFact": "Despite being no bigger than a pea, the pituitary gland controls growth, blood pressure, metabolism, and water balance."
+}
+]
+},
+{
+"id": "riddles",
+"title": "Riddles & Everyday Objects \"What Am I?\"",
+"pillar": "History, Science & Life",
+"ageTag": "Family & Kids",
+"icon": "puzzle",
+"cards": [
+{
+"id": "ri-1",
+"clues": [
+"I have cities, but no houses; mountains, but no trees; and water, but no fish.",
+"I show you roads, borders, and oceans without ever getting wet.",
+"Travelers fold me up or open me on a phone to find their way."
+],
+"options": ["A Globe", "A Map", "A Compass", "A Postcard"],
+"answerIndex": 1,
+"funFact": "The oldest known surviving world map is the Babylonian Imago Mundi, carved onto a clay tablet around 600 BC."
+},
+{
+"id": "ri-2",
+"clues": [
+"The more of me you take, the more of me you leave behind.",
+"I follow you wherever you walk on sand, snow, or mud.",
+"Detectives often measure me at a crime scene."
+],
+"options": ["Shadows", "Footsteps", "Memories", "Time"],
+"answerIndex": 1,
+"funFact": "Humans take an average of 5,000 to 7,500 footsteps every single day."
+},
+{
+"id": "ri-3",
+"clues": [
+"I have keys that open no locks, space without any rooms, and you can enter without going inside.",
+"I have 'Escape' and 'Shift' but I never go anywhere.",
+"You tap on me to type messages on a computer."
+],
+"options": ["A Piano", "A Computer Keyboard", "A Safe", "A Typewriter"],
+"answerIndex": 1,
+"funFact": "The QWERTY keyboard layout was designed in the 1870s to prevent mechanical typewriter jams."
+},
+{
+"id": "ri-4",
+"clues": [
+"I get wetter and wetter the more I dry.",
+"I hang on a rack in your bathroom or lie on the sand at the beach.",
+"You wrap me around yourself after a shower."
+],
+"options": ["A Sponge", "A Towel", "Soap", "An Umbrella"],
+"answerIndex": 1,
+"funFact": "Terrycloth cotton towels were first mass-produced in Bursa, Turkey, in the 17th century."
+},
+{
+"id": "ri-5",
+"clues": [
+"I have hands that wave at you all day, yet I have no arms or fingers.",
+"I have a face that never smiles or frowns, marked with twelve numbers.",
+"I hang on your wall or sit on your wrist to tell you the time."
+],
+"options": ["A Clock", "A Calendar", "A Mirror", "A Thermometer"],
+"answerIndex": 0,
+"funFact": "Clock hands move clockwise because early mechanical clocks mimicked the shadow movement of sundials in the Northern Hemisphere."
+},
+{
+"id": "ri-6",
+"clues": [
+"I am full of holes, yet I can still hold plenty of water.",
+"I soak up spills on kitchen counters and lather up soap in the sink.",
+"I am named after a simple sea creature."
+],
+"options": ["A Strainer", "A Sponge", "A Bucket", "A Mop"],
+"answerIndex": 1,
+"funFact": "Natural sea sponges were used for bathing and painting for thousands of years before cellulose sponges were invented in the 1930s."
+},
+{
+"id": "ri-7",
+"clues": [
+"I speak without a mouth and hear without ears.",
+"I have no body of my own, yet I come alive when you shout inside a canyon or empty room.",
+"I repeat your exact words back to you."
+],
+"options": ["An Echo", "The Wind", "A Radio", "A Shadow"],
+"answerIndex": 0,
+"funFact": "Sound travels at roughly 343 meters per second, so a wall 17 meters away creates a 0.1-second echo delay."
+},
+{
+"id": "ri-8",
+"clues": [
+"I have a spine and many leaves, yet I am neither a person nor a tree.",
+"I stay silent on a shelf until you open me up and read my stories.",
+"Libraries are filled with millions of me."
+],
+"options": ["A Book", "A Newspaper", "A Notebook", "A Magazine"],
+"answerIndex": 0,
+"funFact": "The word 'book' comes from the Old English 'bōc', which originally referred to beechwood tablets used for writing."
+},
+{
+"id": "ri-9",
+"clues": [
+"I follow you everywhere during the sunny day, mimicking every move you make.",
+"I shrink to almost nothing at noon and stretch giant-sized at sunset.",
+"As soon as the lights go out, I vanish completely."
+],
+"options": ["Your Reflection", "Your Shadow", "Your Footprint", "Your Twin"],
+"answerIndex": 1,
+"funFact": "In ancient Greece, Sundials used shadows to tell time long before mechanical clocks existed."
+},
+{
+"id": "ri-10",
+"clues": [
+"I am tall when I am young, and I become shorter and shorter the older I get.",
+"I glow brightly in the dark while slowly weeping tears of wax.",
+"You blow me out on top of your birthday cake."
+],
+"options": ["A Pencil", "A Candle", "A Matchstick", "Chalk"],
+"answerIndex": 1,
+"funFact": "The tradition of putting candles on birthday cakes dates back to ancient Greece, where honey cakes were lit to honor Artemis."
+},
+{
+"id": "ri-11",
+"clues": [
+"I have a neck but no head, and two arms but no hands.",
+"I have buttons or a zipper down my front, and a collar around my top.",
+"You wear me over your upper body every day."
+],
+"options": ["A Bottle", "A Shirt", "A Guitar", "A Coat Hanger"],
+"answerIndex": 1,
+"funFact": "Men's shirts traditionally button on the right and women's on the left—a custom dating back to when wealthy women were dressed by maids!"
+},
+{
+"id": "ri-12",
+"clues": [
+"I have a bed, yet I never sleep; I have a mouth, yet I never speak.",
+"I run endlessly toward the sea without ever walking or getting tired.",
+"Boats float on my back and bridges cross over me."
+],
+"options": ["A River", "A Road", "A Cloud", "The Wind"],
+"answerIndex": 0,
+"funFact": "The Nile and the Amazon are the two longest rivers on Earth, both stretching over 6,400 kilometers."
+},
+{
+"id": "ri-13",
+"clues": [
+"What has to be broken before you can ever use it?",
+"I have a fragile white or brown shell protecting a yellow center inside.",
+"You crack me into a frying pan for breakfast or into cake batter."
+],
+"options": ["A Coconut", "An Egg", "A Walnut", "A Glow Stick"],
+"answerIndex": 1,
+"funFact": "An eggshell contains up to 17,000 tiny microscopic pores that allow air and moisture to pass through."
+},
+{
+"id": "ri-14",
+"clues": [
+"I have 88 black and white keys, yet I cannot unlock a single door.",
+"Inside my wooden body, tiny felt hammers strike steel strings when your fingers press down.",
+"Mozart, Beethoven, and Elton John played me."
+],
+"options": ["An Accordion", "A Piano", "A Harp", "An Organ"],
+"answerIndex": 1,
+"funFact": "The piano's original Italian name was 'gravicèmbalo col piano e forte'—meaning 'harpsichord with soft and loud'!"
+},
+{
+"id": "ri-15",
+"clues": [
+"I have teeth, yet I never bite or chew any food.",
+"I run smoothly through tangles and knots to keep your hair neat.",
+"I fit easily inside a pocket or bathroom drawer."
+],
+"options": ["A Saw", "A Comb", "A Zipper", "A Fork"],
+"answerIndex": 1,
+"funFact": "Archaeologists have discovered 5,000-year-old combs carved from ivory and bone in ancient Egypt and Persia."
+},
+{
+"id": "ri-16",
+"clues": [
+"I have a single eye, yet I cannot see a thing.",
+"I pull long threads behind me through cloth to mend tears or sew buttons.",
+"I am thin, shiny, sharp, and often kept inside a pincushion."
+],
+"options": ["A Sewing Needle", "A Hurricane", "A Potato", "A Safety Pin"],
+"answerIndex": 0,
+"funFact": "The oldest known sewing needles were carved from animal bones over 40,000 years ago."
+},
+{
+"id": "ri-17",
+"clues": [
+"I travel all around the world while staying stuck in one corner.",
+"I wear a tiny picture on my front and sticky glue on my back.",
+"You stick me onto an envelope before mailing a letter."
+],
+"options": ["A Postcard", "A Postage Stamp", "A Sticker", "A Passport"],
+"answerIndex": 1,
+"funFact": "The world's first adhesive postage stamp was Britain's 'Penny Black', issued in May 1840 featuring Queen Victoria."
+},
+{
+"id": "ri-18",
+"clues": [
+"I go up whenever the rain comes down.",
+"I fold up neatly like a cane when the sky turns sunny.",
+"You hold my curved handle above your head to stay dry."
+],
+"options": ["A Raincoat", "An Umbrella", "A Tent", "A Windshield Wiper"],
+"answerIndex": 1,
+"funFact": "The word 'umbrella' comes from the Latin 'umbra', meaning 'shade'—because ancient umbrellas were originally used to block hot sun, not rain!"
+},
+{
+"id": "ri-19",
+"clues": [
+"If you drop me, I am sure to crack—but if you smile at me, I will always smile right back.",
+"I hang on bathroom and bedroom walls coated with reflective silver backing.",
+"You look into me every morning when brushing your hair or teeth."
+],
+"options": ["A Window", "A Mirror", "A Camera", "A Puddle"],
+"answerIndex": 1,
+"funFact": "Modern glass mirrors coated with metallic silver were invented in 1835 by German chemist Justus von Liebig."
+},
+{
+"id": "ri-20",
+"clues": [
+"I have four legs, a back, and sometimes two arms, yet I cannot walk or hug.",
+"I stand around dining tables and desks waiting patiently for someone to take a load off.",
+"You sit down on me."
+],
+"options": ["A Table", "A Chair", "A Sofa", "A Bed"],
+"answerIndex": 1,
+"funFact": "In ancient Egypt and Rome, chairs were symbols of high status and authority—which is why the leader of a meeting is still called the 'Chairperson'!"
+},
+{
+"id": "ri-21",
+"clues": [
+"I am as light as a feather, yet even the strongest person in the world cannot hold me for more than a few minutes.",
+"You take me in every few seconds without even thinking about it.",
+"In cold winter air, you can briefly see me as a misty puff."
+],
+"options": ["A Bubble", "Your Breath", "A Cloud", "Smoke"],
+"answerIndex": 1,
+"funFact": "An average person takes around 20,000 breaths every single day."
+},
+{
+"id": "ri-22",
+"clues": [
+"I have a thumb and four fingers, yet I am not alive and have no bones or skin.",
+"I come in pairs and keep your hands warm in winter or protected while washing dishes.",
+"Baseball players and boxers wear specialized versions of me."
+],
+"options": ["A Mitten", "A Glove", "A Sock", "A Puppet"],
+"answerIndex": 1,
+"funFact": "Woolen gloves were found inside the 3,300-year-old tomb of Egyptian Pharaoh Tutankhamun!"
+},
+{
+"id": "ri-23",
+"clues": [
+"I have no voice, yet I can tell you every word, joke, and story ever written.",
+"I wear a yellow wooden coat around a dark graphite heart, with a pink rubber hat on top.",
+"You sharpen me to write or draw on paper."
+],
+"options": ["A Pen", "A Pencil", "A Crayon", "A Paintbrush"],
+"answerIndex": 1,
+"funFact": "Despite being called 'pencil lead', pencils contain zero lead—they are made of non-toxic graphite mixed with clay!"
+},
+{
+"id": "ri-24",
+"clues": [
+"I have two lenses that sit on the bridge of your nose and hook behind your ears.",
+"I cannot see anything myself, yet I make blurry words and distant signs crystal clear for you.",
+"Optometrists prescribe me."
+],
+"options": ["Binoculars", "Eyeglasses (Spectacles)", "A Magnifying Glass", "Goggles"],
+"answerIndex": 1,
+"funFact": "Wearable eyeglasses were invented in northern Italy around 1286."
+},
+{
+"id": "ri-25",
+"clues": [
+"I start out solid and cold inside a tray, turn into a liquid at room temperature, and vanish into gas if boiled.",
+"I clink inside your glass of juice or soda on a hot summer day.",
+"I am frozen water."
+],
+"options": ["Snow", "An Ice Cube", "Hail", "Frost"],
+"answerIndex": 1,
+"funFact": "Unlike almost every other substance, water expands when it freezes—which is why ice cubes float!"
+},
+{
+"id": "ri-26",
+"clues": [
+"I have a tongue that cannot taste, a sole that cannot feel, and laces that tie in a bow.",
+"I come in pairs and protect your feet whenever you walk, run, or play sports.",
+"You put socks on right before slipping into me."
+],
+"options": ["A Sandal", "A Shoe", "A Slipper", "A Skate"],
+"answerIndex": 1,
+"funFact": "Until the 19th century, most shoes were made straight—meaning there was no difference between a left shoe and a right shoe!"
+},
+{
+"id": "ri-27",
+"clues": [
+"I am always coming, yet I never actually arrive today.",
+"As soon as you wake up in me, people immediately call me 'Today'!",
+"I am the day right after today."
+],
+"options": ["Yesterday", "Tomorrow", "Midnight", "Next Week"],
+"answerIndex": 1,
+"funFact": "The word 'tomorrow' comes from the Old English 'tōmorgen', meaning 'on the morning'."
+},
+{
+"id": "ri-28",
+"clues": [
+"I have two sharp blades joined by a screw in the middle and two loops for your thumb and fingers.",
+"I snip paper, ribbon, wrapping paper, and hair—and you should never run while holding me!",
+"My name is always plural."
+],
+"options": ["Pliers", "Scissors", "Tweezers", "Tongs"],
+"answerIndex": 1,
+"funFact": "Early spring-loaded shears date back to ancient Mesopotamia over 3,000 years ago."
+},
+{
+"id": "ri-29",
+"clues": [
+"I have no lungs, yet I need air to stay alive; I have no mouth, yet water kills me.",
+"I dance brightly in fireplaces, campfires, and on stove burners.",
+"I give off both heat and light."
+],
+"options": ["Smoke", "Fire", "Electricity", "Steam"],
+"answerIndex": 1,
+"funFact": "A candle flame burns blue at the bottom where oxygen is plentiful and yellow higher up where glowing carbon soot particles form."
+},
+{
+"id": "ri-30",
+"clues": [
+"I am shaped like a giant upside-down bowl across the sky after a sunny rainstorm.",
+"I display seven bands of color—red, orange, yellow, green, blue, indigo, and violet—yet you can never walk under me.",
+"Sunlight refracting through raindrops creates me."
+],
+"options": ["A Cloud", "A Rainbow", "The Horizon", "A Sunset"],
+"answerIndex": 1,
+"funFact": "From an airplane high above the ground, a rainbow actually appears as a complete full circle rather than an arch!"
+}
+]
+}
+]

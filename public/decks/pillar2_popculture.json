@@ -1,0 +1,1697 @@
+[
+{
+"id": "animation",
+"title": "Animated Movies & Classic Cartoons",
+"pillar": "Pop Culture & Entertainment",
+"ageTag": "Family & Kids",
+"icon": "film",
+"cards": [
+{
+"id": "am-1",
+"clues": [
+"Released in 1995, I was the first feature-length film created entirely with computer animation.",
+"My story revolves around a pull-string cowboy doll who feels threatened by a new space ranger.",
+"My iconic theme song is 'You've Got a Friend in Me'."
+],
+"options": ["Finding Nemo", "Toy Story", "Monsters, Inc.", "Shrek"],
+"answerIndex": 1,
+"funFact": "Woody was originally drafted as a sarcastic ventriloquist dummy before Pixar reimagined him as a loyal cowboy."
+},
+{
+"id": "am-2",
+"clues": [
+"My story is loosely inspired by William Shakespeare's tragedy Hamlet.",
+"Elton John and Tim Rice wrote my award-winning songs, including 'Hakuna Matata'.",
+"I follow a young cub named Simba reclaiming Pride Rock."
+],
+"options": ["The Jungle Book", "The Lion King", "Tarzan", "Madagascar"],
+"answerIndex": 1,
+"funFact": "The wildebeest stampede scene in The Lion King took animators nearly three years to create."
+},
+{
+"id": "am-3",
+"clues": [
+"My soundtrack features 'Let It Go', which won the Academy Award for Best Original Song.",
+"I am set in the Scandinavian-inspired kingdom of Arendelle.",
+"I follow sisters Elsa and Anna alongside a cheerful snowman named Olaf."
+],
+"options": ["Tangled", "Frozen", "Brave", "Moana"],
+"answerIndex": 1,
+"funFact": "Elsa was originally written as a villain until the songwriters composed 'Let It Go', inspiring a complete rewrite."
+},
+{
+"id": "am-4",
+"clues": [
+"I won the very first Academy Award for Best Animated Feature in 2002.",
+"My main character lives happily in a swamp until fairy-tale creatures invade his home.",
+"I star a grumpy green ogre and a chatty donkey."
+],
+"options": ["Shrek", "How to Train Your Dragon", "Kung Fu Panda", "Ice Age"],
+"answerIndex": 0,
+"funFact": "Shrek is based on a 1990 children's picture book by William Steig."
+},
+{
+"id": "am-5",
+"clues": [
+"Directed by Hayao Miyazaki, I won the Oscar for Best Animated Feature in 2003.",
+"My 10-year-old heroine Chihiro must work in a bathhouse for spirits to save her parents.",
+"I am Studio Ghibli's highest-grossing classic film."
+],
+"options": ["My Neighbor Totoro", "Spirited Away", "Princess Mononoke", "Howl's Moving Castle"],
+"answerIndex": 1,
+"funFact": "Hayao Miyazaki wrote Spirited Away without a completed script, creating the story storyboard by storyboard."
+},
+{
+"id": "am-6",
+"clues": [
+"I debuted in the 1928 short film 'Steamboat Willie', one of the first cartoons with synchronized sound.",
+"Walt Disney originally planned to name me 'Mortimer' before his wife suggested a friendlier name.",
+"I am Disney's iconic mascot wearing red shorts, yellow shoes, and white gloves."
+],
+"options": ["Bugs Bunny", "Mickey Mouse", "Donald Duck", "Goofy"],
+"answerIndex": 1,
+"funFact": "Walt Disney himself provided the original voice of Mickey Mouse for nearly 20 years."
+},
+{
+"id": "am-7",
+"clues": [
+"I follow an overprotective clownfish crossing the Great Barrier Reef with a forgetful regal blue tang.",
+"Together they search for the address 'P. Sherman, 42 Wallaby Way, Sydney'.",
+"I am Pixar's 2003 underwater adventure."
+],
+"options": ["Shark Tale", "Finding Nemo", "The Little Mermaid", "Luca"],
+"answerIndex": 1,
+"funFact": "To make the underwater lighting look believable, Pixar animators took scuba diving lessons in Hawaii."
+},
+{
+"id": "am-8",
+"clues": [
+"My protagonist is a 12-year-old boy named Miguel who dreams of becoming a musician despite his family's ban.",
+"I take place during Mexico's vibrant Día de los Muertos (Day of the Dead).",
+"My signature song is 'Remember Me'."
+],
+"options": ["Encanto", "Coco", "The Book of Life", "Rio"],
+"answerIndex": 1,
+"funFact": "Pixar's team spent three years researching Mexican music, folk art, and family traditions in Oaxaca and Michoacán."
+},
+{
+"id": "am-9",
+"clues": [
+"I first appeared in 1940 munching a carrot and asking, 'Eh, what's up, doc?'",
+"I frequently outsmart hunters like Elmer Fudd and Yosemite Sam.",
+"I am Warner Bros.' wise-cracking gray-and-white rabbit."
+],
+"options": ["Bugs Bunny", "Daffy Duck", "Roger Rabbit", "Peter Rabbit"],
+"answerIndex": 0,
+"funFact": "Bugs Bunny was the first cartoon character to receive a star on the Hollywood Walk of Fame."
+},
+{
+"id": "am-10",
+"clues": [
+"Released in 1937, I was Disney's very first full-length cel-animated feature film.",
+"My villainous stepmother asks her Magic Mirror who is the 'fairest of them all'.",
+"I tell the story of a princess who befriends seven cheerful miners."
+],
+"options": ["Cinderella", "Snow White and the Seven Dwarfs", "Sleeping Beauty", "Beauty and the Beast"],
+"answerIndex": 1,
+"funFact": "Walt Disney received one full-sized Oscar statuette and seven miniature ones at the 1939 Academy Awards."
+},
+{
+"id": "am-11",
+"clues": [
+"Created by marine science educator Stephen Hillenburg in 1999, I live in Bikini Bottom.",
+"I keep a meowing pet snail named Gary and flip Krabby Patties.",
+"I am a porous yellow sea sponge living in a pineapple under the sea."
+],
+"options": ["Patrick Star", "SpongeBob SquarePants", "Squidward Tentacles", "Gumball"],
+"answerIndex": 1,
+"funFact": "Real-life sea sponges have no brains, hearts, or eyes—unlike SpongeBob!"
+},
+{
+"id": "am-12",
+"clues": [
+"I am an elderly balloon salesman who ties thousands of helium balloons to his house to fly to Paradise Falls.",
+"An overly enthusiastic Junior Wilderness Explorer named Russell accidentally stows away on my porch.",
+"I am Pixar's 2009 adventure featuring a talking dog named Dug."
+],
+"options": ["WALL-E", "Up", "Soul", "Inside Out"],
+"answerIndex": 1,
+"funFact": "Up was only the second animated film in history to be nominated for the Best Picture Oscar (after Beauty and the Beast)."
+},
+{
+"id": "am-13",
+"clues": [
+"We debuted in 1940 in a theatrical short called 'Puss Gets the Boot' created by Hanna and Barbera.",
+"Our slapstick chases rarely feature spoken dialogue, relying on orchestral music and sound effects.",
+"We are a perennial cat-and-mouse rival duo."
+],
+"options": ["Itchy & Scratchy", "Tom and Jerry", "Sylvester & Tweety", "Pinky and the Brain"],
+"answerIndex": 1,
+"funFact": "Tom and Jerry won seven Academy Awards for Best Animated Short Film—tying Walt Disney's Silly Symphonies."
+},
+{
+"id": "am-14",
+"clues": [
+"I am a Parisian rat with an extraordinary sense of smell who dreams of becoming a gourmet chef.",
+"I hide beneath the toque hat of a clumsy kitchen garbage boy named Linguini, steering him by his hair.",
+"I star in Pixar's 2007 culinary comedy."
+],
+"options": ["Stuart Little", "Ratatouille", "Flushed Away", "The Tale of Despereaux"],
+"answerIndex": 1,
+"funFact": "Pixar animators spent months working in real French kitchens and studying hundreds of real rats to animate Remy accurately."
+},
+{
+"id": "am-15",
+"clues": [
+"Set inside the mind of an 11-year-old girl named Riley moving to San Francisco.",
+"My main characters are Joy, Sadness, Anger, Fear, and Disgust.",
+"I am Pixar's 2015 exploration of human emotions."
+],
+"options": ["Soul", "Inside Out", "Turning Red", "Onward"],
+"answerIndex": 1,
+"funFact": "Neuroscientists and psychologists consulted closely with Pixar to ensure the portrayal of memory and emotion felt authentic."
+},
+{
+"id": "am-16",
+"clues": [
+"Created by Joe Ruby and Ken Spears in 1969, I am a talking Great Dane who loves snacks.",
+"I travel in the Mystery Machine with Fred, Daphne, Velma, and Shaggy.",
+"I always say 'Ruh-roh!' before unmasking ghostly villains."
+],
+"options": ["Clifford", "Scooby-Doo", "Snoopy", "Pluto"],
+"answerIndex": 1,
+"funFact": "Scooby-Doo got his name from Frank Sinatra's scat singing ('doo-be-doo-be-doo') at the end of 'Strangers in the Night'."
+},
+{
+"id": "am-17",
+"clues": [
+"I am a young Polynesian chief's daughter chosen by the ocean to restore the heart of Te Fiti.",
+"I sail across the Pacific with a demigod named Maui and a dim-witted rooster named Heihei.",
+"Lin-Manuel Miranda co-wrote my hit song 'How Far I'll Go'."
+],
+"options": ["Pocahontas", "Moana", "Raya and the Last Dragon", "Lilo & Stitch"],
+"answerIndex": 1,
+"funFact": "In many European countries, the film was titled 'Vaiana' due to trademark conflicts."
+},
+{
+"id": "am-18",
+"clues": [
+"I am a clumsy giant panda adopted by a goose who runs a noodle shop in the Valley of Peace.",
+"Master Oogway unexpectedly chooses me as the prophesied Dragon Warrior.",
+"Voiced by Jack Black, I train alongside the Furious Five."
+],
+"options": ["Turning Red", "Kung Fu Panda", "Brother Bear", "We Bare Bears"],
+"answerIndex": 1,
+"funFact": "DreamWorks animators took real kung fu classes to understand the stances and movements of each animal martial arts style."
+},
+{
+"id": "am-19",
+"clues": [
+"Set in the magical Colombian mountain town of Encanto, every child in the Madrigal family receives a gift—except me.",
+"My family avoids talking about my Uncle Bruno, who sees visions of the future.",
+"I am 15-year-old Mirabel, trying to save our cracking magical house, Casita."
+],
+"options": ["Coco", "Encanto", "Vivo", "Ferdinand"],
+"answerIndex": 1,
+"funFact": "'We Don't Talk About Bruno' became Disney's first-ever song to reach #1 on the US Billboard Hot 100 since 'A Whole New World' in 1993."
+},
+{
+"id": "am-20",
+"clues": [
+"I am the last functioning waste-allocation robot left on an abandoned, trash-covered Earth in the year 2805.",
+"I collect trinkets like a Rubik's Cube and a Zippo lighter while watching 'Hello, Dolly!'",
+"I fall in love with a sleek white probe robot named EVE."
+],
+"options": ["The Iron Giant", "WALL-E", "Big Hero 6", "Robots"],
+"answerIndex": 1,
+"funFact": "There is almost zero spoken dialogue during the entire first 39 minutes of WALL-E."
+},
+{
+"id": "am-21",
+"clues": [
+"Created by Charles M. Schulz in 1950, I am Charlie Brown's imaginative black-and-white beagle.",
+"I sleep on top of my red doghouse and daydream of being a World War I Flying Ace.",
+"My best friend is a tiny yellow bird named Woodstock."
+],
+"options": ["Gromit", "Snoopy", "Odie", "Brian Griffin"],
+"answerIndex": 1,
+"funFact": "NASA named its Apollo 10 Lunar Module 'Snoopy' in May 1969, and awards the Silver Snoopy medal for spaceflight safety."
+},
+{
+"id": "am-22",
+"clues": [
+"Set on the Viking island of Berk, my hero Hiccup befriends a rare Night Fury dragon instead of slaying it.",
+"Hiccup crafts a prosthetic tail fin so his injured black dragon can fly again.",
+"I am DreamWorks' 2010 hit featuring Toothless."
+],
+"options": ["Brave", "How to Train Your Dragon", "Pete's Dragon", "The Croods"],
+"answerIndex": 1,
+"funFact": "Toothless's behavior and body language were modeled after a mix of cats, dogs, horses, and black panthers."
+},
+{
+"id": "am-23",
+"clues": [
+"I am a wooden puppet carved by an Italian woodcarver named Geppetto.",
+"The Blue Fairy promises I can become a real boy if I prove brave, truthful, and unselfish.",
+"Whenever I tell a lie, my nose grows longer."
+],
+"options": ["Toy Story", "Pinocchio", "Peter Pan", "The Jungle Book"],
+"answerIndex": 1,
+"funFact": "Released in 1940, Pinocchio was the first animated feature to win competitive Academy Awards (for Best Original Score and 'When You Wish Upon a Star')."
+},
+{
+"id": "am-24",
+"clues": [
+"Set in the city of Monstropolis, our company harvests children's screams to power the city—until we discover laughter is 10 times stronger.",
+"My heroes are a giant furry blue monster named Sulley and his one-eyed green best friend Mike Wazowski.",
+"A human toddler named Boo sneaks into our world."
+],
+"options": ["Hotel Transylvania", "Monsters, Inc.", "Despicable Me", "The Incredibles"],
+"answerIndex": 1,
+"funFact": "Sulley had over 2.3 million individual animated hairs, each rendered separately by Pixar's computers."
+},
+{
+"id": "am-25",
+"clues": [
+"Created by Aardman Animations in Bristol, England, we are made from plasticine clay using stop-motion.",
+"One of us is an eccentric cheese-loving inventor; the other is his silent, hyper-intelligent beagle.",
+"We starred in 'The Wrong Trousers' and 'A Grand Day Out'."
+],
+"options": ["Shaun the Sheep", "Wallace & Gromit", "Chicken Run", "Coraline"],
+"answerIndex": 1,
+"funFact": "Because stop-motion is so painstaking, Aardman animators typically produce only 2 to 3 seconds of finished footage per day."
+},
+{
+"id": "am-26",
+"clues": [
+"I am a retired super-villain named Gru who adopts three orphan girls as part of a plot to steal the Moon.",
+"My laboratory is staffed by hundreds of yellow, overall-wearing, gibberish-speaking henchmen.",
+"I launched the global Minions franchise in 2010."
+],
+"options": ["Megamind", "Despicable Me", "The Incredibles", "Boss Baby"],
+"answerIndex": 1,
+"funFact": "Minionese is a real mashup language improvised by directors Pierre Coffin and Chris Renaud using words from French, English, Spanish, Italian, and food menus!"
+},
+{
+"id": "am-27",
+"clues": [
+"Created by Japanese artist Sanrio in 1974, I am a British white bobtail kitten wearing a red bow.",
+"Despite my name, Sanrio officially describes me as a cheerful little girl who loves baking cookies and weighs 'three apples'.",
+"I have no visible mouth so fans can project their own feelings onto me."
+],
+"options": ["Hello Kitty", "My Melody", "Pucca", "Keroppi"],
+"answerIndex": 0,
+"funFact": "Hello Kitty's full fictional name is Kitty White, and she lives in suburban London with her parents and twin sister Mimmy."
+},
+{
+"id": "am-28",
+"clues": [
+"Set in a mammal metropolis where predators and prey live side by side.",
+"My hero Judy Hopps is the city's very first rabbit police officer, teaming up with con-artist fox Nick Wilde.",
+"Shakira voices the pop star Gazelle and sings 'Try Everything'."
+],
+"options": ["Sing", "Zootopia", "The Secret Life of Pets", "Robin Hood"],
+"answerIndex": 1,
+"funFact": "In the UK and Ireland, Zootopia was released under the title 'Zootropolis'."
+},
+{
+"id": "am-29",
+"clues": [
+"Created by British animation studio Astley Baker Davies in 2004, I am a cheerful little pink pig.",
+"I love jumping up and down in muddy puddles with my little brother George, Mummy Pig, and Daddy Pig.",
+"I am one of the most-watched preschool cartoons on Earth."
+],
+"options": ["Peppa Pig", "Bluey", "Babe", "Olivia"],
+"answerIndex": 0,
+"funFact": "Peppa Pig is broadcast in over 180 territories and has been translated into more than 40 languages."
+},
+{
+"id": "am-30",
+"clues": [
+"Created in Brisbane, Australia, in 2018, I am a six-year-old Blue Heeler puppy.",
+"I play imaginative games like 'Keepy Uppy' with my little sister Bingo, Mum Chilli, and Dad Bandit.",
+"I have become a global phenomenon loved by both kids and parents alike."
+],
+"options": ["Bluey", "PAW Patrol", "Clifford", "Blue's Clues"],
+"answerIndex": 0,
+"funFact": "Every episode of Bluey features subtle hidden 'long dog' Easter eggs tucked into the background artwork."
+}
+]
+},
+{
+"id": "heroes",
+"title": "Superheroes & Comic Legends",
+"pillar": "Pop Culture & Entertainment",
+"ageTag": "All Ages",
+"icon": "shield",
+"cards": [
+{
+"id": "sh-1",
+"clues": [
+"I gained my abilities after being bitten by a radioactive arachnid during a science exhibit.",
+"My motto is 'With great power comes great responsibility.'",
+"I am Queens teenager Peter Parker, swinging through New York on web-shooters."
+],
+"options": ["Batman", "Spider-Man", "Daredevil", "Ant-Man"],
+"answerIndex": 1,
+"funFact": "Stan Lee originally worried Spider-Man wouldn't sell because publishers thought teenagers could only be sidekicks."
+},
+{
+"id": "sh-2",
+"clues": [
+"Unlike most superheroes, I possess zero innate superpowers—relying on intellect, martial arts, and gadgets.",
+"My butler Alfred Pennyworth helps maintain my secret headquarters beneath Wayne Manor.",
+"I am Gotham City's 'Dark Knight'."
+],
+"options": ["Iron Man", "Batman", "Green Arrow", "The Punisher"],
+"answerIndex": 1,
+"funFact": "Batman debuted in Detective Comics #27 in May 1939, originally sporting purple gloves."
+},
+{
+"id": "sh-3",
+"clues": [
+"I am an Amazonian warrior princess sculpted from clay on the island of Themyscira.",
+"My signature gear includes bulletproof bracelets and the golden Lasso of Truth.",
+"I am DC Comics' iconic heroine Diana Prince."
+],
+"options": ["Supergirl", "Wonder Woman", "Black Widow", "Captain Marvel"],
+"answerIndex": 1,
+"funFact": "Wonder Woman's creator, William Moulton Marston, also invented an early prototype of the lie detector."
+},
+{
+"id": "sh-4",
+"clues": [
+"I was born Kal-El on the doomed planet Krypton and raised by farmers in Smallville, Kansas.",
+"Earth's yellow sun gives me flight, heat vision, and invulnerability, though green Kryptonite weakens me.",
+"I work as Daily Planet reporter Clark Kent."
+],
+"options": ["Superman", "Shazam", "The Flash", "Green Lantern"],
+"answerIndex": 0,
+"funFact": "When Superman first debuted in Action Comics #1 (1938), he couldn't fly—he could only leap an eighth of a mile!"
+},
+{
+"id": "sh-5",
+"clues": [
+"I rule the technologically advanced African nation of Wakanda, rich in Vibranium.",
+"I gain enhanced strength and senses after consuming the Heart-Shaped Herb.",
+"I am King T'Challa."
+],
+"options": ["Black Panther", "Luke Cage", "Falcon", "Blade"],
+"answerIndex": 0,
+"funFact": "Created by Stan Lee and Jack Kirby in 1966, Black Panther was the first superhero of African descent in mainstream American comics."
+},
+{
+"id": "sh-6",
+"clues": [
+"I built my first powered armor suit in captivity to save my own heart and escape.",
+"My AI assistant J.A.R.V.I.S. helps operate my red-and-gold exo-suits.",
+"I am billionaire genius inventor Tony Stark."
+],
+"options": ["Iron Man", "War Machine", "Cyborg", "Doctor Strange"],
+"answerIndex": 0,
+"funFact": "The 2008 Iron Man movie launched the entire Marvel Cinematic Universe."
+},
+{
+"id": "sh-7",
+"clues": [
+"I am a World War II super-soldier frozen in Arctic ice for decades before joining the Avengers.",
+"My circular shield is forged from an indestructible Vibranium alloy.",
+"I am Steve Rogers."
+],
+"options": ["Captain America", "Winter Soldier", "Thor", "Hawkeye"],
+"answerIndex": 0,
+"funFact": "Captain America's very first comic cover in 1941 famously depicted him punching Adolf Hitler."
+},
+{
+"id": "sh-8",
+"clues": [
+"I am a mutant with accelerated healing, animal-keen senses, and a skeleton bonded with Adamantium.",
+"Three retractable metal claws emerge from each of my hands.",
+"I am the X-Men hero known as Logan."
+],
+"options": ["Cyclops", "Wolverine", "Deadpool", "Sabretooth"],
+"answerIndex": 1,
+"funFact": "Wolverine first appeared in 1974 as a villain fighting the Incredible Hulk before joining the X-Men."
+},
+{
+"id": "sh-9",
+"clues": [
+"Exposed to massive gamma radiation during a bomb test, I transform whenever my heart rate spikes.",
+"The angrier I get, the stronger I become.",
+"I am physicist Dr. Bruce Banner's towering green alter ego."
+],
+"options": ["The Thing", "The Hulk", "Drax", "Beast"],
+"answerIndex": 1,
+"funFact": "The Hulk was originally colored gray in his 1962 debut issue, but printing ink inconsistencies led Stan Lee to switch him to green."
+},
+{
+"id": "sh-10",
+"clues": [
+"Forensic scientist Barry Allen gained my powers after being struck by lightning and doused in chemicals.",
+"I tap into the 'Speed Force' to run faster than the speed of light and vibrate through solid walls.",
+"I am Central City's scarlet speedster."
+],
+"options": ["Quicksilver", "The Flash", "Shazam", "Nightwing"],
+"answerIndex": 1,
+"funFact": "The Flash introduced the concept of the 'Multiverse' to superhero comics in the classic 1961 story 'Flash of Two Worlds'."
+},
+{
+"id": "sh-11",
+"clues": [
+"I am the Asgardian God of Thunder, son of Odin and brother to the trickster Loki.",
+"Only someone 'worthy' can lift my enchanted hammer Mjölnir.",
+"I wield lightning and travel across the Bifrost rainbow bridge."
+],
+"options": ["Thor", "Hercules", "Aquaman", "Vision"],
+"answerIndex": 0,
+"funFact": "In the comics, Thor originally had a human alter ego named Dr. Donald Blake."
+},
+{
+"id": "sh-12",
+"clues": [
+"I am Arthur Curry, half-human and half-Atlantean heir to the underwater throne of Atlantis.",
+"I can breathe underwater, swim at supersonic speeds, and communicate telepathically with sea life.",
+"I wield the golden Trident of Neptune."
+],
+"options": ["Namor", "Aquaman", "Poseidon", "Black Manta"],
+"answerIndex": 1,
+"funFact": "Aquaman debuted in 1941—nearly two decades before the Justice League was formed."
+},
+{
+"id": "sh-13",
+"clues": [
+"I am an African mutant princess who once lived as a thief on the streets of Cairo.",
+"I possess the omega-level ability to control the weather, summoning lightning, blizzards, and hurricanes.",
+"I am Ororo Munroe, a longtime leader of the X-Men."
+],
+"options": ["Jean Grey", "Storm", "Rogue", "Monica Rambeau"],
+"answerIndex": 1,
+"funFact": "Created in 1975, Storm was one of the first major Black female superheroes in comic book history."
+},
+{
+"id": "sh-14",
+"clues": [
+"After a car crash ruined his hands as a brilliant neurosurgeon, he traveled to Kamar-Taj in Nepal.",
+"He wears the levitating Cloak of Levitation and guards the Eye of Agamotto.",
+"I am Marvel's Sorcerer Supreme."
+],
+"options": ["Doctor Strange", "Doctor Fate", "Loki", "Wong"],
+"answerIndex": 0,
+"funFact": "Doctor Strange lives at 177A Bleecker Street in Greenwich Village, New York."
+},
+{
+"id": "sh-15",
+"clues": [
+"As a young boy in Hell's Kitchen, I was blinded by radioactive waste while saving a pedestrian.",
+"Though blind, my remaining senses are heightened to superhuman radar-like levels.",
+"By day I am defense attorney Matt Murdock; by night I am the 'Man Without Fear'."
+],
+"options": ["Daredevil", "Nightwing", "Moon Knight", "Iron Fist"],
+"answerIndex": 0,
+"funFact": "Daredevil's radar sense allows him to read printed ink on a page by feeling the slight indentations with his fingertips."
+},
+{
+"id": "sh-16",
+"clues": [
+"I am a teenager from Brooklyn of Puerto Rican and African-American heritage.",
+"Bitten by a different genetically altered spider, I have bio-electric 'venom blasts' and camouflage invisibility.",
+"I starred in 'Into the Spider-Verse'."
+],
+"options": ["Miles Morales", "Peter Parker", "Miguel O'Hara", "Static Shock"],
+"answerIndex": 0,
+"funFact": "Creator Brian Michael Bendis was partly inspired to create Miles Morales after seeing Donald Glover wear Spider-Man pajamas on the TV show Community."
+},
+{
+"id": "sh-17",
+"clues": [
+"Test pilot Hal Jordan was chosen by a dying alien to wear a ring powered by willpower.",
+"By reciting the oath 'In brightest day, in blackest night...', I conjure solid green light constructs.",
+"I am Earth's member of an intergalactic police corps."
+],
+"options": ["Green Lantern", "Nova", "Silver Surfer", "Blue Beetle"],
+"answerIndex": 0,
+"funFact": "John Stewart, an architect and former U.S. Marine, became DC's first Black superhero when he took up the Green Lantern ring in 1971."
+},
+{
+"id": "sh-18",
+"clues": [
+"Born Natalia Romanova, I was trained from childhood in Russia's espionage program, the Red Room.",
+"Despite having no superpowers, I am a master martial artist and S.H.I.E.L.D. agent using wrist-mounted 'Widow's Bites'.",
+"I am a founding member of the Avengers."
+],
+"options": ["Scarlet Witch", "Black Widow", "Elektra", "Gamora"],
+"answerIndex": 1,
+"funFact": "Black Widow first appeared in 1964 as a Russian spy adversary to Iron Man before defecting to become an Avenger."
+},
+{
+"id": "sh-19",
+"clues": [
+"I am the telepathic founder of the Xavier School for Gifted Youngsters in Westchester, New York.",
+"I use a brainwave-amplifying machine called Cerebro to locate mutants around the globe.",
+"I am known as Professor X."
+],
+"options": ["Magneto", "Charles Xavier", "Reed Richards", "Nick Fury"],
+"answerIndex": 1,
+"funFact": "Charles Xavier and Magneto's philosophical rivalry was partly inspired by the contrasting approaches of Martin Luther King Jr. and Malcolm X."
+},
+{
+"id": "sh-20",
+"clues": [
+"Exposed to cosmic rays aboard an experimental spacecraft, I gained the ability to stretch my body into any shape.",
+"I lead the Fantastic Four alongside Sue Storm, Johnny Storm, and Ben Grimm.",
+"I am genius scientist Reed Richards."
+],
+"options": ["Elongated Man", "Mister Fantastic", "Plastic Man", "Human Torch"],
+"answerIndex": 1,
+"funFact": "The Fantastic Four (1961) was the very first superhero team created by Stan Lee and Jack Kirby, launching the Marvel Age of Comics."
+},
+{
+"id": "sh-21",
+"clues": [
+"Whenever 14-year-old Billy Batson speaks a single magic word, a bolt of lightning transforms him into an adult hero.",
+"My name is an acronym for Solomon, Hercules, Atlas, Zeus, Achilles, and Mercury.",
+"I was originally known as Captain Marvel in the 1940s."
+],
+"options": ["Shazam", "Black Adam", "Superman", "Hyperion"],
+"answerIndex": 0,
+"funFact": "In the 1940s, Captain Marvel (Shazam) comics actually outsold Superman comics!"
+},
+{
+"id": "sh-22",
+"clues": [
+"Former Air Force pilot Carol Danvers gained cosmic powers when an alien Kree device exploded.",
+"I can absorb energy, fly through space unaided, and shoot photon blasts from my hands.",
+"My emblem is an eight-pointed golden star."
+],
+"options": ["Captain Marvel", "Supergirl", "Starfire", "Rogue"],
+"answerIndex": 0,
+"funFact": "Carol Danvers's cat in the comics is named Chewie (named Goose in the film) and is actually an alien Flerken!"
+},
+{
+"id": "sh-23",
+"clues": [
+"Using 'Pym Particles', I can shrink down to the size of an insect—or grow into a giant.",
+"I wear a helmet that lets me communicate with and command armies of ants.",
+"Both Hank Pym and Scott Lang have worn my suit."
+],
+"options": ["The Atom", "Ant-Man", "Wasp", "Spider-Man"],
+"answerIndex": 1,
+"funFact": "Ant-Man was actually a founding member of the Avengers in Avengers #1 (1963), whereas Captain America didn't join until issue #4!"
+},
+{
+"id": "sh-24",
+"clues": [
+"I am a furry, blue-skinned raccoon who is an expert pilot, tactician, and weapons builder.",
+"My best friend and translator is a sentient tree-like creature who only says 'I am Groot'.",
+"I am a core member of the Guardians of the Galaxy."
+],
+"options": ["Rocket Raccoon", "Howard the Duck", "Beast", "Cosmo"],
+"answerIndex": 0,
+"funFact": "Rocket Raccoon was inspired by The Beatles' 1968 song 'Rocky Raccoon'."
+},
+{
+"id": "sh-25",
+"clues": [
+"I am the Clown Prince of Crime, Batman's arch-nemesis with chalk-white skin, green hair, and a permanent grin.",
+"I debuted in Batman #1 in 1940 and use weapons like acid-squirting lapel flowers and joy buzzers.",
+"My name is shared with a wild card in a deck of playing cards."
+],
+"options": ["The Riddler", "The Joker", "Two-Face", "The Penguin"],
+"answerIndex": 1,
+"funFact": "The Joker was originally meant to die in his very first comic appearance in 1940, but an editor intervened to save him!"
+},
+{
+"id": "sh-26",
+"clues": [
+"I am a warlord from the moon Titan obsessed with bringing 'balance' to the universe.",
+"I seek six Infinity Stones to place inside my golden Infinity Gauntlet.",
+"With a single snap of my fingers, I wiped out half of all life in the universe."
+],
+"options": ["Darkseid", "Thanos", "Galactus", "Ultron"],
+"answerIndex": 1,
+"funFact": "Creator Jim Starlin modeled Thanos's visual look on DC villain Darkseid and the Greek god of death, Thanatos."
+},
+{
+"id": "sh-27",
+"clues": [
+"I am a jewel thief and anti-heroine in Gotham City who wears a sleek feline-inspired catsuit and uses a bullwhip.",
+"My real name is Selina Kyle.",
+"I have a complicated, flirty rivalry with Batman."
+],
+"options": ["Harley Quinn", "Catwoman", "Poison Ivy", "Batgirl"],
+"answerIndex": 1,
+"funFact": "Catwoman appeared in Batman #1 (1940), originally called simply 'The Cat'."
+},
+{
+"id": "sh-28",
+"clues": [
+"I am a master archer with zero superpowers who uses specialized trick arrows—including grappling, sonic, and explosive tips.",
+"My real name is Clint Barton, and I trained as a circus marksman before joining the Avengers.",
+"My hero name comes from a bird of prey known for sharp vision."
+],
+"options": ["Green Arrow", "Hawkeye", "Falcon", "Robin"],
+"answerIndex": 1,
+"funFact": "In the comics, Hawkeye lost 80% of his hearing in an explosion and uses hearing aids—which was also featured in the Hawkeye TV series."
+},
+{
+"id": "sh-29",
+"clues": [
+"I started as Dick Grayson, the youngest acrobat in a circus family called the Flying Graysons.",
+"Adopted by Bruce Wayne, I wore a red, yellow, and green tunic as Batman's first sidekick.",
+"I am named after a red-breasted songbird."
+],
+"options": ["Robin", "Red Hood", "Nightwing", "Beast Boy"],
+"answerIndex": 0,
+"funFact": "Robin was introduced in 1940 to give Batman someone to talk to and to help young readers relate to the stories—instantly doubling Batman comic sales!"
+},
+{
+"id": "sh-30",
+"clues": [
+"I am a teenage Muslim-American heroine from Jersey City, New Jersey, who idolizes Captain Marvel.",
+"Exposed to Terrigen Mist, I gained 'embiggen' shape-shifting powers allowing me to stretch and enlarge my limbs.",
+"I am Kamala Khan."
+],
+"options": ["Ms. Marvel", "America Chavez", "Squirrel Girl", "Jubilee"],
+"answerIndex": 0,
+"funFact": "Kamala Khan made history in 2014 as Marvel's first Muslim character to headline her own comic book series."
+}
+]
+},
+{
+"id": "music",
+"title": "Global Music Icons (1960s–2020s)",
+"pillar": "Pop Culture & Entertainment",
+"ageTag": "All Ages",
+"icon": "music",
+"cards": [
+{
+"id": "mu-1",
+"clues": [
+"My 1982 album 'Thriller' remains the best-selling album of all time.",
+"I popularized the 'Moonwalk' dance move during a 1983 Motown television special.",
+"I am known worldwide as the 'King of Pop'."
+],
+"options": ["Prince", "Michael Jackson", "Stevie Wonder", "Elvis Presley"],
+"answerIndex": 1,
+"funFact": "Michael Jackson co-wrote 'We Are the World' with Lionel Richie in 1985, raising tens of millions for famine relief."
+},
+{
+"id": "mu-2",
+"clues": [
+"We formed in Liverpool, England, in 1960 with John, Paul, George, and Ringo.",
+"Our final live performance took place on a London rooftop in January 1969.",
+"We are the 'Fab Four' behind 'Hey Jude' and 'Abbey Road'."
+],
+"options": ["The Rolling Stones", "The Beatles", "Queen", "Led Zeppelin"],
+"answerIndex": 1,
+"funFact": "The Beatles still hold the record for the most #1 albums on the UK Albums Chart."
+},
+{
+"id": "mu-3",
+"clues": [
+"I was born in Nine Mile, Jamaica, and helped bring reggae music and Rastafari culture to global audiences.",
+"My compilation album 'Legend' is the best-selling reggae album in history.",
+"I sang 'One Love', 'No Woman, No Cry', and 'Three Little Birds'."
+],
+"options": ["Bob Marley", "Peter Tosh", "Jimmy Cliff", "Burna Boy"],
+"answerIndex": 0,
+"funFact": "In 1978, Bob Marley brought rival Jamaican political leaders onto stage to join hands at the One Love Peace Concert."
+},
+{
+"id": "mu-4",
+"clues": [
+"I was born Farrokh Bulsara in Zanzibar and possessed a legendary four-octave vocal range.",
+"I wrote and sang the six-minute operatic rock epic 'Bohemian Rhapsody'.",
+"I was the flamboyant frontman of the British rock band Queen."
+],
+"options": ["David Bowie", "Freddie Mercury", "Elton John", "Mick Jagger"],
+"answerIndex": 1,
+"funFact": "Freddie Mercury designed Queen's royal crest logo himself using his degree in graphic art and design."
+},
+{
+"id": "mu-5",
+"clues": [
+"I rose to global fame in the late 1990s as the lead singer of Destiny's Child.",
+"I became the most-awarded artist in Grammy Awards history.",
+"I am 'Queen Bey', famous for 'Single Ladies', 'Halo', and 'Crazy in Love'."
+],
+"options": ["Rihanna", "Beyoncé", "Alicia Keys", "Whitney Houston"],
+"answerIndex": 1,
+"funFact": "In 2018, Beyoncé became the first Black woman to headline the Coachella music festival."
+},
+{
+"id": "mu-6",
+"clues": [
+"Our name stands for 'Bangtan Sonyeondan', and our global fanbase is called ARMY.",
+"Our 2020 single 'Dynamite' became the first song by a South Korean act to top the Billboard Hot 100.",
+"We are the seven-member K-pop sensation from South Korea."
+],
+"options": ["BLACKPINK", "BTS", "EXO", "Stray Kids"],
+"answerIndex": 1,
+"funFact": "BTS has addressed the United Nations General Assembly multiple times to promote youth empowerment."
+},
+{
+"id": "mu-7",
+"clues": [
+"I began my career as a teenage country singer in Nashville before crossing over into global pop.",
+"My 'Eras Tour' became the highest-grossing concert tour in music history.",
+"I wrote 'Shake It Off', 'Blank Space', and 'Love Story'."
+],
+"options": ["Katy Perry", "Taylor Swift", "Adele", "Lady Gaga"],
+"answerIndex": 1,
+"funFact": "Taylor Swift is the first artist in history to win the Grammy Award for Album of the Year four times."
+},
+{
+"id": "mu-8",
+"clues": [
+"I pioneered Afrobeat in Lagos, Nigeria, blending jazz, highlife, funk, and traditional Yoruba rhythms.",
+"My legendary nightclub in Lagos was called 'The Shrine'.",
+"I recorded 'Zombie' and 'Water No Get Enemy'."
+],
+"options": ["Fela Kuti", "King Sunny Adé", "Wizkid", "Youssou N'Dour"],
+"answerIndex": 0,
+"funFact": "Fela Kuti studied classical music and trumpet at Trinity College of Music in London before returning to Nigeria."
+},
+{
+"id": "mu-9",
+"clues": [
+"I named my studio albums after my age when I wrote them: 19, 21, 25, and 30.",
+"I won an Oscar for singing the James Bond theme song 'Skyfall'.",
+"I am the British powerhouse vocalist behind 'Hello' and 'Rolling in the Deep'."
+],
+"options": ["Amy Winehouse", "Adele", "Dua Lipa", "Sia"],
+"answerIndex": 1,
+"funFact": "Adele's album '21' spent 24 non-consecutive weeks at #1 on the US Billboard 200 chart."
+},
+{
+"id": "mu-10",
+"clues": [
+"I was born in Tupelo, Mississippi, and recorded my first songs at Sun Studio in Memphis.",
+"My estate in Memphis is called Graceland, and I starred in 31 feature films.",
+"I am known as the 'King of Rock and Roll'."
+],
+"options": ["Chuck Berry", "Elvis Presley", "Johnny Cash", "Buddy Holly"],
+"answerIndex": 1,
+"funFact": "Elvis Presley's 1973 'Aloha from Hawaii' concert was the first worldwide live satellite broadcast of a solo entertainer."
+},
+{
+"id": "mu-11",
+"clues": [
+"We won the 1974 Eurovision Song Contest in Brighton with our hit 'Waterloo'.",
+"Our name is an acronym formed from the first letters of Agnetha, Björn, Benny, and Anni-Frid.",
+"We are the Swedish pop supergroup behind 'Dancing Queen' and 'Mamma Mia'."
+],
+"options": ["Ace of Base", "ABBA", "Roxette", "Bee Gees"],
+"answerIndex": 1,
+"funFact": "ABBA's outlandish stage costumes were partly chosen because Swedish tax law allowed deducting clothing costs if they couldn't be worn as everyday street clothes!"
+},
+{
+"id": "mu-12",
+"clues": [
+"Born in Saint Michael, Barbados, I achieved 14 #1 singles on the Billboard Hot 100.",
+"I founded the billion-dollar cosmetics brand Fenty Beauty.",
+"I sang 'Umbrella', 'Diamonds', and 'We Found Love'."
+],
+"options": ["Rihanna", "Nicki Minaj", "SZA", "Doja Cat"],
+"answerIndex": 0,
+"funFact": "Barbados officially declared February 22 'Rihanna Day' in her honor and named her a National Hero in 2021."
+},
+{
+"id": "mu-13",
+"clues": [
+"Born Stevland Hardaway Judkins, I became a blind child prodigy signed to Motown at age 11.",
+"I have won 25 Grammy Awards and played nearly every instrument on my classic 1970s albums.",
+"I wrote 'Superstition', 'Sir Duke', and 'Isn't She Lovely'."
+],
+"options": ["Ray Charles", "Stevie Wonder", "Marvin Gaye", "Lionel Richie"],
+"answerIndex": 1,
+"funFact": "At age 13, Stevie Wonder became the youngest solo artist ever to top the Billboard Hot 100 with 'Fingertips'."
+},
+{
+"id": "mu-14",
+"clues": [
+"Born Reginald Kenneth Dwight, I am famous for flamboyant stage glasses, sequins, and grand piano rock.",
+"My 1997 tribute version of 'Candle in the Wind' is one of the best-selling physical singles in history.",
+"I sang 'Rocket Man', 'Tiny Dancer', and 'Bennie and the Jets'."
+],
+"options": ["Billy Joel", "Elton John", "David Bowie", "Phil Collins"],
+"answerIndex": 1,
+"funFact": "Elton John achieved EGOT status (Emmy, Grammy, Oscar, and Tony winner) in January 2024."
+},
+{
+"id": "mu-15",
+"clues": [
+"Born in Newark, New Jersey, I possessed a soaring soprano voice dubbed simply 'The Voice'.",
+"My cover of Dolly Parton's 'I Will Always Love You' spent 14 weeks at #1.",
+"I starred opposite Kevin Costner in the 1992 film 'The Bodyguard'."
+],
+"options": ["Mariah Carey", "Whitney Houston", "Celine Dion", "Aretha Franklin"],
+"answerIndex": 1,
+"funFact": "Whitney Houston's rendition of 'The Star-Spangled Banner' at Super Bowl XXV in 1991 is widely regarded as the greatest national anthem performance ever."
+},
+{
+"id": "mu-16",
+"clues": [
+"We formed in Dublin, Ireland, in 1976 when drummer Larry Mullen Jr. posted a note on his school bulletin board.",
+"Fronted by Bono and guitarist The Edge, our 1987 album 'The Joshua Tree' sold over 25 million copies.",
+"We sang 'With or Without You' and 'Beautiful Day'."
+],
+"options": ["The Cranberries", "U2", "Thin Lizzy", "Westlife"],
+"answerIndex": 1,
+"funFact": "U2 has maintained the exact same four-member lineup (Bono, The Edge, Adam Clayton, and Larry Mullen Jr.) for nearly 50 years."
+},
+{
+"id": "mu-17",
+"clues": [
+"Born in Barranquilla, Colombia, I am famous for blending Latin, Arabic, and rock rhythms with belly dancing.",
+"My 2010 FIFA World Cup anthem 'Waka Waka (This Time for Africa)' became a global smash hit.",
+"I sang 'Hips Don't Lie' and 'Whenever, Wherever'."
+],
+"options": ["Jennifer Lopez", "Shakira", "Karol G", "Selena"],
+"answerIndex": 1,
+"funFact": "Shakira is fluent in Spanish, English, and Portuguese, and also speaks Italian, French, and Arabic."
+},
+{
+"id": "mu-18",
+"clues": [
+"I started out busking on the streets of London and sleeping on friends' sofas before becoming a global stadium headliner.",
+"I perform solo live using a custom loop pedal and acoustic guitar.",
+"I sang 'Shape of You', 'Thinking Out Loud', and 'Perfect'."
+],
+"options": ["Sam Smith", "Ed Sheeran", "Shawn Mendes", "Harry Styles"],
+"answerIndex": 1,
+"funFact": "Ed Sheeran's 'Shape of You' was one of the very first songs to surpass 3 billion and 4 billion streams on Spotify."
+},
+{
+"id": "mu-19",
+"clues": [
+"Born in Minneapolis, Minnesota, I was a multi-instrumentalist genius who played 27 instruments on my debut album.",
+"I wore signature purple outfits and briefly changed my stage name to an unpronounceable symbol.",
+"I wrote and performed 'Purple Rain', 'Kiss', and 'When Doves Cry'."
+],
+"options": ["Prince", "Lenny Kravitz", "Jimi Hendrix", "George Michael"],
+"answerIndex": 0,
+"funFact": "Prince also wrote massive #1 hits for other artists under pseudonyms, including 'Nothing Compares 2 U' (Sinéad O'Connor) and 'Manic Monday' (The Bangles)."
+},
+{
+"id": "mu-20",
+"clues": [
+"Born Robert Allen Zimmerman in Duluth, Minnesota, I became the poetic voice of the 1960s folk and protest movement.",
+"In 2016, I became the first songwriter in history to be awarded the Nobel Prize in Literature.",
+"I wrote 'Blowin' in the Wind' and 'Like a Rolling Stone'."
+],
+"options": ["Bob Dylan", "Neil Young", "Bruce Springsteen", "Paul Simon"],
+"answerIndex": 0,
+"funFact": "Bob Dylan took his stage name in admiration of the Welsh poet Dylan Thomas."
+},
+{
+"id": "mu-21",
+"clues": [
+"I am a Nigerian Afrobeats superstar born Damini Ogulu in Port Harcourt.",
+"My 2020 album 'Twice as Tall' won the Grammy Award for Best Global Music Album.",
+"I am nicknamed the 'African Giant' and sang 'Last Last' and 'Ye'."
+],
+"options": ["Wizkid", "Burna Boy", "Davido", "Rema"],
+"answerIndex": 1,
+"funFact": "Burna Boy's maternal grandfather, Benson Idonije, was the very first band manager for Afrobeat pioneer Fela Kuti."
+},
+{
+"id": "mu-22",
+"clues": [
+"Born Stefani Germanotta in New York City, I trained as a classical pianist from age four.",
+"I famously wore a dress made of raw beef to the 2010 MTV Video Music Awards.",
+"I won an Oscar for 'Shallow' from 'A Star Is Born' and sang 'Poker Face' and 'Bad Romance'."
+],
+"options": ["Madonna", "Lady Gaga", "Katy Perry", "Pink"],
+"answerIndex": 1,
+"funFact": "Lady Gaga took her stage name from Queen's 1984 hit song 'Radio Ga Ga'."
+},
+{
+"id": "mu-23",
+"clues": [
+"Born in Detroit, Michigan, I was crowned the 'Queen of Soul' by Rolling Stone.",
+"I was the first woman ever inducted into the Rock and Roll Hall of Fame in 1987.",
+"My 1967 anthem 'Respect' became a civil rights and feminist classic."
+],
+"options": ["Diana Ross", "Aretha Franklin", "Tina Turner", "Etta James"],
+"answerIndex": 1,
+"funFact": "'Respect' was originally written and recorded by Otis Redding in 1965 before Aretha Franklin transformed it into an iconic hit."
+},
+{
+"id": "mu-24",
+"clues": [
+"Born in Honolulu, Hawaii, I began performing at age four as the world's youngest Elvis impersonator.",
+"My retro funk-pop style shines on 'Uptown Funk', '24K Magic', and 'Just the Way You Are'.",
+"I front the R&B duo Silk Sonic alongside Anderson .Paak."
+],
+"options": ["The Weeknd", "Bruno Mars", "Justin Timberlake", "Pharrell Williams"],
+"answerIndex": 1,
+"funFact": "Bruno Mars earned his childhood nickname 'Bruno' because his chubby baby cheeks reminded his father of pro wrestler Bruno Sammartino."
+},
+{
+"id": "mu-25",
+"clues": [
+"I am a British singer-songwriter who rose to global fame as a member of One Direction.",
+"My 2022 single 'As It Was' topped charts worldwide and won Album of the Year at the Grammys.",
+"I am known for gender-fluid red carpet fashion and 'Watermelon Sugar'."
+],
+"options": ["Zayn Malik", "Harry Styles", "Niall Horan", "Louis Tomlinson"],
+"answerIndex": 1,
+"funFact": "Before auditioning for The X Factor, Harry Styles worked part-time at a bakery in Holmes Chapel, Cheshire."
+},
+{
+"id": "mu-26",
+"clues": [
+"Born Abel Tesfaye in Toronto, Canada, I started by anonymously uploading moody R&B tracks to YouTube in 2010.",
+"My 1980s synth-pop-inspired hit 'Blinding Lights' became the longest-charting song in Billboard Hot 100 history.",
+"I headlined the Super Bowl LV Halftime Show in 2021."
+],
+"options": ["Drake", "The Weeknd", "Frank Ocean", "Post Malone"],
+"answerIndex": 1,
+"funFact": "The Weeknd dropped the third 'e' from his stage name to avoid trademark conflicts with an existing Canadian band called The Weekend."
+},
+{
+"id": "mu-27",
+"clues": [
+"Born in Charlemagne, Quebec, I won the 1988 Eurovision Song Contest representing Switzerland.",
+"My 1997 ballad 'My Heart Will Go On' served as the love theme for James Cameron's 'Titanic'.",
+"I am Canada's best-selling recording artist of all time."
+],
+"options": ["Shania Twain", "Celine Dion", "Avril Lavigne", "Alanis Morissette"],
+"answerIndex": 1,
+"funFact": "Celine Dion is the youngest of 14 children and grew up singing in her parents' small piano bar in Quebec."
+},
+{
+"id": "mu-28",
+"clues": [
+"Born in Bay City, Michigan, I moved to New York with $35 in my pocket and became the 'Material Girl'.",
+"I am the best-selling female recording artist of all time according to Guinness World Records.",
+"I sang 'Like a Virgin', 'Vogue', and 'Like a Prayer'."
+],
+"options": ["Cher", "Madonna", "Cyndi Lauper", "Janet Jackson"],
+"answerIndex": 1,
+"funFact": "Madonna's 1990 Blond Ambition World Tour pioneered the use of hands-free headset microphones for pop choreography."
+},
+{
+"id": "mu-29",
+"clues": [
+"Born in Los Angeles, California, I recorded my Grammy-sweeping debut album in my brother Finneas's bedroom.",
+"At age 18, I became the youngest solo artist to win all four major Grammy categories in a single year.",
+"I sang 'Bad Guy' and the Oscar-winning 'What Was I Made For?'"
+],
+"options": ["Olivia Rodrigo", "Billie Eilish", "Lorde", "Sabrina Carpenter"],
+"answerIndex": 1,
+"funFact": "Billie Eilish also won two Academy Awards before turning 23 (for 'No Time to Die' and 'What Was I Made For?')."
+},
+{
+"id": "mu-30",
+"clues": [
+"Formed in London in 1996, we popularized 'Girl Power' across the globe.",
+"Our five members were known as Scary, Sporty, Baby, Ginger, and Posh.",
+"Our debut single 'Wannabe' hit #1 in 37 countries."
+],
+"options": ["TLC", "Spice Girls", "Little Mix", "All Saints"],
+"answerIndex": 1,
+"funFact": "The Spice Girls' debut album 'Spice' (1996) remains the best-selling album by a female group in music history."
+}
+]
+},
+{
+"id": "movies",
+"title": "Blockbuster Movies & Cinema Classics",
+"pillar": "Pop Culture & Entertainment",
+"ageTag": "All Ages",
+"icon": "clapper",
+"cards": [
+{
+"id": "bm-1",
+"clues": [
+"My 1977 debut introduced audiences to 'a long time ago in a galaxy far, far away...'",
+"Composer John Williams created my iconic Imperial March and opening fanfare.",
+"I follow Luke Skywalker, Princess Leia, and Darth Vader."
+],
+"options": ["Star Trek", "Star Wars", "Dune", "Guardians of the Galaxy"],
+"answerIndex": 1,
+"funFact": "Sound designer Ben Burtt created Chewbacca's voice by mixing recordings of bears, walruses, lions, and badgers."
+},
+{
+"id": "bm-2",
+"clues": [
+"Directed by Steven Spielberg in 1993, I revolutionized CGI visual effects.",
+"Scientists extract dinosaur DNA preserved inside fossilized amber mosquitoes.",
+"I am the blockbuster theme-park disaster film on Isla Nublar."
+],
+"options": ["King Kong", "Jurassic Park", "Godzilla", "Jaws"],
+"answerIndex": 1,
+"funFact": "Only about 15 minutes of total dinosaur footage appear in Jurassic Park—9 minutes of animatronics and 6 minutes of CGI."
+},
+{
+"id": "bm-3",
+"clues": [
+"Directed by James Cameron, I became the first film to gross over $1 billion worldwide.",
+"I won 11 Academy Awards, tying the all-time record.",
+"I tell the fictionalized romance of Jack and Rose aboard the doomed 1912 ocean liner."
+],
+"options": ["Titanic", "Avatar", "The Poseidon Adventure", "Pearl Harbor"],
+"answerIndex": 0,
+"funFact": "The elderly couple shown holding each other in bed as the ship sinks was a tribute to real-life passengers Ida and Isidor Straus."
+},
+{
+"id": "bm-4",
+"clues": [
+"My protagonist receives his acceptance letter via owl on his 11th birthday.",
+"He attends Hogwarts School of Witchcraft and Wizardry alongside Ron and Hermione.",
+"I am the first film in the Boy Who Lived franchise."
+],
+"options": ["The Chronicles of Narnia", "Harry Potter and the Philosopher's Stone", "Percy Jackson", "The Lord of the Rings"],
+"answerIndex": 1,
+"funFact": "Daniel Radcliffe wore out more than 160 pairs of round prop glasses over the course of filming the series."
+},
+{
+"id": "bm-5",
+"clues": [
+"James Cameron directed me on the lush alien moon of Pandora inhabited by the blue Na'vi.",
+"I remain the highest-grossing film in worldwide box office history.",
+"Released in 2009, I sparked a global revival of 3D cinema."
+],
+"options": ["Avatar", "Avengers: Endgame", "Interstellar", "The Matrix"],
+"answerIndex": 0,
+"funFact": "Linguist Paul Frommer invented an entire 1,000+ word Na'vi language from scratch for the film."
+},
+{
+"id": "bm-6",
+"clues": [
+"Shot entirely on location in New Zealand by director Peter Jackson.",
+"My final installment, 'The Return of the King', won all 11 Oscars it was nominated for.",
+"I follow Frodo Baggins on a quest to destroy the One Ring in Mount Doom."
+],
+"options": ["The Hobbit", "The Lord of the Rings", "Game of Thrones", "Braveheart"],
+"answerIndex": 1,
+"funFact": "Sean Astin (Samwise Gamgee) stepped on a sharp piece of glass while filming in a river and kept acting through the take."
+},
+{
+"id": "bm-7",
+"clues": [
+"Released in 1975, my mechanical shark nicknamed 'Bruce' constantly broke down during filming.",
+"Because the shark couldn't be shown early on, John Williams' two-note tuba theme built terror instead.",
+"I am Steven Spielberg's classic summer beach thriller."
+],
+"options": ["Jaws", "Deep Blue Sea", "The Meg", "Finding Dory"],
+"answerIndex": 0,
+"funFact": "Jaws is widely credited with inventing the modern Hollywood 'summer blockbuster' release model."
+},
+{
+"id": "bm-8",
+"clues": [
+"My hero Marty McFly travels from 1985 to 1955 in a modified DeLorean sports car.",
+"The car requires 1.21 gigawatts of power and must hit 88 miles per hour.",
+"I am Robert Zemeckis's beloved 1985 time-travel comedy."
+],
+"options": ["The Terminator", "Back to the Future", "Bill & Ted's Excellent Adventure", "Men in Black"],
+"answerIndex": 1,
+"funFact": "In the earliest script drafts, the time machine was going to be a refrigerator rather than a DeLorean!"
+},
+{
+"id": "bm-9",
+"clues": [
+"My protagonist Neo is offered a choice between a blue pill and a red pill.",
+"I popularized slow-motion 'bullet time' camera effects in 1999.",
+"Keanu Reeves stars as a computer hacker who discovers humanity is trapped in a simulated reality."
+],
+"options": ["Inception", "The Matrix", "Blade Runner", "Tron"],
+"answerIndex": 1,
+"funFact": "The cascading green digital code seen in The Matrix was created by scanning Japanese sushi cookbook characters."
+},
+{
+"id": "bm-10",
+"clues": [
+"Released in 1939, I famously switch from sepia-toned black-and-white to vibrant Technicolor.",
+"Dorothy Gale travels down the Yellow Brick Road with a Scarecrow, Tin Man, and Cowardly Lion.",
+"I feature Judy Garland singing 'Over the Rainbow'."
+],
+"options": ["The Wizard of Oz", "Mary Poppins", "The Sound of Music", "Singin' in the Rain"],
+"answerIndex": 0,
+"funFact": "The ruby slippers were originally silver in L. Frank Baum's book, but MGM changed them to red to show off Technicolor."
+},
+{
+"id": "bm-11",
+"clues": [
+"Created by Ian Fleming, I am British Secret Service agent 007.",
+"I order my martinis 'shaken, not stirred' and drive an Aston Martin DB5.",
+"Sean Connery, Roger Moore, Pierce Brosnan, and Daniel Craig have all played me."
+],
+"options": ["Jason Bourne", "James Bond", "Ethan Hunt", "Austin Powers"],
+"answerIndex": 1,
+"funFact": "Ian Fleming named James Bond after a real-life American ornithologist who wrote a field guide to birds of the West Indies."
+},
+{
+"id": "bm-12",
+"clues": [
+"Harrison Ford stars as a fedora-wearing archaeology professor terrified of snakes.",
+"Armed with a bullwhip, he races Nazis in 1936 to recover a biblical artifact.",
+"I am the 1981 adventure classic 'Raiders of the Lost Ark'."
+],
+"options": ["Indiana Jones", "The Mummy", "National Treasure", "Tomb Raider"],
+"answerIndex": 0,
+"funFact": "The famous scene where Indiana Jones casually shoots a sword-wielding fighter was improvised because Harrison Ford was sick with dysentery that day!"
+},
+{
+"id": "bm-13",
+"clues": [
+"Released in 1990, 8-year-old Kevin McCallister is accidentally left behind when his family flies to Paris for Christmas.",
+"He defends his suburban Chicago house from the 'Wet Bandits' using paint cans, tarantulas, and blowtorches.",
+"Macaulay Culkin stars in this holiday comedy classic."
+],
+"options": ["Elf", "Home Alone", "The Santa Clause", "A Christmas Story"],
+"answerIndex": 1,
+"funFact": "The black-and-white gangster movie Kevin watches ('Angels with Filthy Souls') is not a real movie—it was filmed specifically for Home Alone!"
+},
+{
+"id": "bm-14",
+"clues": [
+"Directed by Francis Ford Coppola in 1972, I chronicle the Corleone crime family in post-war New York.",
+"Marlon Brando's Don Vito Corleone famously promises to make 'an offer he can't refuse'.",
+"I won the Oscar for Best Picture and spawned a widely praised 1974 sequel."
+],
+"options": ["Goodfellas", "The Godfather", "Scarface", "Casino"],
+"answerIndex": 1,
+"funFact": "The stray cat sitting in Marlon Brando's lap during the opening wedding scene was found wandering on the Paramount studio lot."
+},
+{
+"id": "bm-15",
+"clues": [
+"Tom Hanks plays a kind-hearted man from Alabama with a low IQ who accidentally witnesses key moments of 20th-century U.S. history.",
+"He teaches Elvis to dance, meets JFK, plays ping-pong in China, and runs across America.",
+"His mother famously says, 'Life is like a box of chocolates.'"
+],
+"options": ["Cast Away", "Forrest Gump", "The Green Mile", "Big"],
+"answerIndex": 1,
+"funFact": "During the cross-country running scenes, Tom Hanks's younger brother Jim Hanks acted as his running double."
+},
+{
+"id": "bm-16",
+"clues": [
+"Directed by Christopher Nolan in 2010, Leonardo DiCaprio leads a team of 'extractors' who enter people's subconscious dreams.",
+"They plant an idea inside an heir's mind by going three dream levels deep, using a spinning top totem.",
+"Hans Zimmer's booming brass score became iconic."
+],
+"options": ["Tenet", "Inception", "Interstellar", "Memento"],
+"answerIndex": 1,
+"funFact": "The first letters of the main characters' names—Dom, Robert, Eames, Arthur, Mal, Saito—spell out 'DREAMS'."
+},
+{
+"id": "bm-17",
+"clues": [
+"Released in 1982, a lonely California boy named Elliott befriends a stranded alien who loves Reese's Pieces.",
+"Together they fly across the full moon on a BMX bicycle.",
+"The alien's glowing fingertip heals cuts and points skyward saying 'Phone home'."
+],
+"options": ["Close Encounters of the Third Kind", "E.T. the Extra-Terrestrial", "ALF", "Super 8"],
+"answerIndex": 1,
+"funFact": "M&M's famously turned down Steven Spielberg's offer to appear in E.T., allowing Reese's Pieces sales to jump 65% after the film's release."
+},
+{
+"id": "bm-18",
+"clues": [
+"In 2019, Bong Joon-ho's dark comedy thriller became the first non-English-language film to win Best Picture at the Oscars.",
+"The impoverished Kim family infiltrates the household of the wealthy Park family in Seoul.",
+"Its title refers to an organism living off a host."
+],
+"options": ["Oldboy", "Parasite", "Squid Game", "Minari"],
+"answerIndex": 1,
+"funFact": "The wealthy Park family's sleek modernist house did not exist—it was built completely from scratch on an empty outdoor lot."
+},
+{
+"id": "bm-19",
+"clues": [
+"Released in 1984, three eccentric parapsychologists start a supernatural pest-control business in New York City.",
+"They drive a converted ambulance called Ecto-1 and trap spirits using nuclear-powered Proton Packs.",
+"Bill Murray, Dan Aykroyd, and Harold Ramis ask, 'Who ya gonna call?'"
+],
+"options": ["Men in Black", "Ghostbusters", "Beetlejuice", "Gremlins"],
+"answerIndex": 1,
+"funFact": "Slimer, the green ghost in the hotel ballroom, was nicknamed 'The Ghost of John Belushi' by the crew."
+},
+{
+"id": "bm-20",
+"clues": [
+"Released in 1976 on a tiny $1 million budget, Sylvester Stallone wrote the script in just three days.",
+"A small-time Philadelphia club fighter gets a million-to-one shot at the world heavyweight champion, Apollo Creed.",
+"He famously runs up the 72 stone steps of the Philadelphia Museum of Art."
+],
+"options": ["Raging Bull", "Rocky", "Creed", "Million Dollar Baby"],
+"answerIndex": 1,
+"funFact": "The iconic Philadelphia Art Museum steps run was one of the very first major film uses of the newly invented Steadicam stabilizer."
+},
+{
+"id": "bm-21",
+"clues": [
+"Adapted from Stephen King's novella, Tim Robbins plays banker Andy Dufresne, wrongly imprisoned for murder.",
+"He forms a lifelong friendship with fellow inmate Ellis 'Red' Redding, played by Morgan Freeman.",
+"Despite flopping at the 1994 box office, it sits at #1 on IMDb's Top 250 movies list."
+],
+"options": ["The Green Mile", "The Shawshank Redemption", "Escape from Alcatraz", "Cool Hand Luke"],
+"answerIndex": 1,
+"funFact": "The rock hammer Andy uses to tunnel out of prison is hidden inside a Bible opened to the Book of Exodus."
+},
+{
+"id": "bm-22",
+"clues": [
+"Directed by Ryan Coogler in 2018, this Marvel blockbuster became the first superhero film nominated for Best Picture.",
+"T'Challa returns home to Wakanda to take the throne, only to be challenged by Erik Killmonger.",
+"Its slogan 'Wakanda Forever' became a global cultural salute."
+],
+"options": ["Black Panther", "Blade", "Doctor Strange", "Captain America: Civil War"],
+"answerIndex": 0,
+"funFact": "Ruth E. Carter won the Oscar for Best Costume Design for Black Panther, blending traditional Maasai, Ndebele, and Tuareg attire with Afrofuturism."
+},
+{
+"id": "bm-23",
+"clues": [
+"Tom Cruise stars as hotshot naval aviator Pete 'Maverick' Mitchell training at Miramar.",
+"Its 2022 sequel earned nearly $1.5 billion worldwide and features 'Danger Zone' by Kenny Loggins.",
+"He flies F-14 Tomcats and F/A-18 Super Hornets."
+],
+"options": ["Top Gun", "Pearl Harbor", "Midway", "Dunkirk"],
+"answerIndex": 0,
+"funFact": "After Top Gun came out in 1986, U.S. Navy aviator applications jumped by an estimated 500%."
+},
+{
+"id": "bm-24",
+"clues": [
+"Released in 2023, Margot Robbie stars as an iconic Mattel doll living in a pastel-pink matriarchal paradise.",
+"After experiencing existential thoughts of death and flat feet, she travels to the Real World with Ken.",
+"Directed by Greta Gerwig, it sparked the 'Barbenheimer' summer box office phenomenon."
+],
+"options": ["Legally Blonde", "Barbie", "Clueless", "Mean Girls"],
+"answerIndex": 1,
+"funFact": "Production of Barbie reportedly used so much fluorescent pink Rosco paint that it caused a temporary global shortage!"
+},
+{
+"id": "bm-25",
+"clues": [
+"Ridley Scott's 2000 historical epic stars Russell Crowe as Roman general Maximus Decimus Meridius.",
+"Betrayed by Emperor Commodus and enslaved, he fights his way to the Colosseum arena.",
+"He famously shouts to the crowd, 'Are you not entertained?!'"
+],
+"options": ["300", "Gladiator", "Troy", "Ben-Hur"],
+"answerIndex": 1,
+"funFact": "Gladiator won five Academy Awards, including Best Picture and Best Actor for Russell Crowe."
+},
+{
+"id": "bm-26",
+"clues": [
+"Inspired by a Walt Disney theme park ride, Johnny Depp stars as eccentric pirate Captain Jack Sparrow.",
+"He teams up with blacksmith Will Turner to rescue Elizabeth Swann from cursed undead pirates aboard the Black Pearl.",
+"Its full 2003 title is 'The Curse of the Black Pearl'."
+],
+"options": ["Hook", "Pirates of the Caribbean", "Master and Commander", "Treasure Island"],
+"answerIndex": 1,
+"funFact": "Johnny Depp based Captain Jack Sparrow's swagger and mannerisms on Rolling Stones guitarist Keith Richards and cartoon skunk Pepé Le Pew."
+},
+{
+"id": "bm-27",
+"clues": [
+"Released in 1965, Julie Andrews plays Maria, a free-spirited Austrian postulant who becomes governess to seven children.",
+"Set in Salzburg on the eve of World War II, it features 'Do-Re-Mi' and 'My Favorite Things'.",
+"The real-life Von Trapp family escaped over the mountains to freedom."
+],
+"options": ["Mary Poppins", "The Sound of Music", "My Fair Lady", "West Side Story"],
+"answerIndex": 1,
+"funFact": "The Sound of Music was such a massive hit in 1965 that its ticket sales literally saved 20th Century Fox from bankruptcy."
+},
+{
+"id": "bm-28",
+"clues": [
+"Released in 1933, a film crew travels to Skull Island and captures a colossal prehistoric ape.",
+"Brought to New York City in chains, he breaks free and climbs to the top of the Empire State Building.",
+"His famous beauty-and-the-beast co-star is Ann Darrow."
+],
+"options": ["Godzilla", "King Kong", "Mighty Joe Young", "Planet of the Apes"],
+"answerIndex": 1,
+"funFact": "In the 1933 original, Kong was brought to life using an 18-inch-tall poseable stop-motion model covered in rabbit fur."
+},
+{
+"id": "bm-29",
+"clues": [
+"In 2008, Danny Boyle's drama won eight Oscars, including Best Picture.",
+"An 18-year-old orphan from the Mumbai slums named Jamal Malik gets within one question of winning 20 million rupees on 'Who Wants to Be a Millionaire?'",
+"Its exuberant closing credits dance to A.R. Rahman's 'Jai Ho'."
+],
+"options": ["Life of Pi", "Slumdog Millionaire", "Lion", "The Lunchbox"],
+"answerIndex": 1,
+"funFact": "Before filming, Mercedes-Benz asked for its logos to be removed from scenes set in the slums, though it remained in wealthier scenes."
+},
+{
+"id": "bm-30",
+"clues": [
+"Released in 1979, Ridley Scott's sci-fi horror classic features the tagline 'In space no one can hear you scream.'",
+"Sigourney Weaver stars as Warrant Officer Ellen Ripley aboard the commercial towing spaceship Nostromo.",
+"A parasitic Xenomorph bursts from a crew member's chest during dinner."
+],
+"options": ["Predator", "Alien", "The Thing", "2001: A Space Odyssey"],
+"answerIndex": 1,
+"funFact": "None of the actors except John Hurt knew exactly what was going to happen during the infamous 'chestburster' scene, making their shocked reactions genuine!"
+}
+]
+},
+{
+"id": "games",
+"title": "Video Game Legends & Characters",
+"pillar": "Pop Culture & Entertainment",
+"ageTag": "Family & Kids",
+"icon": "game",
+"cards": [
+{
+"id": "vg-1",
+"clues": [
+"I debuted in the 1981 arcade game Donkey Kong under the name 'Jumpman'.",
+"Shigeru Miyamoto gave me a mustache and cap because 1980s pixel graphics couldn't easily draw hair or a mouth.",
+"I am Nintendo's red-capped Italian plumber."
+],
+"options": ["Luigi", "Mario", "Sonic", "Wario"],
+"answerIndex": 1,
+"funFact": "Mario was named after Mario Segale, the landlord of Nintendo of America's warehouse in Washington."
+},
+{
+"id": "vg-2",
+"clues": [
+"Created by Markus 'Notch' Persson in 2009, I am the best-selling video game in history.",
+"Players mine resources, craft tools, and survive nighttime Creepers in a 3D blocky world.",
+"I am Mojang's sandbox building phenomenon."
+],
+"options": ["Roblox", "Minecraft", "Terraria", "Fortnite"],
+"answerIndex": 1,
+"funFact": "The iconic green Creeper was created by accident when Notch messed up the dimensions while trying to model a pig!"
+},
+{
+"id": "vg-3",
+"clues": [
+"My Japanese name comes from 'pikapika' (sparkle) and 'chū' (the sound of a mouse squeak).",
+"I store electricity in my red cheek pouches and evolve into Raichu with a Thunder Stone.",
+"I am Ash Ketchum's loyal yellow Electric-type Pokémon partner."
+],
+"options": ["Charmander", "Pikachu", "Eevee", "Jigglypuff"],
+"answerIndex": 1,
+"funFact": "Pikachu is #0025 in the National Pokédex."
+},
+{
+"id": "vg-4",
+"clues": [
+"Creator Toru Iwatani got the idea for my shape after taking a single slice out of a pizza.",
+"I navigate a neon maze eating dots while avoiding Blinky, Pinky, Inky, and Clyde.",
+"I am Namco's 1980 yellow arcade icon."
+],
+"options": ["Pac-Man", "Q*bert", "Galaga", "Frogger"],
+"answerIndex": 0,
+"funFact": "In Japan, Pac-Man was originally called 'Puck-Man', but it was changed for Western arcades to prevent vandals from altering the 'P'."
+},
+{
+"id": "vg-5",
+"clues": [
+"Sega created me in 1991 to rival Nintendo's Mario with high-speed attitude.",
+"I collect golden rings and battle the evil scientist Dr. Eggman.",
+"I am a supersonic blue hedgehog."
+],
+"options": ["Crash Bandicoot", "Sonic the Hedgehog", "Spyro", "Mega Man"],
+"answerIndex": 1,
+"funFact": "Sonic's red-and-white shoes were inspired by Michael Jackson's 'Bad' album boots and Santa Claus."
+},
+{
+"id": "vg-6",
+"clues": [
+"Players often mistake me for the princess I rescue, whose name is actually in my game's title.",
+"I wear a green tunic, wield the Master Sword, and explore the kingdom of Hyrule.",
+"I am the silent hero of The Legend of Zelda."
+],
+"options": ["Zelda", "Link", "Ganondorf", "Cloud Strife"],
+"answerIndex": 1,
+"funFact": "Creator Shigeru Miyamoto named the character 'Link' because he was meant to connect the player to the fantasy world."
+},
+{
+"id": "vg-7",
+"clues": [
+"Soviet software engineer Alexey Pajitnov invented me in 1984 in Moscow.",
+"My name combines the Greek prefix for 'four' (tetra) with my creator's favorite sport, tennis.",
+"Players rotate and clear falling geometric blocks called Tetrominoes."
+],
+"options": ["Tetris", "Bejeweled", "Candy Crush", "Pong"],
+"answerIndex": 0,
+"funFact": "In 1993, Tetris became the very first video game played in space when a Russian cosmonaut brought a Game Boy aboard Mir."
+},
+{
+"id": "vg-8",
+"clues": [
+"I am a British archaeologist and adventurer who debuted in 1996.",
+"I explore ancient ruins armed with dual pistols and a signature braided ponytail.",
+"I am the star of the Tomb Raider series."
+],
+"options": ["Lara Croft", "Jill Valentine", "Samus Aran", "Aloy"],
+"answerIndex": 0,
+"funFact": "Lara Croft holds multiple Guinness World Records as the most recognizable female video game character."
+},
+{
+"id": "vg-9",
+"clues": [
+"100 players parachute from a flying 'Battle Bus' onto an island to be the last one standing.",
+"I combine shooting with rapid-fire wall building and viral victory emotes.",
+"I am Epic Games' massive battle royale phenomenon."
+],
+"options": ["Apex Legends", "Fortnite", "PUBG", "Overwatch"],
+"answerIndex": 1,
+"funFact": "Fortnite was originally developed as a cooperative zombie-survival game ('Save the World') before its Battle Royale mode exploded in 2017."
+},
+{
+"id": "vg-10",
+"clues": [
+"I am a genetically engineered Spartan supersoldier known as John-117.",
+"Wearing green Mjolnir armor and a gold visor, I fight alongside my AI companion Cortana.",
+"I am the iconic hero of Xbox's Halo franchise."
+],
+"options": ["Master Chief", "Doom Slayer", "Marcus Fenix", "Commander Shepard"],
+"answerIndex": 0,
+"funFact": "Master Chief's face has never been fully revealed in the mainline Halo video games."
+},
+{
+"id": "vg-11",
+"clues": [
+"Created by Shigeru Miyamoto in 1981, I originally threw barrels at Mario from the top of a construction site.",
+"I wear a red necktie with my initials 'DK' and love hoarding bananas.",
+"I am Nintendo's mighty tie-wearing gorilla."
+],
+"options": ["Donkey Kong", "Diddy Kong", "King Kong", "Winston"],
+"answerIndex": 0,
+"funFact": "Shigeru Miyamoto chose the word 'Donkey' to convey 'stubborn' in English, paired with 'Kong' for a giant ape."
+},
+{
+"id": "vg-12",
+"clues": [
+"I debuted in 1983 as Mario's taller, slightly more nervous younger brother.",
+"I wear green overalls and specialize in vacuuming ghosts inside haunted mansions.",
+"My name starts with 'L'."
+],
+"options": ["Waluigi", "Luigi", "Toad", "Yoshi"],
+"answerIndex": 1,
+"funFact": "Nintendo declared 2013 the official 'Year of Luigi' to celebrate his 30th anniversary."
+},
+{
+"id": "vg-13",
+"clues": [
+"Released in 1972 by Atari, I was the first commercially successful arcade video game.",
+"Two players move vertical paddles up and down to bounce a square ball back and forth.",
+"I simulate a simple game of table tennis."
+],
+"options": ["Asteroids", "Pong", "Space Invaders", "Breakout"],
+"answerIndex": 1,
+"funFact": "The very first Pong prototype installed in a California tavern broke down after a few days because its coin box was overflowing with quarters!"
+},
+{
+"id": "vg-14",
+"clues": [
+"Created by Masahiro Sakurai in 1992, I am a cheerful pink puffball living on Planet Popstar.",
+"I can inhale enemies to copy their signature abilities and float by puffing up with air.",
+"My name was partly inspired by a vacuum cleaner brand and lawyer John Kirby."
+],
+"options": ["Jigglypuff", "Kirby", "Yoshi", "Toad"],
+"answerIndex": 1,
+"funFact": "Kirby was drawn as a simple circle during early testing as a placeholder sprite, but the developers loved him so much they kept the design!"
+},
+{
+"id": "vg-15",
+"clues": [
+"Launched in 2006, I am not a single game, but an online platform where millions of users create and play games.",
+"My blocky avatars say 'Oof!' and spend virtual currency called Robux.",
+"I am massively popular with kids worldwide."
+],
+"options": ["Minecraft", "Roblox", "Rec Room", "Garry's Mod"],
+"answerIndex": 1,
+"funFact": "Over half of all children and teens in the United States play Roblox regularly."
+},
+{
+"id": "vg-16",
+"clues": [
+"Created by Tomohiro Nishikado in 1978, I caused a temporary shortage of 100-yen coins in Japan.",
+"Players control a laser cannon at the bottom of the screen shooting rows of descending pixelated aliens.",
+"As you destroy more aliens, they march faster and faster across the screen."
+],
+"options": ["Galaga", "Space Invaders", "Centipede", "Defender"],
+"answerIndex": 1,
+"funFact": "The aliens speeding up as fewer remained wasn't planned—the 1978 arcade processor simply had fewer sprites to draw, making the game run faster!"
+},
+{
+"id": "vg-17",
+"clues": [
+"I am a Spartan warrior in Greek and Norse mythology wielding the chained Blades of Chaos and the Leviathan Axe.",
+"I have ash-white skin, a red tattoo, and travel across Midgard with my son Atreus.",
+"I am the fierce hero of PlayStation's 'God of War'."
+],
+"options": ["Kratos", "Dante", "Ryu", "Geralt of Rivia"],
+"answerIndex": 0,
+"funFact": "Kratos's pale skin comes from the ashes of his family, permanently bound to his body as a curse."
+},
+{
+"id": "vg-18",
+"clues": [
+"Created by Will Wright in 2000, I am a life-simulation game with no traditional 'game over'.",
+"My virtual characters speak a gibberish language called 'Simlish' and have green diamonds called Plumbobs floating above their heads.",
+"Players build houses, get jobs, and remove swimming pool ladders."
+],
+"options": ["Animal Crossing", "The Sims", "Stardew Valley", "SimCity"],
+"answerIndex": 1,
+"funFact": "Simlish was improvised using snippets of Ukrainian, Tagalog, and Navajo so players around the world wouldn't understand specific words."
+},
+{
+"id": "vg-19",
+"clues": [
+"I am a Nintendo life-simulation series where you move to a peaceful village inhabited by anthropomorphic animals.",
+"You pay off your home mortgage to a tanuki raccoon named Tom Nook by catching bugs, fishing, and digging fossils.",
+"My 2020 entry 'New Horizons' became a global comfort phenomenon."
+],
+"options": ["Harvest Moon", "Animal Crossing", "Pokémon", "Pikmin"],
+"answerIndex": 1,
+"funFact": "Animal Crossing runs in real time synced to your console's internal clock, celebrating real holidays and seasons."
+},
+{
+"id": "vg-20",
+"clues": [
+"Created by Naughty Dog in 1996, I served as PlayStation's unofficial mascot during the PS1 era.",
+"I am a genetically enhanced orange marsupial wearing blue jeans and red sneakers.",
+"I spin like a tornado to smash wooden crates and collect Wumpa Fruit."
+],
+"options": ["Spyro", "Crash Bandicoot", "Jak", "Ratchet"],
+"answerIndex": 1,
+"funFact": "During development, Crash Bandicoot's codename was 'Sonic's Ass Game' because the camera sat directly behind the running character!"
+},
+{
+"id": "vg-21",
+"clues": [
+"I am an intergalactic bounty hunter wearing an orange-and-red Power Suit equipped with an Arm Cannon.",
+"At the end of the original 1986 NES game, players were shocked to discover I am a woman.",
+"I battle space pirates and energy-draining Metroids."
+],
+"options": ["Samus Aran", "Lara Croft", "Tracer", "Cortana"],
+"answerIndex": 0,
+"funFact": "Samus Aran was one of the very first playable female protagonists in mainstream video game history."
+},
+{
+"id": "vg-22",
+"clues": [
+"I am a friendly green dinosaur who debuted in 'Super Mario World' in 1990.",
+"I use my long sticky tongue to swallow enemies and turn them into spotted eggs.",
+"Mario rides on my back through Dinosaur Land."
+],
+"options": ["Bowser", "Yoshi", "Koopa Troopa", "Spyro"],
+"answerIndex": 1,
+"funFact": "Yoshi's full official name in Nintendo character guides is T. Yoshisaur Munchakoopas."
+},
+{
+"id": "vg-23",
+"clues": [
+"Released in 2018 by InnerSloth, 4 to 15 crewmates work together to repair a spaceship.",
+"One to three players are secretly 'Impostors' trying to sabotage the ship and eliminate the crew.",
+"Players hold emergency meetings to vote out whoever looks 'sus'."
+],
+"options": ["Fall Guys", "Among Us", "Town of Salem", "Lethal Company"],
+"answerIndex": 1,
+"funFact": "Among Us sat nearly unnoticed for two years after its 2018 release until Twitch streamers discovered it in 2020 and sent it to #1 worldwide."
+},
+{
+"id": "vg-24",
+"clues": [
+"I am a wandering martial artist in a white karate gi and red headband.",
+"I travel the world seeking worthy opponents and unleash blue energy fireballs called 'Hadouken'.",
+"I am the iconic face of Capcom's 'Street Fighter'."
+],
+"options": ["Ken", "Ryu", "Scorpion", "Kazuya"],
+"answerIndex": 1,
+"funFact": "The iconic 'Hadouken' motion (quarter-circle forward + punch) became the standard input for fighting games worldwide."
+},
+{
+"id": "vg-25",
+"clues": [
+"I am a yellow ninja specter in Mortal Kombat wearing black-and-gold armor.",
+"I fire a chained kunai spear from my hand and shout, 'Get over here!'",
+"My rival is the ice-wielding ninja Sub-Zero."
+],
+"options": ["Raiden", "Scorpion", "Reptile", "Liu Kang"],
+"answerIndex": 1,
+"funFact": "Mortal Kombat co-creator Ed Boon personally voiced Scorpion's famous 'Get over here!' catchphrase."
+},
+{
+"id": "vg-26",
+"clues": [
+"First released in 1993 by EA Sports, I became the world's best-selling sports video game franchise.",
+"In 2023, I was rebranded as 'EA Sports FC' after ending a 30-year licensing partnership.",
+"Players build their 'Ultimate Team' with football stars from around the globe."
+],
+"options": ["Pro Evolution Soccer", "FIFA", "Football Manager", "Rocket League"],
+"answerIndex": 1,
+"funFact": "With over 325 million copies sold, FIFA/EA Sports FC holds the Guinness World Record for best-selling sports video game series."
+},
+{
+"id": "vg-27",
+"clues": [
+"Released in 1992, this Nintendo spin-off put Mario, Luigi, Peach, and Bowser behind the wheels of go-karts.",
+"Players throw Red Shells, Banana Peels, and the dreaded winged Blue Shell to overtake first place.",
+"It is the best-selling racing game series of all time."
+],
+"options": ["Gran Turismo", "Mario Kart", "Need for Speed", "Crash Team Racing"],
+"answerIndex": 1,
+"funFact": "Mario Kart 8 Deluxe has sold over 60 million copies on Nintendo Switch alone."
+},
+{
+"id": "vg-28",
+"clues": [
+"Set across fictional American cities like Los Santos, Vice City, and Liberty City.",
+"Developed by Rockstar Games, its fifth mainline installment has sold over 200 million copies.",
+"Its initials are GTA."
+],
+"options": ["Saints Row", "Grand Theft Auto", "Red Dead Redemption", "Watch Dogs"],
+"answerIndex": 1,
+"funFact": "Grand Theft Auto V became the fastest-selling entertainment product in history, earning $1 billion in just three days."
+},
+{
+"id": "vg-29",
+"clues": [
+"I am a spiky-haired former SOLDIER operative wielding the massive six-foot Buster Sword.",
+"I team up with Avalanche in the cyberpunk city of Midgar to stop Shinra and Sephiroth.",
+"I am the protagonist of Final Fantasy VII."
+],
+"options": ["Squall Leonhart", "Cloud Strife", "Sora", "Tidus"],
+"answerIndex": 1,
+"funFact": "Final Fantasy VII (1997) is credited with popularizing Japanese role-playing games (JRPGs) across Europe and North America."
+},
+{
+"id": "vg-30",
+"clues": [
+"Created by Hideo Kojima in 1987, I pioneered the tactical espionage stealth genre.",
+"I am a legendary special-forces soldier known as Solid Snake who hides inside cardboard boxes.",
+"I infiltrate facilities to destroy nuclear-armed bipedal tanks called Metal Gears."
+],
+"options": ["Sam Fisher", "Solid Snake", "Agent 47", "Commander Shepard"],
+"answerIndex": 1,
+"funFact": "In Metal Gear Solid (1998), players famously had to unplug their controller from Port 1 and plug it into Port 2 so boss Psycho Mantis couldn't 'read their mind'!"
+}
+]
+}
+]

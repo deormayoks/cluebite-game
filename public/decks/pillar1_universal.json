@@ -1,0 +1,1917 @@
+[
+{
+"id": "countries-capitals",
+"title": "Countries & Capital Cities",
+"pillar": "Universal & Kid-Friendly",
+"ageTag": "All Ages",
+"icon": "globe",
+"cards": [
+{
+"id": "cc-1",
+"clues": [
+"Before 1868, I was known as Edo, a bustling castle town.",
+"I am the world's most populous metropolitan area, famous for Shibuya Crossing.",
+"I am the capital city of Japan."
+],
+"options": ["Kyoto", "Osaka", "Tokyo", "Seoul"],
+"answerIndex": 2,
+"funFact": "Tokyo started out as a small fishing village named Edo, which literally translates to 'estuary'."
+},
+{
+"id": "cc-2",
+"clues": [
+"I became my nation's official capital in 1991, replacing a much larger coastal city.",
+"I am a planned city in the geographical center of my country, landmarked by Aso Rock.",
+"I am the capital city of Nigeria."
+],
+"options": ["Lagos", "Abuja", "Kano", "Accra"],
+"answerIndex": 1,
+"funFact": "Abuja officially succeeded Lagos as Nigeria's capital on December 12, 1991."
+},
+{
+"id": "cc-3",
+"clues": [
+"Situated along the River Liffey, I was founded as a Viking settlement in the 9th century.",
+"I am home to Trinity College, Phoenix Park, and the historic Guinness Storehouse.",
+"I am the capital city of the Republic of Ireland."
+],
+"options": ["Dublin", "Belfast", "Cork", "Edinburgh"],
+"answerIndex": 0,
+"funFact": "Dublin's name comes from the Irish 'Dubh Linn', meaning 'black pool'."
+},
+{
+"id": "cc-4",
+"clues": [
+"I was chosen as a compromise capital in 1908 because two larger rival cities couldn't agree.",
+"My name is thought to come from an Indigenous Ngunnawal word meaning 'meeting place'.",
+"I am the capital city of Australia."
+],
+"options": ["Sydney", "Melbourne", "Canberra", "Perth"],
+"answerIndex": 2,
+"funFact": "Canberra was designed from scratch by American architects Walter Burley Griffin and Marion Mahony Griffin."
+},
+{
+"id": "cc-5",
+"clues": [
+"I sit on the banks of the Nile River just northeast of the Giza pyramid complex.",
+"My name in Arabic, Al-Qahirah, translates to 'The Vanquisher'.",
+"I am the capital city of Egypt."
+],
+"options": ["Alexandria", "Luxor", "Cairo", "Casablanca"],
+"answerIndex": 2,
+"funFact": "Cairo is home to Al-Azhar University, one of the oldest continuously operating universities in the world."
+},
+{
+"id": "cc-6",
+"clues": [
+"My country's largest city straddles Europe and Asia across the Bosphorus Strait.",
+"Unlike Istanbul, I sit inland on the central Anatolian plateau.",
+"I am the actual capital city of Turkey (Türkiye)."
+],
+"options": ["Istanbul", "Ankara", "Izmir", "Antalya"],
+"answerIndex": 1,
+"funFact": "Ankara became Turkey's capital in 1923 under Mustafa Kemal Atatürk, replacing Istanbul."
+},
+{
+"id": "cc-7",
+"clues": [
+"I am the highest administrative capital in the world at over 3,600 meters (11,900 feet).",
+"My name means 'Peace' in Spanish, and I sit below snow-capped Mount Illimani.",
+"I am the seat of government for Bolivia."
+],
+"options": ["Quito", "La Paz", "Lima", "Santiago"],
+"answerIndex": 1,
+"funFact": "Bolivia actually has two capitals: Sucre is the constitutional capital, while La Paz is the seat of government."
+},
+{
+"id": "cc-8",
+"clues": [
+"I sit along the Ottawa River on the border between Ontario and Quebec.",
+"My Rideau Canal freezes in winter to become one of the world's longest skating rinks.",
+"I am the capital city of Canada."
+],
+"options": ["Toronto", "Montreal", "Vancouver", "Ottawa"],
+"answerIndex": 3,
+"funFact": "Queen Victoria selected Ottawa as Canada's capital in 1857 partly because its inland location was easier to defend."
+},
+{
+"id": "cc-9",
+"clues": [
+"I was built in just 41 months from 1956 to 1960 in the shape of an airplane from above.",
+"Architect Oscar Niemeyer designed my iconic modernist cathedral and congress buildings.",
+"I am the capital city of Brazil."
+],
+"options": ["Rio de Janeiro", "São Paulo", "Brasília", "Salvador"],
+"answerIndex": 2,
+"funFact": "Brasília replaced Rio de Janeiro as Brazil's capital in 1960 to encourage development in the country's interior."
+},
+{
+"id": "cc-10",
+"clues": [
+"I am a sovereign city-state located entirely within the borders of Rome.",
+"I am the smallest independent country in the world by both area and population.",
+"I am the spiritual center of the Roman Catholic Church."
+],
+"options": ["Monaco", "San Marino", "Vatican City", "Liechtenstein"],
+"answerIndex": 2,
+"funFact": "Vatican City covers just 0.49 square kilometers (121 acres)—smaller than many city parks."
+},
+{
+"id": "cc-11",
+"clues": [
+"I sit on the Han River and am home to ancient palaces like Gyeongbokgung.",
+"I am a global tech and pop-culture powerhouse where K-pop originated.",
+"I am the capital city of South Korea."
+],
+"options": ["Busan", "Pyongyang", "Seoul", "Incheon"],
+"answerIndex": 2,
+"funFact": "Seoul has been a major settlement for over 2,000 years and is surrounded by mountains."
+},
+{
+"id": "cc-12",
+"clues": [
+"Known as the 'Green City in the Sun', I am the only capital with a national park inside city limits.",
+"Lions, rhinos, and giraffes roam within sight of my downtown skyscrapers.",
+"I am the capital city of Kenya."
+],
+"options": ["Mombasa", "Nairobi", "Kampala", "Dar es Salaam"],
+"answerIndex": 1,
+"funFact": "Nairobi's name comes from the Maasai phrase 'Enkare Nairobi', meaning 'cool water'."
+},
+{
+"id": "cc-13",
+"clues": [
+"I am built across 14 islands where Lake Mälaren meets the Baltic Sea.",
+"Every December, I host the Nobel Prize banquet in my City Hall.",
+"I am the capital city of Sweden."
+],
+"options": ["Oslo", "Copenhagen", "Stockholm", "Helsinki"],
+"answerIndex": 2,
+"funFact": "Over 50 bridges connect the 14 islands that make up central Stockholm."
+},
+{
+"id": "cc-14",
+"clues": [
+"My name literally translates to 'Fair Winds' in Spanish.",
+"Located on the Río de la Plata, I am famous as the birthplace of tango.",
+"I am the capital city of Argentina."
+],
+"options": ["Montevideo", "Buenos Aires", "Santiago", "Asunción"],
+"answerIndex": 1,
+"funFact": "Buenos Aires has the highest concentration of bookstores per person of any city in the world."
+},
+{
+"id": "cc-15",
+"clues": [
+"Designed by British architect Edwin Lutyens, I sit alongside an older historic walled city.",
+"I am home to India Gate and Rashtrapati Bhavan.",
+"I am the capital city of India."
+],
+"options": ["Mumbai", "New Delhi", "Kolkata", "Bengaluru"],
+"answerIndex": 1,
+"funFact": "New Delhi was inaugurated as the capital of India in 1931, replacing Calcutta (now Kolkata)."
+},
+{
+"id": "cc-16",
+"clues": [
+"I sit on the River Thames and was founded by the Romans under the name Londinium.",
+"My iconic landmarks include Big Ben, Tower Bridge, and Buckingham Palace.",
+"I am the capital city of the United Kingdom."
+],
+"options": ["Manchester", "Birmingham", "London", "Cardiff"],
+"answerIndex": 2,
+"funFact": "The London Underground, opened in 1863, is the oldest underground railway network in the world."
+},
+{
+"id": "cc-17",
+"clues": [
+"Nicknamed the 'City of Light', I am divided into 20 numbered districts called arrondissements.",
+"The River Seine flows right through my heart past the Louvre and Notre-Dame.",
+"I am the capital city of France."
+],
+"options": ["Lyon", "Marseille", "Paris", "Nice"],
+"answerIndex": 2,
+"funFact": "Paris earned the nickname 'City of Light' both for being a center of Enlightenment ideas and for being one of the first European cities to adopt street lighting."
+},
+{
+"id": "cc-18",
+"clues": [
+"I was built on the ruins of the ancient Aztec island capital Tenochtitlan.",
+"Sitting in a high valley at 2,240 meters, I am the most populous Spanish-speaking city.",
+"I am the capital city of Mexico."
+],
+"options": ["Guadalajara", "Cancún", "Mexico City", "Monterrey"],
+"answerIndex": 2,
+"funFact": "Because Mexico City was built on a drained lakebed, parts of the historic center slowly sink by several centimeters each year."
+},
+{
+"id": "cc-19",
+"clues": [
+"My full ceremonial name is over 160 letters long, starting with 'Krung Thep Maha Nakhon'.",
+"I am famous for ornate shrines, floating markets, and the Chao Phraya River.",
+"I am the capital city of Thailand."
+],
+"options": ["Phuket", "Chiang Mai", "Bangkok", "Hanoi"],
+"answerIndex": 2,
+"funFact": "Bangkok holds the Guinness World Record for the longest place name in the world."
+},
+{
+"id": "cc-20",
+"clues": [
+"I am located on the Potomac River between Maryland and Virginia.",
+"French engineer Pierre Charles L'Enfant laid out my wide avenues and National Mall.",
+"I am the capital city of the United States."
+],
+"options": ["New York City", "Philadelphia", "Washington, D.C.", "Boston"],
+"answerIndex": 2,
+"funFact": "Washington, D.C. is not part of any U.S. state—'D.C.' stands for District of Columbia."
+},
+{
+"id": "cc-21",
+"clues": [
+"From 1961 to 1989, a concrete barrier divided me into Eastern and Western halves.",
+"My Brandenburg Gate stands as a symbol of European unity.",
+"I am the capital city of Germany."
+],
+"options": ["Munich", "Frankfurt", "Berlin", "Hamburg"],
+"answerIndex": 2,
+"funFact": "Berlin has more bridges than Venice—around 1,700 bridges crossing its rivers and canals."
+},
+{
+"id": "cc-22",
+"clues": [
+"Known as the 'Eternal City', legend says twins Romulus and Remus founded me in 753 BC.",
+"I was built across seven hills along the Tiber River.",
+"I am the capital city of Italy."
+],
+"options": ["Milan", "Venice", "Rome", "Florence"],
+"answerIndex": 2,
+"funFact": "Tourists toss roughly €1.5 million worth of coins into Rome's Trevi Fountain every year, which is donated to charity."
+},
+{
+"id": "cc-23",
+"clues": [
+"My name derives from the Arabic 'al-Majrīṭ', meaning 'place of abundant water'.",
+"I sit right in the geographical center of the Iberian Peninsula and house the Prado Museum.",
+"I am the capital city of Spain."
+],
+"options": ["Barcelona", "Madrid", "Seville", "Valencia"],
+"answerIndex": 1,
+"funFact": "Madrid is the highest capital city in the European Union at 650 meters above sea level."
+},
+{
+"id": "cc-24",
+"clues": [
+"My Red Square is bordered by St. Basil's Cathedral and the fortified Kremlin.",
+"I sit along the Moskva River and am famous for my ornate metro stations.",
+"I am the capital city of Russia."
+],
+"options": ["St. Petersburg", "Moscow", "Kazan", "Novosibirsk"],
+"answerIndex": 1,
+"funFact": "Moscow's Kremlin is the largest active medieval fortress in the world."
+},
+{
+"id": "cc-25",
+"clues": [
+"My Forbidden City served as the imperial palace for 24 Ming and Qing emperors.",
+"I hosted both the 2008 Summer Olympics and the 2022 Winter Olympics.",
+"I am the capital city of China."
+],
+"options": ["Shanghai", "Beijing", "Guangzhou", "Shenzhen"],
+"answerIndex": 1,
+"funFact": "Beijing is the first city in history to have hosted both the Summer and Winter Olympic Games."
+},
+{
+"id": "cc-26",
+"clues": [
+"Unlike most nations, my country actually has THREE official capitals: administrative, judicial, and legislative.",
+"My legislative capital is Cape Town, and my judicial capital is Bloemfontein.",
+"What is my administrative (executive) capital city in South Africa?"
+],
+"options": ["Johannesburg", "Pretoria", "Durban", "Port Elizabeth"],
+"answerIndex": 1,
+"funFact": "Pretoria is nicknamed the 'Jacaranda City' because tens of thousands of purple-flowering jacaranda trees line its streets."
+},
+{
+"id": "cc-27",
+"clues": [
+"I am a sunny island city-state at the southern tip of the Malay Peninsula.",
+"My name comes from 'Singapura', meaning 'Lion City' in Sanskrit.",
+"I am both a country and a capital city famous for Marina Bay Sands and Changi Airport."
+],
+"options": ["Kuala Lumpur", "Singapore", "Jakarta", "Manila"],
+"answerIndex": 1,
+"funFact": "Singapore is one of only three surviving sovereign city-states in the world, alongside Monaco and Vatican City."
+},
+{
+"id": "cc-28",
+"clues": [
+"Named after the Greek goddess of wisdom, I am considered the birthplace of democracy.",
+"The Parthenon temple crowns my ancient rocky Acropolis.",
+"I am the capital city of Greece."
+],
+"options": ["Sparta", "Thessaloniki", "Athens", "Crete"],
+"answerIndex": 2,
+"funFact": "Athens is one of the world's oldest continuously inhabited cities, with recorded history spanning over 3,400 years."
+},
+{
+"id": "cc-29",
+"clues": [
+"My name translates to 'New Flower' in Amharic.",
+"Sitting at 2,355 meters elevation, I host the headquarters of the African Union.",
+"I am the capital city of Ethiopia."
+],
+"options": ["Addis Ababa", "Asmara", "Khartoum", "Djibouti"],
+"answerIndex": 0,
+"funFact": "Addis Ababa is often called the 'Political Capital of Africa' due to its diplomatic importance."
+},
+{
+"id": "cc-30",
+"clues": [
+"I sit on the Oslofjord and award the Nobel Peace Prize every December.",
+"I am home to the Viking Ship Museum and the Vigeland Sculpture Park.",
+"I am the capital city of Norway."
+],
+"options": ["Bergen", "Oslo", "Trondheim", "Reykjavik"],
+"answerIndex": 1,
+"funFact": "While the other Nobel Prizes are awarded in Stockholm, Sweden, Alfred Nobel stipulated that the Peace Prize be awarded in Oslo."
+},
+{
+"id": "cc-31",
+"clues": [
+"I sit along the Danube River and hosted the world-famous composers Mozart, Beethoven, and Strauss.",
+"My Schönbrunn Palace was the summer residence of the Habsburg rulers.",
+"I am the capital city of Austria."
+],
+"options": ["Zurich", "Vienna", "Prague", "Budapest"],
+"answerIndex": 1,
+"funFact": "Vienna is home to Tiergarten Schönbrunn, founded in 1752—the oldest continuously operating zoo in the world."
+},
+{
+"id": "cc-32",
+"clues": [
+"I am the northernmost capital of a sovereign state in the world.",
+"My name means 'Smoky Bay' in Icelandic, named for steam rising from nearby hot springs.",
+"I am the capital city of Iceland."
+],
+"options": ["Reykjavik", "Tallinn", "Helsinki", "Nuuk"],
+"answerIndex": 0,
+"funFact": "Nearly 100% of Reykjavik's electricity and heating comes from renewable geothermal and hydroelectric energy."
+},
+{
+"id": "cc-33",
+"clues": [
+"I was formed in 1873 by merging two cities—Buda and Pest—separated by the Danube River.",
+"I am famous for thermal bathhouses and my neo-Gothic Parliament building.",
+"I am the capital city of Hungary."
+],
+"options": ["Bucharest", "Budapest", "Sofia", "Belgrade"],
+"answerIndex": 1,
+"funFact": "Budapest sits over more than 120 natural thermal hot springs."
+},
+{
+"id": "cc-34",
+"clues": [
+"I am built across seven steep hills overlooking the Tagus River estuary.",
+"My iconic yellow trams (like Tram 28) rattle up narrow cobblestone streets.",
+"I am the capital city of Portugal."
+],
+"options": ["Porto", "Lisbon", "Faro", "Seville"],
+"answerIndex": 1,
+"funFact": "Lisbon is older than Rome, making it the oldest capital city in Western Europe."
+},
+{
+"id": "cc-35",
+"clues": [
+"I am famous for my concentric rings of 17th-century canals and narrow gabled houses.",
+"Bicycles outnumber residents in my city center, which houses the Van Gogh Museum.",
+"I am the constitutional capital of the Netherlands."
+],
+"options": ["Rotterdam", "The Hague", "Amsterdam", "Utrecht"],
+"answerIndex": 2,
+"funFact": "While Amsterdam is the official capital of the Netherlands, the Dutch government and parliament actually sit in The Hague."
+},
+{
+"id": "cc-36",
+"clues": [
+"My historic Old Town is known as the 'City of a Hundred Spires'.",
+"Visitors gather hourly at my medieval Astronomical Clock and cross the Charles Bridge.",
+"I am the capital city of the Czech Republic (Czechia)."
+],
+"options": ["Warsaw", "Prague", "Bratislava", "Kraków"],
+"answerIndex": 1,
+"funFact": "Prague Castle is the largest coherent ancient castle complex in the world according to Guinness World Records."
+},
+{
+"id": "cc-37",
+"clues": [
+"I sit on the Gulf of Guinea and am famous for Kwame Nkrumah Memorial Park and Makola Market.",
+"My name derives from the Ga word 'Nkran', referring to the black ants found in the area.",
+"I am the capital city of Ghana."
+],
+"options": ["Kumasi", "Accra", "Lomé", "Abidjan"],
+"answerIndex": 1,
+"funFact": "Accra became the capital of the British Gold Coast in 1877 and remained capital when Ghana gained independence in 1957."
+},
+{
+"id": "cc-38",
+"clues": [
+"I sit on the banks of the Vistula River and was over 85% destroyed during World War II.",
+"My historic center was painstakingly rebuilt brick-by-brick using old paintings and photographs.",
+"I am the capital city of Poland."
+],
+"options": ["Kraków", "Warsaw", "Gdańsk", "Wrocław"],
+"answerIndex": 1,
+"funFact": "Warsaw's coat of arms features a mermaid armed with a sword and shield."
+},
+{
+"id": "cc-39",
+"clues": [
+"I sit at the foot of the Andes Mountains in the Central Valley of my long, narrow country.",
+"My name is Spanish for 'Saint James'.",
+"I am the capital city of Chile."
+],
+"options": ["Lima", "Santiago", "Bogotá", "Valparaíso"],
+"answerIndex": 1,
+"funFact": "Gran Torre Santiago in Chile is the tallest skyscraper in South America at 300 meters high."
+},
+{
+"id": "cc-40",
+"clues": [
+"Founded by Spanish conquistador Francisco Pizarro in 1535 as the 'City of Kings'.",
+"I sit along the Pacific coast and am renowned as a culinary capital of South America.",
+"I am the capital city of Peru."
+],
+"options": ["Cusco", "Lima", "Quito", "La Paz"],
+"answerIndex": 1,
+"funFact": "Despite sitting along the ocean, Lima receives almost zero rainfall—less than 2 centimeters a year—due to the Humboldt Current."
+},
+{
+"id": "cc-41",
+"clues": [
+"I am the southernmost capital city in the world.",
+"Nicknamed 'Windy Welly' because of strong gusts blowing through Cook Strait.",
+"I am the capital city of New Zealand."
+],
+"options": ["Auckland", "Christchurch", "Wellington", "Queenstown"],
+"answerIndex": 2,
+"funFact": "Wellington became New Zealand's capital in 1865 because of its central location between the North and South Islands."
+},
+{
+"id": "cc-42",
+"clues": [
+"I am known as the 'Pearl of the Orient' and sit along the eastern shore of Manila Bay.",
+"My historic walled district, Intramuros, dates back to the 16th century.",
+"I am the capital city of the Philippines."
+],
+"options": ["Cebu City", "Manila", "Jakarta", "Davao City"],
+"answerIndex": 1,
+"funFact": "Manila is named after the 'nilad', a white-flowered mangrove plant that once grew abundantly along the Pasig River."
+},
+{
+"id": "cc-43",
+"clues": [
+"I sit on the northwestern coast of Java, the world's most populous island.",
+"Because I am sinking rapidly, my country is building a new capital named Nusantara on Borneo.",
+"I am the current capital city of Indonesia."
+],
+"options": ["Bali", "Jakarta", "Surabaya", "Bandung"],
+"answerIndex": 1,
+"funFact": "Jakarta was previously known as Batavia during the Dutch colonial era."
+},
+{
+"id": "cc-44",
+"clues": [
+"My skyline is dominated by the Petronas Twin Towers, once the tallest buildings in the world.",
+"My name literally translates to 'muddy confluence' in Malay.",
+"I am the capital city of Malaysia."
+],
+"options": ["Penang", "Kuala Lumpur", "Johor Bahru", "Bandar Seri Begawan"],
+"answerIndex": 1,
+"funFact": "Kuala Lumpur began in the 1850s as a small tin-mining outpost."
+},
+{
+"id": "cc-45",
+"clues": [
+"I am known as the 'City of Lakes' and sit along the Red River in northern Vietnam.",
+"My Old Quarter streets are named after the traditional trades once practiced there.",
+"I am the capital city of Vietnam."
+],
+"options": ["Ho Chi Minh City", "Hanoi", "Da Nang", "Huế"],
+"answerIndex": 1,
+"funFact": "Hanoi celebrated its 1,000th anniversary as a capital city in 2010."
+},
+{
+"id": "cc-46",
+"clues": [
+"I am home to the headquarters of both the European Union and NATO.",
+"Tourists visit my Manneken Pis bronze fountain and Grand-Place square.",
+"I am the capital city of Belgium."
+],
+"options": ["Antwerp", "Bruges", "Brussels", "Ghent"],
+"answerIndex": 2,
+"funFact": "Brussels Airport sells more chocolate than any other single location on Earth."
+},
+{
+"id": "cc-47",
+"clues": [
+"I sit on an Andean plateau at 2,640 meters elevation, surrounded by mountain peaks.",
+"My historic neighborhood of La Candelaria features colorful colonial buildings and the Gold Museum.",
+"I am the capital city of Colombia."
+],
+"options": ["Medellín", "Cartagena", "Bogotá", "Cali"],
+"answerIndex": 2,
+"funFact": "Every Sunday, Bogotá closes over 120 kilometers of main roads to cars for 'Ciclovía', turning the city into a massive bike and pedestrian park."
+},
+{
+"id": "cc-48",
+"clues": [
+"I sit at the western foot of the Pichincha volcano, just 25 kilometers south of the Equator.",
+"My well-preserved historic center was one of the very first UNESCO World Heritage Sites.",
+"I am the capital city of Ecuador."
+],
+"options": ["Guayaquil", "Quito", "Cuenca", "Bogotá"],
+"answerIndex": 1,
+"funFact": "Because Quito sits right near the Equator, sunrise and sunset happen at roughly 6:00 AM and 6:00 PM year-round."
+},
+{
+"id": "cc-49",
+"clues": [
+"I sit on the islands of Zealand and Amager and am famous for Tivoli Gardens and the Little Mermaid statue.",
+"My name comes from an old Norse phrase meaning 'Merchants' Harbor'.",
+"I am the capital city of Denmark."
+],
+"options": ["Aarhus", "Copenhagen", "Malmö", "Oslo"],
+"answerIndex": 1,
+"funFact": "The Øresund Bridge connects Copenhagen directly to Malmö, Sweden, across the sea."
+},
+{
+"id": "cc-50",
+"clues": [
+"I sit on the western tip of the Cape Verde peninsula, making me the westernmost city on the African mainland.",
+"I served as the finish line for a famous off-road rally raid originally starting in Paris.",
+"I am the capital city of Senegal."
+],
+"options": ["Banjul", "Dakar", "Conakry", "Bamako"],
+"answerIndex": 1,
+"funFact": "Just off Dakar's coast lies Gorée Island, a UNESCO World Heritage site remembering the transatlantic slave trade."
+}
+]
+},
+{
+"id": "wildlife",
+"title": "Wildlife & Amazing Animals",
+"pillar": "Universal & Kid-Friendly",
+"ageTag": "Family & Kids",
+"icon": "paw-print",
+"cards": [
+{
+"id": "wl-1",
+"clues": [
+"I have three hearts, nine brains, and blue copper-based blood.",
+"I can change both the color and texture of my skin in milliseconds to camouflage.",
+"I am an intelligent sea creature with eight suction-cupped arms."
+],
+"options": ["Octopus", "Jellyfish", "Squid", "Stingray"],
+"answerIndex": 0,
+"funFact": "Two of an octopus's three hearts pump blood to the gills, while the third pumps it to the rest of the body—and stops beating when it swims!"
+},
+{
+"id": "wl-2",
+"clues": [
+"Despite my massive size, I have the exact same number of neck vertebrae as a human: seven.",
+"My tongue is roughly 45 centimeters (18 inches) long and dark blue-black to prevent sunburn.",
+"I am the tallest living land animal, native to African savannas."
+],
+"options": ["African Elephant", "Giraffe", "Ostrich", "Okapi"],
+"answerIndex": 1,
+"funFact": "Every giraffe's spot pattern is completely unique, much like a human fingerprint."
+},
+{
+"id": "wl-3",
+"clues": [
+"I am the only mammal capable of true, sustained flight.",
+"Many of my species navigate and hunt insects in complete darkness using echolocation.",
+"I sleep hanging upside down in caves and trees."
+],
+"options": ["Flying Squirrel", "Sugar Glider", "Bat", "Owl"],
+"answerIndex": 2,
+"funFact": "A single little brown bat can eat up to 1,000 mosquito-sized insects in just one hour."
+},
+{
+"id": "wl-4",
+"clues": [
+"I am a flightless bird whose dense feathers look more like hair or fur.",
+"I have nostrils at the very tip of my long beak to sniff out worms underground.",
+"I am the national bird and unofficial nickname for people from New Zealand."
+],
+"options": ["Emu", "Cassowary", "Kiwi", "Puffin"],
+"answerIndex": 2,
+"funFact": "Relative to its body size, the kiwi lays one of the largest eggs of any bird—up to 20% of the mother's body weight."
+},
+{
+"id": "wl-5",
+"clues": [
+"I have no vocal cords and communicate mostly through body language, purring, and scent.",
+"I cannot retract my claws fully, which gives me extra traction like running cleats.",
+"I am the fastest land mammal on Earth, capable of reaching 112 km/h (70 mph)."
+],
+"options": ["Cheetah", "Leopard", "Pronghorn Antelope", "Greyhound"],
+"answerIndex": 0,
+"funFact": "Unlike lions, tigers, leopards, and jaguars, cheetahs cannot roar—instead, they chirp, purr, and meow."
+},
+{
+"id": "wl-6",
+"clues": [
+"When I am born, I am no larger than a jellybean and crawl into my mother's pouch.",
+"I use my large, muscular tail like a fifth leg when walking slowly.",
+"I am an Australian marsupial famous for hopping on powerful hind legs."
+],
+"options": ["Koala", "Wombat", "Kangaroo", "Platypus"],
+"answerIndex": 2,
+"funFact": "Because of the shape of their feet and heavy tail, kangaroos cannot walk backward."
+},
+{
+"id": "wl-7",
+"clues": [
+"My skin beneath my fur is actually black to absorb heat from the sun.",
+"My fur is not white—each hair shaft is a clear, hollow tube that reflects light.",
+"I am the largest bear species on Earth, living in the Arctic."
+],
+"options": ["Grizzly Bear", "Polar Bear", "Arctic Fox", "Snow Leopard"],
+"answerIndex": 1,
+"funFact": "Polar bears can smell a seal on the ice from nearly 1.6 kilometers (1 mile) away."
+},
+{
+"id": "wl-8",
+"clues": [
+"I have a specialized 'sixth thumb' wrist bone that helps me grip bamboo stalks.",
+"I spend up to 12 hours a day eating around 12 to 38 kilograms of bamboo.",
+"I am a black-and-white bear native to the mountain forests of south-central China."
+],
+"options": ["Giant Panda", "Red Panda", "Malayan Tapir", "Sun Bear"],
+"answerIndex": 0,
+"funFact": "Even though giant pandas are classified as carnivores, bamboo makes up 99% of their diet."
+},
+{
+"id": "wl-9",
+"clues": [
+"I can sleep with one half of my brain awake so I can keep swimming and breathing.",
+"I navigate underwater using clicks and whistles that bounce off objects.",
+"I am an acrobatic marine mammal known for my curved mouth that looks like a smile."
+],
+"options": ["Orca", "Bottlenose Dolphin", "Beluga Whale", "Manatee"],
+"answerIndex": 1,
+"funFact": "Dolphins give themselves unique 'signature whistles' that act just like personal names."
+},
+{
+"id": "wl-10",
+"clues": [
+"My eyes can move independently in two different directions at the exact same time.",
+"My sticky tongue can shoot out twice the length of my body in a fraction of a second.",
+"I am a tree-dwelling lizard famous for changing skin color."
+],
+"options": ["Iguana", "Gecko", "Chameleon", "Komodo Dragon"],
+"answerIndex": 2,
+"funFact": "Chameleons mostly change colors to regulate their body temperature and communicate mood—not just to blend into backgrounds."
+},
+{
+"id": "wl-11",
+"clues": [
+"I am the largest animal ever known to have lived on Earth—even bigger than the largest dinosaurs.",
+"My heart is roughly the size of a small car, and my tongue weighs as much as an elephant.",
+"I am a marine mammal that feeds on tiny shrimp-like krill."
+],
+"options": ["Humpback Whale", "Blue Whale", "Whale Shark", "Sperm Whale"],
+"answerIndex": 1,
+"funFact": "A blue whale's call can reach 188 decibels—louder than a jet engine—and travel hundreds of miles underwater."
+},
+{
+"id": "wl-12",
+"clues": [
+"I am a semiaquatic egg-laying mammal native to eastern Australia.",
+"I have a duck-like bill, beaver-like tail, otter-like feet, and venomous spurs on my hind legs.",
+"When European scientists first saw me, they thought someone had sewn different animals together!"
+],
+"options": ["Echidna", "Platypus", "Wombat", "Beaver"],
+"answerIndex": 1,
+"funFact": "Platypuses hunt underwater with their eyes and ears shut, using electroreception in their bills to sense muscle movements of prey."
+},
+{
+"id": "wl-13",
+"clues": [
+"I am the only marsupial in the world that produces cube-shaped poop!",
+"I dig extensive burrow systems in Australia and have a tough, cartilage-reinforced rear end.",
+"I am a stocky, short-legged Australian mammal."
+],
+"options": ["Koala", "Wombat", "Tasmanian Devil", "Quokka"],
+"answerIndex": 1,
+"funFact": "Wombats produce cube-shaped droppings so they don't roll away when used to mark their territory!"
+},
+{
+"id": "wl-14",
+"clues": [
+"I am the largest living land animal, weighing up to 6,000 kilograms.",
+"My trunk contains over 40,000 muscles and has zero bones.",
+"I have huge ears shaped somewhat like the continent I live on."
+],
+"options": ["White Rhinoceros", "African Elephant", "Hippopotamus", "Asian Elephant"],
+"answerIndex": 1,
+"funFact": "Elephants can communicate with each other over miles using low-frequency infrasound vibrations felt through their feet."
+},
+{
+"id": "wl-15",
+"clues": [
+"I am a flightless bird dressed in a natural black-and-white 'tuxedo'.",
+"While I waddle on land, I 'fly' gracefully underwater at up to 35 km/h.",
+"The Emperor and King varieties of me live in Antarctica."
+],
+"options": ["Puffin", "Penguin", "Albatross", "Pelican"],
+"answerIndex": 1,
+"funFact": "Male Emperor penguins balance a single egg on top of their feet for two months during the freezing Antarctic winter without eating."
+},
+{
+"id": "wl-16",
+"clues": [
+"I sleep up to 20 hours a day because my diet of eucalyptus leaves provides very little energy.",
+"My fingerprints are so similar to human fingerprints that they can confuse crime-scene investigators.",
+"I am a fuzzy, tree-dwelling Australian marsupial often mistakenly called a 'bear'."
+],
+"options": ["Sloth", "Koala", "Red Panda", "Lemur"],
+"answerIndex": 1,
+"funFact": "Koalas rarely need to drink water—their name comes from an Indigenous Dharug word meaning 'no drink' because they get moisture from leaves."
+},
+{
+"id": "wl-17",
+"clues": [
+"My name literally translates from ancient Greek to 'river horse'.",
+"I spend up to 16 hours a day submerged in rivers and lakes to keep my massive body cool.",
+"I secrete a reddish oily substance that acts as natural sunscreen."
+],
+"options": ["Manatee", "Hippopotamus", "Rhinoceros", "Walrus"],
+"answerIndex": 1,
+"funFact": "Despite their bulky look, hippos can run faster than an average human on land—up to 30 km/h (19 mph)."
+},
+{
+"id": "wl-18",
+"clues": [
+"I am the only bird in the world capable of flying backward and upside down.",
+"My wings beat up to 80 times per second, creating a soft buzzing sound.",
+"I am the tiny, jewel-colored bird that sips nectar from flowers."
+],
+"options": ["Kingfisher", "Hummingbird", "Sunbird", "Finch"],
+"answerIndex": 1,
+"funFact": "A hummingbird's heart can beat over 1,200 times per minute during flight."
+},
+{
+"id": "wl-19",
+"clues": [
+"Unlike any other fish, I swim upright and use a prehensile tail to anchor onto seagrass.",
+"In my species, it is the MALE who carries the fertilized eggs in a brood pouch and gives birth!",
+"My head resembles a tiny equine creature."
+],
+"options": ["Seahorse", "Pipefish", "Clownfish", "Pufferfish"],
+"answerIndex": 0,
+"funFact": "Seahorses have no teeth and no stomach, so food passes through their digestive system very quickly."
+},
+{
+"id": "wl-20",
+"clues": [
+"I move so slowly that green algae actually grows on my fur, helping me camouflage in rainforest trees.",
+"I only climb down from the treetops about once a week to go to the bathroom.",
+"I am the world's slowest mammal, native to Central and South America."
+],
+"options": ["Koala", "Sloth", "Slow Loris", "Anteater"],
+"answerIndex": 1,
+"funFact": "Sloths are surprisingly strong swimmers—they can move three times faster in water than on land!"
+},
+{
+"id": "wl-21",
+"clues": [
+"I am born gray-white and gradually turn bright pink from beta-carotene in the shrimp and algae I eat.",
+"I often stand on one leg to conserve body heat.",
+"I am a tall wading bird with a uniquely curved downward beak."
+],
+"options": ["Pelican", "Flamingo", "Stork", "Heron"],
+"answerIndex": 1,
+"funFact": "A group of flamingos is officially called a 'flamboyance'."
+},
+{
+"id": "wl-22",
+"clues": [
+"My black-and-white stripes act like optical illusions to confuse biting flies and predators.",
+"Just like human fingerprints, no two individuals of my species have the exact same stripe pattern.",
+"I am a wild African member of the horse family."
+],
+"options": ["Okapi", "Zebra", "Tapir", "Wildebeest"],
+"answerIndex": 1,
+"funFact": "Beneath their striped fur, zebras actually have black skin!"
+},
+{
+"id": "wl-23",
+"clues": [
+"I am the largest living lizard on Earth, growing up to 3 meters (10 feet) long.",
+"I hunt using a forked yellow tongue to 'taste' the air and deliver venomous bites.",
+"I am named after an Indonesian island where I live."
+],
+"options": ["Gila Monster", "Komodo Dragon", "Monitor Lizard", "Iguana"],
+"answerIndex": 1,
+"funFact": "Komodo dragons can eat up to 80% of their own body weight in a single meal."
+},
+{
+"id": "wl-24",
+"clues": [
+"My horn is not made of bone—it is made of keratin, the exact same protein as human hair and fingernails.",
+"Despite my poor eyesight, I have an acute sense of smell and hearing.",
+"I am a massive, thick-skinned herbivore from Africa and Asia."
+],
+"options": ["Rhinoceros", "Hippopotamus", "African Buffalo", "Tapir"],
+"answerIndex": 0,
+"funFact": "A group of rhinoceroses is famously called a 'crash'."
+},
+{
+"id": "wl-25",
+"clues": [
+"I communicate with my hive mates by performing a figure-eight 'waggle dance' to share directions to flowers.",
+"I have five eyes—two large compound eyes and three tiny simple eyes on top of my head.",
+"I pollinate crops and produce golden honey."
+],
+"options": ["Wasp", "Honeybee", "Bumblebee", "Hornet"],
+"answerIndex": 1,
+"funFact": "To make a single pound of honey, bees must visit roughly 2 million flowers."
+},
+{
+"id": "wl-26",
+"clues": [
+"I have specialized tubular feathers that muffle sound, allowing me to fly in near-total silence.",
+"I cannot move my eyeballs in their sockets, so I rotate my neck up to 270 degrees.",
+"I am a nocturnal bird of prey associated with wisdom."
+],
+"options": ["Falcon", "Owl", "Hawk", "Raven"],
+"answerIndex": 1,
+"funFact": "Many owls have asymmetrical ears—one higher than the other—helping them pinpoint prey under snow by sound alone."
+},
+{
+"id": "wl-27",
+"clues": [
+"I am the largest living bird on Earth, standing up to 2.7 meters (9 feet) tall.",
+"Though I cannot fly, I can sprint at 70 km/h (43 mph) using two-toed feet.",
+"Contrary to myth, I do NOT bury my head in the sand when scared!"
+],
+"options": ["Emu", "Ostrich", "Cassowary", "Rhea"],
+"answerIndex": 1,
+"funFact": "An ostrich's eye is larger than its brain—measuring about 5 centimeters across."
+},
+{
+"id": "wl-28",
+"clues": [
+"I have the densest fur of any mammal—up to 1 million hairs per square inch—to keep warm in cold Pacific waters.",
+"I use rocks as tools to crack open sea urchins and clams on my belly while floating on my back.",
+"I hold hands with other members of my 'raft' while sleeping so we don't drift apart."
+],
+"options": ["Sea Otter", "Harbor Seal", "Beaver", "Mink"],
+"answerIndex": 0,
+"funFact": "Sea otters have a loose pouch of skin under each forearm where they store their favorite rock tools!"
+},
+{
+"id": "wl-29",
+"clues": [
+"I am known as the 'Unicorn of the Sea' because males grow a spiral tusk up to 3 meters long.",
+"That tusk is actually an elongated left canine tooth packed with millions of nerve endings.",
+"I live year-round in Arctic waters."
+],
+"options": ["Beluga Whale", "Narwhal", "Swordfish", "Orca"],
+"answerIndex": 1,
+"funFact": "Scientists believe narwhals use their sensitive tusk to detect changes in water temperature, salinity, and pressure."
+},
+{
+"id": "wl-30",
+"clues": [
+"I am the only cat species that lives in large family groups called 'prides'.",
+"Males grow a thick mane around their head and neck, and my roar can be heard 8 kilometers away.",
+"I am nicknamed the 'King of the Jungle', even though I live mostly in grasslands and savannas."
+],
+"options": ["Tiger", "Lion", "Jaguar", "Leopard"],
+"answerIndex": 1,
+"funFact": "Female lions (lionesses) do 85% to 90% of the pride's hunting."
+}
+]
+},
+{
+"id": "landmarks",
+"title": "World Landmarks & Wonders",
+"pillar": "Universal & Kid-Friendly",
+"ageTag": "Family & Kids",
+"icon": "landmark",
+"cards": [
+{
+"id": "lm-1",
+"clues": [
+"I was built as the centerpiece entrance arch for the 1889 World's Fair.",
+"I expand by up to 15 centimeters (6 inches) in summer due to thermal expansion of my iron.",
+"I am the famous wrought-iron lattice tower in Paris, France."
+],
+"options": ["Big Ben", "Eiffel Tower", "CN Tower", "Space Needle"],
+"answerIndex": 1,
+"funFact": "The Eiffel Tower was originally intended to stand for only 20 years before being dismantled."
+},
+{
+"id": "lm-2",
+"clues": [
+"I was built in the 15th century high in the Andes Mountains at 2,430 meters elevation.",
+"I was abandoned during the Spanish Conquest and remained largely unknown globally until 1911.",
+"I am the famous ancient Incan citadel in Peru."
+],
+"options": ["Chichen Itza", "Machu Picchu", "Tikal", "Petra"],
+"answerIndex": 1,
+"funFact": "In Quechua, 'Machu Picchu' translates to 'Old Peak' or 'Old Mountain'."
+},
+{
+"id": "lm-3",
+"clues": [
+"Mughal Emperor Shah Jahan commissioned me in 1632 to house the tomb of his favorite wife.",
+"My ivory-white marble dome appears to change color depending on the time of day.",
+"I stand on the bank of the Yamuna River in Agra, India."
+],
+"options": ["Angkor Wat", "Taj Mahal", "Hagia Sophia", "Alhambra"],
+"answerIndex": 1,
+"funFact": "Over 20,000 artisans and 1,000 elephants worked together to construct the Taj Mahal complex."
+},
+{
+"id": "lm-4",
+"clues": [
+"I was a gift from the people of France to the United States, dedicated in 1886.",
+"My outer copper skin turned green over decades due to natural oxidation.",
+"I stand on Liberty Island in New York Harbor holding a torch and tablet."
+],
+"options": ["Statue of Liberty", "Christ the Redeemer", "Mount Rushmore", "Lincoln Memorial"],
+"answerIndex": 0,
+"funFact": "Gustave Eiffel helped design the internal iron skeleton that holds the Statue of Liberty upright."
+},
+{
+"id": "lm-5",
+"clues": [
+"I stretch over 21,000 kilometers across mountains, deserts, and grasslands.",
+"Contrary to popular myth, I am NOT visible from the Moon with the naked eye.",
+"I am an ancient series of fortifications built across northern China."
+],
+"options": ["Hadrian's Wall", "Great Wall of China", "Berlin Wall", "Western Wall"],
+"answerIndex": 1,
+"funFact": "Sticky rice mortar was mixed with slaked lime to hold together many bricks of the Great Wall during the Ming Dynasty."
+},
+{
+"id": "lm-6",
+"clues": [
+"I am the largest ancient amphitheater ever built, holding up to 80,000 spectators.",
+"In ancient times, my arena floor could even be flooded to stage mock naval battles.",
+"I stand in the center of Rome, Italy."
+],
+"options": ["The Parthenon", "The Colosseum", "The Pantheon", "Stonehenge"],
+"answerIndex": 1,
+"funFact": "Construction of the Colosseum began under Emperor Vespasian in 72 AD and was completed in 80 AD."
+},
+{
+"id": "lm-7",
+"clues": [
+"Danish architect Jørn Utzon designed my iconic sail-shaped concrete shells.",
+"I sit on Bennelong Point overlooking a famous harbor in New South Wales.",
+"I am the world-famous performing arts venue in Sydney, Australia."
+],
+"options": ["Sydney Opera House", "Guggenheim Museum", "Burj Khalifa", "Louvre Museum"],
+"answerIndex": 0,
+"funFact": "The roofs of the Sydney Opera House are covered with more than 1 million self-cleaning Swedish ceramic tiles."
+},
+{
+"id": "lm-8",
+"clues": [
+"I am the oldest of the Seven Wonders of the Ancient World and the only one still standing.",
+"I was built as a tomb for Pharaoh Khufu around 2560 BC using over 2.3 million stone blocks.",
+"I tower over the desert plateau near Cairo, Egypt."
+],
+"options": ["Great Pyramid of Giza", "Great Sphinx", "Temple of Karnak", "Abu Simbel"],
+"answerIndex": 0,
+"funFact": "For over 3,800 years, the Great Pyramid of Giza was the tallest human-made structure in the world."
+},
+{
+"id": "lm-9",
+"clues": [
+"I am known as the 'Rose City' because of the color of the sandstone cliffs I am carved into.",
+"My most famous facade, Al-Khazneh (The Treasury), appeared in Indiana Jones and the Last Crusade.",
+"I am an ancient archaeological city in southern Jordan."
+],
+"options": ["Petra", "Palmyra", "Babylon", "Persepolis"],
+"answerIndex": 0,
+"funFact": "The Nabataeans engineered an advanced system of dams and cisterns that allowed Petra to thrive in the desert."
+},
+{
+"id": "lm-10",
+"clues": [
+"I stand 30 meters (98 feet) tall at the peak of Mount Corcovado, overlooking Guanabara Bay.",
+"My outstretched arms span 28 meters wide and are covered in soapstone tiles.",
+"I am the iconic Art Deco statue overlooking Rio de Janeiro, Brazil."
+],
+"options": ["Christ the Redeemer", "Angel of the North", "Statue of Unity", "Motherland Calls"],
+"answerIndex": 0,
+"funFact": "Because it sits atop a mountain peak, Christ the Redeemer is struck by lightning several times every year."
+},
+{
+"id": "lm-11",
+"clues": [
+"Construction on my bell tower began in 1173, and I started tilting almost immediately due to soft ground.",
+"Engineers stabilized me in the 1990s so I lean at just under 4 degrees.",
+"I am the famous freestanding bell tower in Pisa, Italy."
+],
+"options": ["Leaning Tower of Pisa", "St. Mark's Campanile", "Giotto's Bell Tower", "Torre del Mangia"],
+"answerIndex": 0,
+"funFact": "Construction of the Leaning Tower of Pisa took nearly 200 years because wars repeatedly interrupted building."
+},
+{
+"id": "lm-12",
+"clues": [
+"Standing 828 meters (2,717 feet) tall, I am the tallest building and structure in the world.",
+"My design was inspired by the Hymenocallis desert flower.",
+"I soar above the skyline of Dubai, United Arab Emirates."
+],
+"options": ["Shanghai Tower", "Burj Khalifa", "Taipei 101", "One World Trade Center"],
+"answerIndex": 1,
+"funFact": "The tip of the Burj Khalifa can be seen from up to 95 kilometers (59 miles) away on a clear day."
+},
+{
+"id": "lm-13",
+"clues": [
+"I am a prehistoric ring of massive standing stones erected around 2500 BC on Salisbury Plain.",
+"My stones align closely with the sunrise of the summer solstice.",
+"I am England's most famous Neolithic monument."
+],
+"options": ["Newgrange", "Stonehenge", "Avebury", "Hadrian's Wall"],
+"answerIndex": 1,
+"funFact": "Some of Stonehenge's smaller 'bluestones' were transported over 240 kilometers from the Preseli Hills in Wales."
+},
+{
+"id": "lm-14",
+"clues": [
+"Built in the 12th century by King Suryavarman II, I am the largest religious monument in the world.",
+"Originally constructed as a Hindu temple dedicated to Vishnu, I later became a Buddhist temple.",
+"I appear right on the national flag of Cambodia."
+],
+"options": ["Borobudur", "Angkor Wat", "Bagan", "Shwedagon Pagoda"],
+"answerIndex": 1,
+"funFact": "Angkor Wat is the only building in the world featured on a national flag."
+},
+{
+"id": "lm-15",
+"clues": [
+"Sculptor Gutzon Borglum and 400 workers carved 18-meter-tall faces into my granite cliff between 1927 and 1941.",
+"I depict George Washington, Thomas Jefferson, Theodore Roosevelt, and Abraham Lincoln.",
+"I am located in the Black Hills of South Dakota."
+],
+"options": ["Crazy Horse Memorial", "Mount Rushmore", "Stone Mountain", "Half Dome"],
+"answerIndex": 1,
+"funFact": "Over 90% of Mount Rushmore was carved using controlled dynamite explosions before fine chiseling."
+},
+{
+"id": "lm-16",
+"clues": [
+"Built in 537 AD under Byzantine Emperor Justinian I, my massive dome seemed 'suspended from heaven'.",
+"Over my 1,500-year history, I have served as a cathedral, a mosque, a museum, and a mosque again.",
+"I stand in Istanbul, Turkey."
+],
+"options": ["Blue Mosque", "Hagia Sophia", "Topkapi Palace", "Süleymaniye Mosque"],
+"answerIndex": 1,
+"funFact": "Hagia Sophia's name comes from the Greek for 'Holy Wisdom'."
+},
+{
+"id": "lm-17",
+"clues": [
+"My suspension bridge spans the 1.6-kilometer-wide strait connecting San Francisco Bay to the Pacific Ocean.",
+"I am painted 'International Orange' to stand out in thick coastal fog.",
+"I am San Francisco's world-famous bridge opened in 1937."
+],
+"options": ["Brooklyn Bridge", "Golden Gate Bridge", "Tower Bridge", "Sydney Harbour Bridge"],
+"answerIndex": 1,
+"funFact": "The Golden Gate Bridge was named after the Golden Gate Strait, not its color!"
+},
+{
+"id": "lm-18",
+"clues": [
+"Built by the Maya civilization in Mexico's Yucatán Peninsula, my main step pyramid is called El Castillo.",
+"During the spring and autumn equinoxes, sunlight casts a shadow resembling a slithering serpent down my stairs.",
+"I am one of the New Seven Wonders of the World."
+],
+"options": ["Teotihuacan", "Chichen Itza", "Palenque", "Tulum"],
+"answerIndex": 1,
+"funFact": "Clapping your hands at the base of El Castillo produces a chirping echo that mimics the sacred quetzal bird."
+},
+{
+"id": "lm-19",
+"clues": [
+"I am a colossal limestone statue with the body of a lion and the head of a Pharaoh.",
+"Carved out of a single ridge of bedrock, I guard the Giza pyramid complex.",
+"I am missing my nose, though Napoleon's troops were not actually responsible!"
+],
+"options": ["Great Sphinx of Giza", "Colossi of Memnon", "Winged Bull of Nineveh", "Lion of Lucerne"],
+"answerIndex": 0,
+"funFact": "At 73 meters long and 20 meters high, the Great Sphinx is the largest monolith statue in the world."
+},
+{
+"id": "lm-20",
+"clues": [
+"Commissioned by Tsar Ivan the Terrible in 1555, my colorful onion domes resemble bonfire flames rising into the sky.",
+"I stand at the southern end of Red Square in Moscow.",
+"I am Russia's most recognizable cathedral."
+],
+"options": ["Church of the Savior on Spilled Blood", "St. Basil's Cathedral", "Christ the Saviour Cathedral", "St. Isaac's Cathedral"],
+"answerIndex": 1,
+"funFact": "St. Basil's Cathedral was originally painted white with gold domes; its bright rainbow colors were added starting in the 1680s."
+},
+{
+"id": "lm-21",
+"clues": [
+"Located in Victoria, Australia, I am a collection of giant limestone stacks rising out of the Southern Ocean.",
+"Despite my name, only eight stacks remain standing today after coastal erosion.",
+"I sit along the scenic Great Ocean Road."
+],
+"options": ["The Twelve Apostles", "Uluru (Ayers Rock)", "Giant's Causeway", "White Cliffs of Dover"],
+"answerIndex": 0,
+"funFact": "The Twelve Apostles were originally called 'The Sow and Piglets' until renamed in 1922 to attract tourists."
+},
+{
+"id": "lm-22",
+"clues": [
+"I am a sacred sandstone monolith rising 348 meters above the flat desert of Australia's Red Centre.",
+"I glow fiery red at sunrise and sunset and am sacred to the local Anangu people.",
+"I am known by both my Indigenous name and 'Ayers Rock'."
+],
+"options": ["Uluru", "Kata Tjuta", "Wave Rock", "Purnululu"],
+"answerIndex": 0,
+"funFact": "Like an iceberg, the bulk of Uluru's sandstone formation extends several kilometers underground."
+},
+{
+"id": "lm-23",
+"clues": [
+"Located in County Antrim, Northern Ireland, I consist of around 40,000 interlocking hexagonal basalt columns.",
+"According to Irish legend, giant Finn McCool built me as a bridge to fight a Scottish giant.",
+"I was actually formed by ancient volcanic lava cooling rapidly."
+],
+"options": ["Cliffs of Moher", "Giant's Causeway", "Fingal's Cave", "Skellig Michael"],
+"answerIndex": 1,
+"funFact": "Identical basalt columns exist across the sea at Fingal's Cave in Scotland, inspiring the ancient giant legend."
+},
+{
+"id": "lm-24",
+"clues": [
+"I am a massive sandstone rock fortress rising 200 meters above the central jungle of Sri Lanka.",
+"King Kashyapa built his palace on my flat summit in the 5th century AD, entered through giant lion paws.",
+"My name translates to 'Lion Rock'."
+],
+"options": ["Sigiriya", "Adam's Peak", "Polonnaruwa", "Dambulla"],
+"answerIndex": 0,
+"funFact": "Sigiriya features ancient water gardens with hydraulic fountains that still work during the rainy season after 1,500 years."
+},
+{
+"id": "lm-25",
+"clues": [
+"I am a collection of three massive waterfalls straddling the border between Ontario, Canada, and New York, USA.",
+"My largest section is called Horseshoe Falls, with over 168,000 cubic meters of water plunging every minute.",
+"I am North America's most famous waterfall."
+],
+"options": ["Victoria Falls", "Niagara Falls", "Iguazu Falls", "Angel Falls"],
+"answerIndex": 1,
+"funFact": "In 1901, 63-year-old schoolteacher Annie Edson Taylor became the first person to survive going over Niagara Falls inside a wooden barrel."
+},
+{
+"id": "lm-26",
+"clues": [
+"Local Kololo people call me 'Mosi-oa-Tunya', meaning 'The Smoke That Thunders'.",
+"Sitting on the Zambezi River between Zambia and Zimbabwe, I form the largest sheet of falling water in the world.",
+"Explorer David Livingstone named me after a British queen in 1855."
+],
+"options": ["Victoria Falls", "Tugela Falls", "Iguazu Falls", "Niagara Falls"],
+"answerIndex": 0,
+"funFact": "Spray from Victoria Falls can rise over 400 meters into the air and be seen from 50 kilometers away."
+},
+{
+"id": "lm-27",
+"clues": [
+"Standing near Abuja, I am a 725-meter-tall igneous intrusion featured on Nigeria's 100 Naira note.",
+"Local Gbagyi people regard me as a sacred meeting place.",
+"I am known as the 'Gateway to Abuja'."
+],
+"options": ["Olumo Rock", "Zuma Rock", "Aso Rock", "Idanre Hills"],
+"answerIndex": 1,
+"funFact": "Natural contours on the side of Zuma Rock famously resemble a human face with eyes, nose, and mouth."
+},
+{
+"id": "lm-28",
+"clues": [
+"I am a 19th-century fairytale castle perched on a rugged hill in Bavaria, Germany.",
+"King Ludwig II commissioned me as a tribute to composer Richard Wagner.",
+"I directly inspired Walt Disney's Sleeping Beauty Castle."
+],
+"options": ["Hohenzollern Castle", "Neuschwanstein Castle", "Bran Castle", "Edinburgh Castle"],
+"answerIndex": 1,
+"funFact": "Despite its medieval appearance, Neuschwanstein was built in the late 1800s with modern flush toilets and heated air!"
+},
+{
+"id": "lm-29",
+"clues": [
+"Completed in 1931 in just 410 days, I was the world's tallest skyscraper for nearly 40 years.",
+"King Kong famously climbed my Art Deco spire in the 1933 classic film.",
+"I stand in Midtown Manhattan, New York City."
+],
+"options": ["Chrysler Building", "Empire State Building", "Flatiron Building", "Rockefeller Center"],
+"answerIndex": 1,
+"funFact": "The Empire State Building has its own dedicated ZIP code: 10118."
+},
+{
+"id": "lm-30",
+"clues": [
+"I am a 3,776-meter-tall active stratovolcano and the highest peak in Japan.",
+"My symmetrical snow-capped cone has inspired artists like Hokusai for centuries.",
+"I sit roughly 100 kilometers southwest of Tokyo."
+],
+"options": ["Mount Fuji", "Mount Aso", "Mount Ontake", "Mount Tate"],
+"answerIndex": 0,
+"funFact": "Mount Fuji last erupted in 1707 and is considered one of Japan's 'Three Holy Mountains'."
+}
+]
+},
+{
+"id": "space",
+"title": "Space, Planets & The Universe",
+"pillar": "Universal & Kid-Friendly",
+"ageTag": "Family & Kids",
+"icon": "rocket",
+"cards": [
+{
+"id": "sp-1",
+"clues": [
+"I have a giant storm called the Great Red Spot that has raged for centuries.",
+"I have 95 known moons, including Ganymede, Europa, and Io.",
+"I am the largest planet in our Solar System."
+],
+"options": ["Saturn", "Jupiter", "Neptune", "Uranus"],
+"answerIndex": 1,
+"funFact": "Jupiter is so massive that more than 1,300 Earths could fit inside it!"
+},
+{
+"id": "sp-2",
+"clues": [
+"My thin atmosphere is mostly carbon dioxide, and I have two tiny moons named Phobos and Deimos.",
+"I am home to Olympus Mons, the largest volcano in the Solar System.",
+"I am known as the 'Red Planet' because of iron oxide (rust) on my surface."
+],
+"options": ["Venus", "Mercury", "Mars", "Pluto"],
+"answerIndex": 2,
+"funFact": "A day on Mars is remarkably similar to Earth's—lasting 24 hours and 37 minutes."
+},
+{
+"id": "sp-3",
+"clues": [
+"My average density is so low that I could theoretically float in a giant bathtub of water.",
+"My largest moon, Titan, is bigger than the planet Mercury.",
+"I am famous for my dazzling ring system made of ice and rock particles."
+],
+"options": ["Saturn", "Uranus", "Jupiter", "Neptune"],
+"answerIndex": 0,
+"funFact": "Saturn's main rings span up to 282,000 km across, yet in most places they are only about 10 meters thick."
+},
+{
+"id": "sp-4",
+"clues": [
+"Even though I am the second planet from the Sun, I am hotter than Mercury.",
+"I rotate backward compared to most planets, meaning the Sun rises in my west.",
+"I am the brightest natural object in Earth's night sky after the Moon."
+],
+"options": ["Venus", "Mars", "Mercury", "Jupiter"],
+"answerIndex": 0,
+"funFact": "A single day on Venus (one full rotation) is longer than a Venusian year (one orbit around the Sun)."
+},
+{
+"id": "sp-5",
+"clues": [
+"I was the first planet discovered using mathematical calculations rather than direct sky observation.",
+"Supersonic winds in my deep blue atmosphere whip across at over 2,000 km/h (1,200 mph).",
+"I am the eighth and farthest major planet from the Sun."
+],
+"options": ["Uranus", "Neptune", "Pluto", "Saturn"],
+"answerIndex": 1,
+"funFact": "Neptune takes 165 Earth years to complete just one orbit around the Sun."
+},
+{
+"id": "sp-6",
+"clues": [
+"On July 20, 1969, I uttered the famous words: 'That's one small step for man...'",
+"I commanded the Apollo 11 spacecraft alongside Buzz Aldrin and Michael Collins.",
+"I was the first human being to walk on the Moon."
+],
+"options": ["Yuri Gagarin", "Buzz Aldrin", "Neil Armstrong", "John Glenn"],
+"answerIndex": 2,
+"funFact": "Because there is no wind or rain on the Moon, Neil Armstrong's bootprints could remain preserved for millions of years."
+},
+{
+"id": "sp-7",
+"clues": [
+"I contain 99.86% of the entire mass of our Solar System.",
+"Light leaving my surface takes roughly 8 minutes and 20 seconds to reach Earth.",
+"I am the yellow dwarf star at the center of our Solar System."
+],
+"options": ["The Sun", "Alpha Centauri", "Sirius", "Betelgeuse"],
+"answerIndex": 0,
+"funFact": "Every second, the Sun fuses around 600 million tons of hydrogen into helium in its core."
+},
+{
+"id": "sp-8",
+"clues": [
+"I am rolled almost completely on my side, spinning at a 98-degree axial tilt.",
+"Methane gas in my upper atmosphere gives me a pale blue-green cyan color.",
+"I am the seventh planet from the Sun."
+],
+"options": ["Neptune", "Uranus", "Saturn", "Mercury"],
+"answerIndex": 1,
+"funFact": "Because of its extreme tilt, each pole on Uranus gets around 42 years of continuous sunlight followed by 42 years of darkness."
+},
+{
+"id": "sp-9",
+"clues": [
+"I am an astronomical region of spacetime where gravity is so strong that nothing—not even light—can escape.",
+"My outer boundary is called the 'event horizon'.",
+"A supermassive version of me sits at the center of our Milky Way galaxy."
+],
+"options": ["Black Hole", "Neutron Star", "Supernova", "Nebula"],
+"answerIndex": 0,
+"funFact": "In 2019, the Event Horizon Telescope captured the first-ever direct image of a black hole's shadow in galaxy M87."
+},
+{
+"id": "sp-10",
+"clues": [
+"I orbit Earth once every 27.3 days, and the same side of me always faces your planet.",
+"My gravitational pull is the primary cause of ocean tides on Earth.",
+"I am Earth's only natural satellite."
+],
+"options": ["The Moon", "The International Space Station", "Halley's Comet", "Ceres"],
+"answerIndex": 0,
+"funFact": "The Moon is slowly drifting away from Earth at a rate of about 3.8 centimeters (1.5 inches) per year."
+},
+{
+"id": "sp-11",
+"clues": [
+"I am the smallest planet in our Solar System—only slightly larger than Earth's Moon.",
+"Because I have almost no atmosphere to trap heat, my temperatures swing from 430°C by day to -180°C at night.",
+"I am the closest planet to the Sun."
+],
+"options": ["Mercury", "Mars", "Venus", "Pluto"],
+"answerIndex": 0,
+"funFact": "Mercury speeds around the Sun at nearly 47 kilometers per second, completing an orbit in just 88 Earth days."
+},
+{
+"id": "sp-12",
+"clues": [
+"On April 12, 1961, I orbited Earth aboard Vostok 1 for 108 minutes.",
+"I was a Soviet Air Forces pilot and cosmonaut.",
+"I became the very first human to journey into outer space."
+],
+"options": ["Neil Armstrong", "Yuri Gagarin", "Alan Shepard", "Valentina Tereshkova"],
+"answerIndex": 1,
+"funFact": "Alan Shepard became the first American in space just three weeks after Yuri Gagarin's historic flight."
+},
+{
+"id": "sp-13",
+"clues": [
+"From 1930 until 2006, I was classified as the ninth planet from the Sun.",
+"I have a giant heart-shaped glacier of nitrogen ice named Tombaugh Regio.",
+"I am the most famous dwarf planet in the Kuiper Belt."
+],
+"options": ["Ceres", "Pluto", "Eris", "Makemake"],
+"answerIndex": 1,
+"funFact": "Pluto is smaller than the continental United States—its width is about 2,377 kilometers."
+},
+{
+"id": "sp-14",
+"clues": [
+"I am a barred spiral galaxy containing 100 to 400 billion stars.",
+"Ancient Romans named me 'Via Lactea' because I look like a hazy band of spilled milk across the night sky.",
+"I am the home galaxy of Earth and our Solar System."
+],
+"options": ["Andromeda", "The Milky Way", "Triangulum", "Sombrero Galaxy"],
+"answerIndex": 1,
+"funFact": "It takes our Solar System about 230 million years to complete one full orbit around the center of the Milky Way."
+},
+{
+"id": "sp-15",
+"clues": [
+"Launched on Christmas Day 2021, I use a 6.5-meter gold-coated hexagonal mirror.",
+"I observe the universe in infrared light from 1.5 million kilometers away at Lagrange Point 2.",
+"I am NASA's most powerful space telescope, successor to Hubble."
+],
+"options": ["Spitzer Space Telescope", "James Webb Space Telescope", "Kepler Telescope", "Chandra Observatory"],
+"answerIndex": 1,
+"funFact": "James Webb's sunshield is the size of a tennis court and keeps its instruments cooled to -233°C (-388°F)."
+},
+{
+"id": "sp-16",
+"clues": [
+"I am a short-period comet visible from Earth every 75 to 79 years.",
+"English astronomer Edmond Halley predicted my 1758 return using Newton's laws of motion.",
+"I last appeared in 1986 and will return to Earth's skies in 2061."
+],
+"options": ["Hale-Bopp", "Halley's Comet", "Shoemaker-Levy 9", "Neowise"],
+"answerIndex": 1,
+"funFact": "Halley's Comet was even embroidered into the famous 11th-century Bayeux Tapestry after appearing in 1066!"
+},
+{
+"id": "sp-17",
+"clues": [
+"Roughly 71% of my surface is covered by liquid water oceans.",
+"My atmosphere is 78% nitrogen and 21% oxygen, protecting life with a magnetic field.",
+"I am the third planet from the Sun."
+],
+"options": ["Mars", "Earth", "Venus", "Kepler-452b"],
+"answerIndex": 1,
+"funFact": "Earth is the only planet in our Solar System not named after a Greek or Roman deity."
+},
+{
+"id": "sp-18",
+"clues": [
+"On June 16, 1963, I orbited Earth 48 times aboard Vostok 6.",
+"Before joining the Soviet space program, I worked as a textile factory worker and amateur skydiver.",
+"I was the very first woman in space."
+],
+"options": ["Sally Ride", "Valentina Tereshkova", "Mae Jemison", "Peggy Whitson"],
+"answerIndex": 1,
+"funFact": "Valentina Tereshkova remains the only woman in history to have flown a solo space mission."
+},
+{
+"id": "sp-19",
+"clues": [
+"I am the largest moon of Jupiter and the largest moon in the entire Solar System.",
+"I am bigger than the planet Mercury and am the only moon known to have my own magnetic field.",
+"Galileo Galilei discovered me in 1610."
+],
+"options": ["Titan", "Ganymede", "Europa", "Callisto"],
+"answerIndex": 1,
+"funFact": "Scientists believe Ganymede contains a vast saltwater ocean beneath its icy crust."
+},
+{
+"id": "sp-20",
+"clues": [
+"I am a multinational modular space laboratory orbiting Earth at 28,000 km/h.",
+"Astronauts aboard me witness 16 sunrises and sunsets every 24 hours.",
+"I have been continuously inhabited by humans since November 2000."
+],
+"options": ["Mir", "International Space Station (ISS)", "Skylab", "Tiangong"],
+"answerIndex": 1,
+"funFact": "The International Space Station is roughly the length of an American football field."
+},
+{
+"id": "sp-21",
+"clues": [
+"I am the closest major spiral galaxy to our Milky Way, located 2.5 million light-years away.",
+"In about 4.5 billion years, I am predicted to collide and merge with the Milky Way.",
+"I am named after a mythological princess chained to a rock."
+],
+"options": ["Andromeda Galaxy", "Whirlpool Galaxy", "Pinwheel Galaxy", "Cartwheel Galaxy"],
+"answerIndex": 0,
+"funFact": "Andromeda is the most distant object visible to the naked human eye on a dark, clear night."
+},
+{
+"id": "sp-22",
+"clues": [
+"I am the bright star that sits less than 1 degree away from the North Celestial Pole.",
+"Because I appear nearly stationary in the northern sky, sailors have used me for navigation for centuries.",
+"I am located at the tip of the Little Dipper's handle."
+],
+"options": ["Sirius", "Polaris (The North Star)", "Vega", "Betelgeuse"],
+"answerIndex": 1,
+"funFact": "Polaris isn't actually the brightest star in the night sky—it ranks around 48th, while Sirius is the brightest!"
+},
+{
+"id": "sp-23",
+"clues": [
+"Launched in 1977, I carry a gold-plated phonograph record with sounds and images of Earth.",
+"In 2012, I became the first human-made spacecraft to enter interstellar space.",
+"I am NASA's farthest spacecraft from Earth."
+],
+"options": ["Voyager 1", "New Horizons", "Cassini", "Pioneer 10"],
+"answerIndex": 0,
+"funFact": "Voyager 1 is over 24 billion kilometers away—radio signals traveling at the speed of light take over 22 hours each way!"
+},
+{
+"id": "sp-24",
+"clues": [
+"I am a region of space located between the orbits of Mars and Jupiter.",
+"I contain millions of rocky remnants left over from the formation of the Solar System, including Ceres.",
+"Despite Hollywood movies, my rocks are actually spread thousands of miles apart."
+],
+"options": ["Kuiper Belt", "Asteroid Belt", "Oort Cloud", "Van Allen Belt"],
+"answerIndex": 1,
+"funFact": "If you combined the mass of every single object in the Asteroid Belt, it would still be less than 4% the mass of Earth's Moon."
+},
+{
+"id": "sp-25",
+"clues": [
+"I occur when the Moon passes directly between the Sun and Earth, casting a shadow on Earth.",
+"During my 'total' phase, day briefly turns into twilight and the Sun's outer corona becomes visible.",
+"You must wear special ISO-certified glasses to look at me safely."
+],
+"options": ["Lunar Eclipse", "Solar Eclipse", "Aurora Borealis", "Meteor Shower"],
+"answerIndex": 1,
+"funFact": "Total solar eclipses happen on Earth because the Sun is 400 times wider than the Moon, yet also 400 times farther away!"
+},
+{
+"id": "sp-26",
+"clues": [
+"I am a colorful light display seen in high-latitude skies around the Arctic and Antarctic.",
+"I am caused by charged solar wind particles colliding with gases in Earth's upper atmosphere.",
+"In the north, I am known as the Northern Lights."
+],
+"options": ["Aurora Borealis", "Zodiacal Light", "Supernova", "St. Elmo's Fire"],
+"answerIndex": 0,
+"funFact": "Oxygen molecules produce green and red auroras, while nitrogen produces blue and purple hues."
+},
+{
+"id": "sp-27",
+"clues": [
+"I am a car-sized NASA rover that landed in Mars's Gale Crater in August 2012.",
+"Every year on August 5, I sing 'Happy Birthday' to myself using my soil-sample vibration motor.",
+"My name reflects the human drive to explore."
+],
+"options": ["Spirit", "Curiosity", "Opportunity", "Sojourner"],
+"answerIndex": 1,
+"funFact": "Curiosity is powered by a nuclear plutonium generator rather than solar panels, allowing it to operate through Martian dust storms."
+},
+{
+"id": "sp-28",
+"clues": [
+"I am a giant cloud of dust and hydrogen gas in outer space where new stars are born.",
+"Famous examples of me include the Orion, Crab, and Eagle ('Pillars of Creation').",
+"My name comes from the Latin word for 'cloud' or 'fog'."
+],
+"options": ["Quasar", "Nebula", "Pulsar", "Asteroid"],
+"answerIndex": 1,
+"funFact": "Nebulae are often called 'stellar nurseries' because gravity pulls their gas together to ignite brand-new stars."
+},
+{
+"id": "sp-29",
+"clues": [
+"In 1983, I became the first American woman to fly in space aboard Space Shuttle Challenger.",
+"I earned a PhD in physics from Stanford and operated the shuttle's robotic arm.",
+"My last name rhymes with 'glide'."
+],
+"options": ["Sally Ride", "Christa McAuliffe", "Eileen Collins", "Shannon Lucid"],
+"answerIndex": 0,
+"funFact": "NASA engineers famously asked Sally Ride if 100 tampons would be the right number for her one-week spaceflight!"
+},
+{
+"id": "sp-30",
+"clues": [
+"I am the distance that light travels in one Earth year—roughly 9.46 trillion kilometers (5.88 trillion miles).",
+"Despite containing the word 'year', I am actually a unit of distance, not time.",
+"Astronomers use me to measure vast distances between stars and galaxies."
+],
+"options": ["Astronomical Unit", "Light-Year", "Parsec", "Kilometer"],
+"answerIndex": 1,
+"funFact": "When you look at a star 100 light-years away, you are seeing it as it looked 100 years ago!"
+}
+]
+},
+{
+"id": "world-food",
+"title": "Food & Dishes Around the World",
+"pillar": "Universal & Kid-Friendly",
+"ageTag": "Family & Kids",
+"icon": "utensils",
+"cards": [
+{
+"id": "fd-1",
+"clues": [
+"My modern version originated in Naples, Italy, in the 18th century.",
+"My classic 'Margherita' style mirrors the Italian flag using tomatoes, mozzarella, and basil.",
+"I am a round, baked flatbread topped with sauce and melted cheese."
+],
+"options": ["Focaccia", "Pizza", "Lasagna", "Calzone"],
+"answerIndex": 1,
+"funFact": "Neapolitan pizza making was added to UNESCO's Intangible Cultural Heritage list in 2017."
+},
+{
+"id": "fd-2",
+"clues": [
+"My name literally translates to 'sour rice' rather than raw fish.",
+"I am made with vinegared rice, nori seaweed, and fillings like salmon, tuna, or cucumber.",
+"I am Japan's most famous culinary export."
+],
+"options": ["Ramen", "Sushi", "Tempura", "Gyoza"],
+"answerIndex": 1,
+"funFact": "Sushi originated centuries ago as a method of preserving fish in fermented rice."
+},
+{
+"id": "fd-3",
+"clues": [
+"I am a beloved West African one-pot rice dish cooked in a rich tomato, onion, and pepper purée.",
+"Countries like Nigeria, Ghana, and Senegal famously debate who makes the best version of me.",
+"I am known as 'Party Rice' across West Africa."
+],
+"options": ["Jollof Rice", "Biryani", "Paella", "Risotto"],
+"answerIndex": 0,
+"funFact": "The dish traces its roots to the Wolof Empire of Senegal, where it is called 'Thieboudienne'."
+},
+{
+"id": "fd-4",
+"clues": [
+"Despite my French name and association with Paris, my ancestor the 'kipferl' originated in Austria.",
+"Bakers fold cold butter into yeast dough dozens of times to create my flaky layers.",
+"I am a golden, crescent-shaped breakfast pastry."
+],
+"options": ["Brioche", "Croissant", "Baguette", "Éclair"],
+"answerIndex": 1,
+"funFact": "A traditional French croissant can have 27 or more distinct laminated layers of butter and dough."
+},
+{
+"id": "fd-5",
+"clues": [
+"My key ingredient is a fruit native to Central America that the Aztecs called 'āhuacatl'.",
+"I am mashed with lime juice, salt, cilantro, onions, and tomatoes.",
+"I am the classic green Mexican dip served with tortilla chips."
+],
+"options": ["Salsa Verde", "Guacamole", "Hummus", "Pesto"],
+"answerIndex": 1,
+"funFact": "Leaving the avocado pit inside guacamole only prevents browning directly underneath the pit—lime juice and plastic wrap work much better!"
+},
+{
+"id": "fd-6",
+"clues": [
+"My name comes from the Arabic word for 'chickpeas'.",
+"I blend cooked chickpeas with tahini (sesame paste), olive oil, lemon juice, and garlic.",
+"I am a creamy Middle Eastern dip often served with warm pita bread."
+],
+"options": ["Baba Ganoush", "Hummus", "Tzatziki", "Tahini"],
+"answerIndex": 1,
+"funFact": "Chickpeas have been cultivated in the Middle East for over 7,000 years."
+},
+{
+"id": "fd-7",
+"clues": [
+"The ancient Maya and Aztecs drank me as a bitter, spiced ceremonial beverage.",
+"I am made from roasted and ground cacao seeds.",
+"I am the sweet treat wrapped in foil in bars, truffles, and hot cocoa."
+],
+"options": ["Coffee", "Chocolate", "Vanilla", "Caramel"],
+"answerIndex": 1,
+"funFact": "The scientific name for the cacao tree, Theobroma cacao, literally translates to 'food of the gods'."
+},
+{
+"id": "fd-8",
+"clues": [
+"I originated among 18th-century silver miners in Mexico as a quick, handheld meal.",
+"I consist of a folded corn or wheat tortilla filled with meat, beans, salsa, and cheese.",
+"Tuesday is famously dedicated to eating me."
+],
+"options": ["Burrito", "Taco", "Quesadilla", "Empanada"],
+"answerIndex": 1,
+"funFact": "Originally, the word 'taco' referred to paper-wrapped gunpowder charges used by Mexican silver miners."
+},
+{
+"id": "fd-9",
+"clues": [
+"I am cooked in a wide, shallow pan named after me in Valencia, Spain.",
+"Saffron threads give my rice its signature golden-yellow color and aroma.",
+"I am a famous Spanish rice dish loaded with seafood, chicken, and vegetables."
+],
+"options": ["Paella", "Gazpacho", "Tapas", "Churros"],
+"answerIndex": 0,
+"funFact": "Traditional Valencian paella actually used rabbit, chicken, and local beans rather than seafood."
+},
+{
+"id": "fd-10",
+"clues": [
+"I am the only food produced by insects that humans widely eat, and I never spoil.",
+"Archaeologists have found 3,000-year-old jars of me in Egyptian tombs that are still edible.",
+"I am the sweet, golden nectar made by bees."
+],
+"options": ["Maple Syrup", "Honey", "Agave", "Molasses"],
+"answerIndex": 1,
+"funFact": "A single honeybee produces only about one-twelfth of a teaspoon of honey in its entire lifetime."
+},
+{
+"id": "fd-11",
+"clues": [
+"I am a Vietnamese noodle soup whose broth is simmered for hours with star anise, cinnamon, and charred ginger.",
+"I am served with flat rice noodles, thin slices of beef or chicken, and fresh herbs like Thai basil.",
+"My name is pronounced 'fuh', not 'foe'."
+],
+"options": ["Ramen", "Phở", "Laksa", "Pad Thai"],
+"answerIndex": 1,
+"funFact": "Phở originated in northern Vietnam in the early 20th century before spreading south and around the world."
+},
+{
+"id": "fd-12",
+"clues": [
+"I am a crispy, savory triangular pastry stuffed with spiced potatoes, peas, and onions.",
+"I traveled along ancient trade routes from Central Asia to become South Asia's favorite street snack.",
+"I am served with green mint-coriander chutney and tamarind sauce."
+],
+"options": ["Empanada", "Samosa", "Spring Roll", "Pierogi"],
+"answerIndex": 1,
+"funFact": "In the 13th century, royal poet Amir Khusro wrote about samosas being served at the Delhi Sultanate court."
+},
+{
+"id": "fd-13",
+"clues": [
+"I am a sour, spongy fermented flatbread made from teff flour.",
+"I serve as both the plate and the utensil for scooping up spicy stews like Doro Wat.",
+"I am the staple food of Ethiopia and Eritrea."
+],
+"options": ["Naan", "Injera", "Chapati", "Lavash"],
+"answerIndex": 1,
+"funFact": "Teff is an ancient gluten-free grain packed with iron, calcium, and protein."
+},
+{
+"id": "fd-14",
+"clues": [
+"I originated in Quebec, Canada, in the 1950s at rural snack bars.",
+"I consist of crispy French fries topped with fresh cheese curds and smothered in hot brown gravy.",
+"My name is Quebec slang for a 'mess'."
+],
+"options": ["Poutine", "Nachos", "Loaded Fries", "Welsh Rarebit"],
+"answerIndex": 0,
+"funFact": "Fresh cheese curds are prized in poutine because they make a distinctive 'squeak' sound when bitten!"
+},
+{
+"id": "fd-15",
+"clues": [
+"I am a Korean staple side dish made by fermenting napa cabbage and radishes with chili powder, garlic, and ginger.",
+"There are over 200 regional varieties of me across Korea.",
+"I am rich in probiotics and served at almost every Korean meal."
+],
+"options": ["Sauerkraut", "Kimchi", "Miso", "Tempeh"],
+"answerIndex": 1,
+"funFact": "In 2008, South Korea's first astronaut took specially formulated 'space kimchi' aboard the International Space Station."
+},
+{
+"id": "fd-16",
+"clues": [
+"I am a South Asian layered rice dish cooked with aromatic spices like saffron, cardamom, and cloves.",
+"Often sealed in a pot with dough ('dum' cooking) so the steam infuses the meat and basmati rice.",
+"Hyderabad and Lucknow are famous for my royal versions."
+],
+"options": ["Pilaf", "Biryani", "Jollof Rice", "Kabsa"],
+"answerIndex": 1,
+"funFact": "The word 'biryani' comes from the Persian word 'birian', meaning 'fried before cooking'."
+},
+{
+"id": "fd-17",
+"clues": [
+"I am a famous 19th-century British pub and chip-shop meal traditionally wrapped in newspaper.",
+"White fish like cod or haddock is dipped in a crispy beer batter and deep-fried alongside thick-cut potatoes.",
+"I am often seasoned with salt and malt vinegar."
+],
+"options": ["Bangers and Mash", "Fish and Chips", "Shepherd's Pie", "Toad in the Hole"],
+"answerIndex": 1,
+"funFact": "During World War II, Fish and Chips was one of the very few foods in Britain never rationed by the government."
+},
+{
+"id": "fd-18",
+"clues": [
+"I am Thailand's national stir-fried rice noodle dish, popularized in the 1930s.",
+"I balance sweet, sour, and salty flavors using tamarind paste, fish sauce, palm sugar, and lime.",
+"I am garnished with crushed roasted peanuts and bean sprouts."
+],
+"options": ["Pad Thai", "Lo Mein", "Chow Fun", "Japchae"],
+"answerIndex": 0,
+"funFact": "Pad Thai was promoted by the Thai government during WWII rice shortages because rice noodles used half as much grain as steamed rice."
+},
+{
+"id": "fd-19",
+"clues": [
+"I am a deep-fried ball or patty made from ground chickpeas or fava beans mixed with herbs and spices.",
+"I am a beloved Middle Eastern street food often tucked into pita bread with tahini and pickles.",
+"I am completely plant-based and crispy on the outside, green on the inside."
+],
+"options": ["Kibbeh", "Falafel", "Pakora", "Arancini"],
+"answerIndex": 1,
+"funFact": "In Egypt, traditional falafel (called ta'ameya) is made with crushed fava beans rather than chickpeas."
+},
+{
+"id": "fd-20",
+"clues": [
+"I am a smooth, stretchy West African staple swallowed rather than chewed alongside soups like Egusi or Ogbono.",
+"I am made by boiling white yams and pounding them in a wooden mortar and pestle.",
+"I am a prized celebratory dish across Nigeria and Ghana."
+],
+"options": ["Pounded Yam", "Ugali", "Banku", "Sadza"],
+"answerIndex": 0,
+"funFact": "In many West African cultures, yams are celebrated annually with New Yam Festivals marking the harvest."
+},
+{
+"id": "fd-21",
+"clues": [
+"My name literally translates to 'pick me up' in Italian.",
+"I layer coffee-soaked ladyfinger biscuits with whipped mascarpone cheese, eggs, and cocoa powder.",
+"I am a beloved no-bake Italian dessert."
+],
+"options": ["Panna Cotta", "Tiramisu", "Cannoli", "Gelato"],
+"answerIndex": 1,
+"funFact": "Tiramisu is a relatively modern Italian dessert, created in the Veneto region in the late 1960s or 1970s."
+},
+{
+"id": "fd-22",
+"clues": [
+"I am a sweet, flaky pastry made of paper-thin layers of phyllo dough, chopped nuts, and honey or syrup.",
+"Both Greece and Turkey trace my origins back to the kitchens of the Ottoman Empire.",
+"I am cut into diamond or triangle shapes and topped with crushed pistachios."
+],
+"options": ["Baklava", "Churros", "Strudel", "Knafeh"],
+"answerIndex": 0,
+"funFact": "Traditional Ottoman pastry chefs were judged on how thinly they could roll phyllo dough—often thin enough to read through!"
+},
+{
+"id": "fd-23",
+"clues": [
+"I am a pot of melted Swiss Gruyère and Emmental cheese shared at the table.",
+"Diners spear cubes of crusty bread onto long forks to dip into me.",
+"My name comes from the French verb meaning 'to melt'."
+],
+"options": ["Raclette", "Fondue", "Quiche", "Soufflé"],
+"answerIndex": 1,
+"funFact": "According to Swiss dining tradition, anyone who drops their bread into the communal fondue pot must buy the next round of drinks!"
+},
+{
+"id": "fd-24",
+"clues": [
+"I am a Japanese wheat-noodle soup served in rich broths like tonkotsu (pork bone), miso, or shoyu.",
+"I am typically topped with sliced pork (chashu), nori seaweed, scallions, and a soft-boiled egg.",
+"Instant versions of me were invented by Momofuku Ando in 1958."
+],
+"options": ["Udon", "Ramen", "Soba", "Miso Soup"],
+"answerIndex": 1,
+"funFact": "In Japan, slurping ramen noodles loudly is considered a sign of appreciation and helps cool the hot noodles down!"
+},
+{
+"id": "fd-25",
+"clues": [
+"I am a traditional Irish potato dish made by mashing boiled potatoes with kale or cabbage, butter, and milk.",
+"On Halloween, small charms or coins were historically hidden inside me to tell fortunes.",
+"My name rhymes with 'cannon'."
+],
+"options": ["Boxty", "Colcannon", "Champ", "Coddle"],
+"answerIndex": 1,
+"funFact": "An old Irish Halloween tradition encouraged unmarried people to put a spoonful of colcannon in a sock and hang it on the front door!"
+},
+{
+"id": "fd-26",
+"clues": [
+"I am a crispy, hollow spherical Indian street snack filled with spiced mashed potatoes, chickpeas, and tangy tamarind water.",
+"You must eat me whole in a single bite before my delicate shell softens!",
+"In northern India I am called Golgappa, and in Mumbai I am called this."
+],
+"options": ["Pani Puri", "Vada Pav", "Dosa", "Bhel Puri"],
+"answerIndex": 0,
+"funFact": "Pani Puri is loved across India under different regional names, including Puchka in West Bengal."
+},
+{
+"id": "fd-27",
+"clues": [
+"I am a savory grilled meat skewer rubbed with 'yaji'—a spicy peanut, ginger, garlic, and chili spice mix.",
+"I am sold at night on bustling street corners across Nigeria and West Africa.",
+"I am served with sliced raw red onions, tomatoes, and extra pepper powder."
+],
+"options": ["Suya", "Shawarma", "Kebab", "Satay"],
+"answerIndex": 0,
+"funFact": "Suya originated with the Hausa people of northern Nigeria and has become a beloved national street food."
+},
+{
+"id": "fd-28",
+"clues": [
+"I am a Peruvian dish of fresh raw fish cured in citrus juices—usually key lime or bitter orange.",
+"The acid in the citrus juice denatures the fish's proteins, turning it opaque without any heat.",
+"I am spiced with ají chili peppers, red onion, and cilantro."
+],
+"options": ["Sashimi", "Ceviche", "Poke", "Carpaccio"],
+"answerIndex": 1,
+"funFact": "Peru celebrates National Ceviche Day every year on June 28."
+},
+{
+"id": "fd-29",
+"clues": [
+"I am a golden, ridged fried dough pastry dusted with cinnamon sugar.",
+"Originating in Spain and Portugal, I am traditionally dipped into thick, rich hot chocolate for breakfast.",
+"I am shaped using a star-tipped piping nozzle."
+],
+"options": ["Beignets", "Churros", "Donuts", "Cannoli"],
+"answerIndex": 1,
+"funFact": "Legend says Spanish shepherds invented churros because they could easily fry the dough over open mountain fires."
+},
+{
+"id": "fd-30",
+"clues": [
+"I am a Chinese culinary tradition of serving bite-sized steamed buns, dumplings, and rolls in small bamboo baskets.",
+"My name literally translates from Cantonese to 'touch the heart'.",
+"I am traditionally enjoyed alongside pots of hot tea during weekend brunch."
+],
+"options": ["Dim Sum", "Hot Pot", "Peking Duck", "Congee"],
+"answerIndex": 0,
+"funFact": "Dim Sum originated centuries ago along the Silk Road as teahouses offered small snacks to weary travelers."
+}
+]
+}
+]

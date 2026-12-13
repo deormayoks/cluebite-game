@@ -1,0 +1,1679 @@
+[
+{
+"id": "football",
+"title": "Football Legends & World Cup Icons",
+"pillar": "Sports & Champions",
+"ageTag": "All Ages",
+"icon": "trophy",
+"cards": [
+{
+"id": "fb-1",
+"clues": [
+"I won three FIFA World Cups with Brazil (1958, 1962, and 1970)—the only player in history to do so.",
+"I scored my first World Cup final goal at just 17 years old in Sweden.",
+"Born Edson Arantes do Nascimento, I am known globally as 'O Rei' (The King)."
+],
+"options": ["Pelé", "Ronaldo Nazário", "Garrincha", "Romário"],
+"answerIndex": 0,
+"funFact": "In 1969, a 48-hour ceasefire was reportedly declared in the Nigerian Civil War so both sides could watch Pelé play an exhibition match in Lagos."
+},
+{
+"id": "fb-2",
+"clues": [
+"I captained Argentina to victory at the 1986 World Cup in Mexico.",
+"In the same quarterfinal against England, I scored both the 'Hand of God' goal and the 'Goal of the Century'.",
+"I am the diminutive Argentine left-footed legend who starred for Napoli."
+],
+"options": ["Diego Maradona", "Lionel Messi", "Gabriel Batistuta", "Mario Kempes"],
+"answerIndex": 0,
+"funFact": "Napoli officially retired their #10 jersey in 2000 in honor of Diego Maradona, and later renamed their stadium after him."
+},
+{
+"id": "fb-3",
+"clues": [
+"I won a record eight Ballon d'Or awards and spent over two decades at FC Barcelona.",
+"I finally lifted the FIFA World Cup trophy with Argentina in Qatar in December 2022.",
+"I am the Argentine #10 nicknamed 'La Pulga' (The Flea)."
+],
+"options": ["Lionel Messi", "Cristiano Ronaldo", "Neymar", "Ángel Di María"],
+"answerIndex": 0,
+"funFact": "Messi's very first contract with FC Barcelona at age 13 was famously written on a paper napkin."
+},
+{
+"id": "fb-4",
+"clues": [
+"I am the all-time leading goalscorer in men's international football history.",
+"I have won five UEFA Champions League titles across Manchester United and Real Madrid.",
+"I am Portugal's iconic #7, famous for my 'Siuuu!' celebration."
+],
+"options": ["Luís Figo", "Cristiano Ronaldo", "Eusébio", "Bruno Fernandes"],
+"answerIndex": 1,
+"funFact": "Cristiano Ronaldo was named after former U.S. President Ronald Reagan, who was his father's favorite actor."
+},
+{
+"id": "fb-5",
+"clues": [
+"I scored two headers in the 1998 World Cup Final in Paris to give France its first title.",
+"I scored one of the greatest Champions League final volleys ever for Real Madrid in 2002.",
+"I am the French midfield maestro known simply as 'Zizou'."
+],
+"options": ["Zinedine Zidane", "Michel Platini", "Thierry Henry", "Patrick Vieira"],
+"answerIndex": 0,
+"funFact": "Zinedine Zidane later coached Real Madrid to an unprecedented three consecutive UEFA Champions League titles (2016–2018)."
+},
+{
+"id": "fb-6",
+"clues": [
+"I am Arsenal's all-time record goalscorer with 228 goals and was nicknamed 'Va-Va-Voom'.",
+"I was the star striker of Arsenal's unbeaten 2003–04 'Invincibles' Premier League squad.",
+"I won the 1998 World Cup and Euro 2000 with France."
+],
+"options": ["Thierry Henry", "Nicolas Anelka", "Eric Cantona", "Karim Benzema"],
+"answerIndex": 0,
+"funFact": "A bronze statue of Thierry Henry sliding on his knees stands outside Arsenal's Emirates Stadium."
+},
+{
+"id": "fb-7",
+"clues": [
+"I am the only African footballer to win the Ballon d'Or, claiming it in 1995.",
+"After retiring from AC Milan, PSG, and Chelsea, I entered politics.",
+"In 2018, I became the President of Liberia."
+],
+"options": ["Didier Drogba", "Samuel Eto'o", "George Weah", "Jay-Jay Okocha"],
+"answerIndex": 2,
+"funFact": "George Weah remains the only former professional footballer in history to become a head of state."
+},
+{
+"id": "fb-8",
+"clues": [
+"I was named FIFA World Player of the Year a record six times, including five in a row (2006–2010).",
+"I am the all-time top goalscorer in FIFA Women's World Cup history with 17 goals.",
+"I am Brazil's legendary #10."
+],
+"options": ["Marta", "Megan Rapinoe", "Alex Morgan", "Christine Sinclair"],
+"answerIndex": 0,
+"funFact": "Marta scored in five consecutive Women's World Cup tournaments (2003, 2007, 2011, 2015, and 2019)."
+},
+{
+"id": "fb-9",
+"clues": [
+"I won two World Cups with Brazil (1994 and 2002) and scored twice in the 2002 Final.",
+"Known as 'O Fenômeno', I starred for Barcelona, Inter Milan, and Real Madrid.",
+"I rocked an unforgettable triangular haircut at the 2002 World Cup."
+],
+"options": ["Ronaldinho", "Ronaldo Nazário", "Rivaldo", "Kaká"],
+"answerIndex": 1,
+"funFact": "Ronaldo Nazário revealed he got that unusual haircut in 2002 so journalists would talk about his hair instead of his leg injury!"
+},
+{
+"id": "fb-10",
+"clues": [
+"I led Nigeria's Super Eagles to Olympic Gold at the 1996 Atlanta Games and the 1994 AFCON title.",
+"I famously wore #10 for Bolton Wanderers, PSG, and Eintracht Frankfurt.",
+"My motto was 'So good they named me twice'."
+],
+"options": ["Nwankwo Kanu", "Jay-Jay Okocha", "Rashidi Yekini", "John Obi Mikel"],
+"answerIndex": 1,
+"funFact": "Ronaldinho has repeatedly cited Jay-Jay Okocha—his former PSG teammate—as one of his biggest inspirations for skills and dribbling."
+},
+{
+"id": "fb-11",
+"clues": [
+"I won the 2005 Ballon d'Or while dazzling fans at FC Barcelona with no-look passes and elastico dribbles.",
+"I chipped England goalkeeper David Seaman from 35 yards at the 2002 World Cup.",
+"I am the ever-smiling Brazilian playmaker whose name means 'Little Ronaldo'."
+],
+"options": ["Ronaldinho", "Robinho", "Neymar", "Adriano"],
+"answerIndex": 0,
+"funFact": "Ronaldinho received a rare standing ovation from Real Madrid fans at the Santiago Bernabéu in 2005 after scoring two solo goals."
+},
+{
+"id": "fb-12",
+"clues": [
+"I am the only player in history to win consecutive UEFA Champions League titles with two different clubs (Inter Milan 2010 and Barcelona 2009) as part of back-to-back trebles.",
+"I won two Africa Cup of Nations titles and Olympic gold with Cameroon.",
+"I am Cameroon's all-time leading goalscorer."
+],
+"options": ["Roger Milla", "Samuel Eto'o", "Rigobert Song", "Vincent Aboubakar"],
+"answerIndex": 1,
+"funFact": "Samuel Eto'o was the youngest player at the 1998 World Cup in France, appearing at just 17 years old."
+},
+{
+"id": "fb-13",
+"clues": [
+"I scored 104 goals in 157 games for Chelsea, including the dramatic 88th-minute equalizer and winning penalty in the 2012 Champions League Final.",
+"My plea on live TV helped pause a civil war in my homeland of Ivory Coast.",
+"I am the Ivorian striker nicknamed 'Tito'."
+],
+"options": ["Yaya Touré", "Didier Drogba", "Salomon Kalou", "Kolo Touré"],
+"answerIndex": 1,
+"funFact": "Didier Drogba scored 9 goals in 9 major cup finals during his Chelsea career."
+},
+{
+"id": "fb-14",
+"clues": [
+"I am Liverpool's 'Egyptian King', breaking the 38-game Premier League scoring record with 32 goals in 2017–18.",
+"I won the FIFA Puskás Award in 2018 for my curling strike against Everton.",
+"I captain Egypt's national football team."
+],
+"options": ["Sadio Mané", "Mohamed Salah", "Riyad Mahrez", "Omar Marmoush"],
+"answerIndex": 1,
+"funFact": "In 2018, over a million Egyptians reportedly wrote Mohamed Salah's name on their presidential ballots despite him not running!"
+},
+{
+"id": "fb-15",
+"clues": [
+"At age 19, I became the first teenager since Pelé to score in a World Cup Final (2018).",
+"Four years later, I scored a hat-trick in the 2022 World Cup Final in Qatar.",
+"I am the lightning-fast French superstar who moved from PSG to Real Madrid."
+],
+"options": ["Antoine Griezmann", "Kylian Mbappé", "Ousmane Dembélé", "Karim Benzema"],
+"answerIndex": 1,
+"funFact": "Kylian Mbappé donated his entire 2018 World Cup match earnings (around $500,000) to a charity that provides sports programs for hospitalized children."
+},
+{
+"id": "fb-16",
+"clues": [
+"I revolutionized football with 'Total Football' at Ajax, Barcelona, and the Netherlands.",
+"I invented a famous 180-degree drag-back dribble turn named after me at the 1974 World Cup.",
+"I wore the iconic #14 jersey for the Dutch national team."
+],
+"options": ["Johan Cruyff", "Marco van Basten", "Ruud Gullit", "Dennis Bergkamp"],
+"answerIndex": 0,
+"funFact": "Johan Cruyff won three Ballon d'Or awards as a player and later built Barcelona's famous La Masia youth academy."
+},
+{
+"id": "fb-17",
+"clues": [
+"I won the World Cup as West Germany's captain in 1974 and again as manager in 1990.",
+"I invented the modern attacking 'sweeper' (libero) role in defense.",
+"I was nicknamed 'Der Kaiser' (The Emperor)."
+],
+"options": ["Gerd Müller", "Franz Beckenbauer", "Lothar Matthäus", "Jürgen Klinsmann"],
+"answerIndex": 1,
+"funFact": "Franz Beckenbauer famously played the 1970 World Cup semifinal against Italy with his dislocated shoulder strapped in a sling."
+},
+{
+"id": "fb-18",
+"clues": [
+"I am the only goalkeeper in history to win the Ballon d'Or (1963).",
+"Nicknamed the 'Black Spider' because I wore all-black kits and seemed to have eight arms.",
+"I saved over 150 penalty kicks during my career with Dynamo Moscow and the Soviet Union."
+],
+"options": ["Gianluigi Buffon", "Lev Yashin", "Iker Casillas", "Manuel Neuer"],
+"answerIndex": 1,
+"funFact": "FIFA's award for the best goalkeeper at the World Cup—and France Football's Yashin Trophy—are named in his honor."
+},
+{
+"id": "fb-19",
+"clues": [
+"I broke the 19-year-old Ballon d'Or dominance of Messi and Ronaldo by winning it in 2018.",
+"I captained Croatia to their first-ever World Cup Final in 2018 and third place in 2022.",
+"I am Real Madrid's legendary #10 midfielder."
+],
+"options": ["Ivan Rakitić", "Luka Modrić", "Toni Kroos", "Kevin De Bruyne"],
+"answerIndex": 1,
+"funFact": "As a child during the Croatian War of Independence, Luka Modrić lived in a refugee hotel and practiced football in its parking lot."
+},
+{
+"id": "fb-20",
+"clues": [
+"I scored the extra-time winning goal for Spain in the 2010 World Cup Final against the Netherlands.",
+"My shirt underneath read 'Dani Jarque, always with us' in tribute to my late friend.",
+"I formed an iconic Barcelona midfield trio alongside Xavi and Sergio Busquets."
+],
+"options": ["David Villa", "Andrés Iniesta", "Cesc Fàbregas", "Xabi Alonso"],
+"answerIndex": 1,
+"funFact": "Andrés Iniesta scored in the final of the 2010 World Cup, won Euro 2008 and Euro 2012, and was named Man of the Match in all three tournament finals!"
+},
+{
+"id": "fb-21",
+"clues": [
+"I broke the single-season Premier League goalscoring record in my debut 2022–23 campaign with 36 goals.",
+"Born in Leeds, England, I represent Norway internationally.",
+"I am Manchester City's towering blonde #9."
+],
+"options": ["Harry Kane", "Erling Haaland", "Alexander Isak", "Martin Ødegaard"],
+"answerIndex": 1,
+"funFact": "In 2019, Erling Haaland scored a record 9 goals in a single match for Norway against Honduras at the FIFA U-20 World Cup."
+},
+{
+"id": "fb-22",
+"clues": [
+"I am the all-time leading goalscorer in the history of the FIFA World Cup with 16 goals across four tournaments.",
+"I celebrated many of my goals with a front-flip somersault.",
+"I won the 2014 World Cup with Germany."
+],
+"options": ["Thomas Müller", "Miroslav Klose", "Gerd Müller", "Lukas Podolski"],
+"answerIndex": 1,
+"funFact": "Germany never lost a single international match in which Miroslav Klose scored a goal!"
+},
+{
+"id": "fb-23",
+"clues": [
+"I am the all-time record goalscorer for both England and Tottenham Hotspur.",
+"I joined Bayern Munich in 2023 and broke the Bundesliga debut-season scoring record with 36 goals.",
+"I captained England to back-to-back Euro Finals in 2021 and 2024."
+],
+"options": ["Wayne Rooney", "Harry Kane", "Alan Shearer", "Marcus Rashford"],
+"answerIndex": 1,
+"funFact": "As a child, Harry Kane briefly trained in Arsenal's youth academy before being released for being 'a bit chubby'!"
+},
+{
+"id": "fb-24",
+"clues": [
+"I won the 2023 and 2024 Ballon d'Or Féminin awards while starring for FC Barcelona.",
+"I led Spain to victory at the 2023 FIFA Women's World Cup, winning the Golden Ball as best player.",
+"I wear #14 for Barcelona and #6 for Spain."
+],
+"options": ["Alexia Putellas", "Aitana Bonmatí", "Jenni Hermoso", "Salma Paralluelo"],
+"answerIndex": 1,
+"funFact": "Aitana Bonmatí was mentored closely at Barcelona by club legends Xavi and Andrés Iniesta."
+},
+{
+"id": "fb-25",
+"clues": [
+"I married Spice Girl Victoria Adams and had a 2002 hit movie named after my curling free kicks.",
+"I scored from the halfway line against Wimbledon in 1996.",
+"I captained England and played for Manchester United, Real Madrid, LA Galaxy, AC Milan, and PSG."
+],
+"options": ["David Beckham", "Paul Scholes", "Steven Gerrard", "Frank Lampard"],
+"answerIndex": 0,
+"funFact": "David Beckham was the first English player to win league titles in four different countries: England, Spain, the United States, and France."
+},
+{
+"id": "fb-26",
+"clues": [
+"I won the 1996 Olympic Gold Medal in Atlanta with Nigeria, scoring twice in the semifinal against Brazil.",
+"I won the UEFA Champions League with Ajax in 1995 and played for Inter Milan, Arsenal, and Portsmouth.",
+"My heart foundation has funded hundreds of life-saving surgeries for children across Africa."
+],
+"options": ["Nwankwo Kanu", "Taribo West", "Finidi George", "Victor Osimhen"],
+"answerIndex": 0,
+"funFact": "Nwankwo Kanu overcame a serious congenital heart defect in 1996 to return to top-flight European football."
+},
+{
+"id": "fb-27",
+"clues": [
+"I spent my entire 25-year playing career at one club—AC Milan—making 902 appearances.",
+"I won five European Cup / Champions League titles and seven Serie A titles.",
+"My father Cesare and my son Daniel also played for AC Milan and Italy."
+],
+"options": ["Franco Baresi", "Paolo Maldini", "Alessandro Nesta", "Fabio Cannavaro"],
+"answerIndex": 1,
+"funFact": "AC Milan retired Paolo Maldini's #3 shirt—with the condition that only one of his sons could ever wear it again."
+},
+{
+"id": "fb-28",
+"clues": [
+"I am the all-time leading scorer in men's or women's international football history with 190 goals.",
+"I played at six FIFA Women's World Cups for Canada and won Olympic Gold in Tokyo 2021.",
+"My surname is shared with a famous American writer."
+],
+"options": ["Christine Sinclair", "Abby Wambach", "Carli Lloyd", "Mia Hamm"],
+"answerIndex": 0,
+"funFact": "Christine Sinclair scored in five different FIFA Women's World Cups (2003, 2007, 2011, 2015, and 2019)."
+},
+{
+"id": "fb-29",
+"clues": [
+"I won the 2002 FIFA World Cup with Brazil, scoring a stunning bicycle-kick goal against Belgium.",
+"I won the 1999 Ballon d'Or while starring at FC Barcelona.",
+"I was part of Brazil's famed 'Three Rs' attack alongside Ronaldo and Ronaldinho."
+],
+"options": ["Rivaldo", "Romário", "Bebeto", "Kaká"],
+"answerIndex": 0,
+"funFact": "Rivaldo played competitive professional football until age 43, even briefly playing alongside his own son Rivaldinho in a match in 2015!"
+},
+{
+"id": "fb-30",
+"clues": [
+"I scored 5 goals in just 9 minutes as a substitute for Bayern Munich against Wolfsburg in 2015.",
+"I broke Gerd Müller's long-standing Bundesliga record by scoring 41 league goals in 2020–21.",
+"I am Poland's all-time top goalscorer and captain."
+],
+"options": ["Robert Lewandowski", "Arkadiusz Milik", "Zbigniew Boniek", "Krzysztof Piątek"],
+"answerIndex": 0,
+"funFact": "Robert Lewandowski earned a bachelor's degree in physical education with a thesis analyzing his own career!"
+},
+{
+"id": "fb-31",
+"clues": [
+"I am the only defender to win the Ballon d'Or in the 21st century, claiming it in 2006.",
+"I captained Italy to their fourth FIFA World Cup triumph in Berlin in 2006.",
+"Nicknamed 'Il Muro di Berlino' (The Berlin Wall), I stood 5 feet 9 inches tall."
+],
+"options": ["Giorgio Chiellini", "Fabio Cannavaro", "Marco Materazzi", "Leonardo Bonucci"],
+"answerIndex": 1,
+"funFact": "Fabio Cannavaro made his 100th international appearance for Italy in the 2006 World Cup Final."
+},
+{
+"id": "fb-32",
+"clues": [
+"I scored the winning goal for West Germany in the 1974 World Cup Final and 68 goals in 62 international games.",
+"I held the record for most goals in a calendar year (85 in 1972) for 40 years until Lionel Messi broke it.",
+"I was nicknamed 'Der Bomber'."
+],
+"options": ["Gerd Müller", "Karl-Heinz Rummenigge", "Jürgen Klinsmann", "Rudi Völler"],
+"answerIndex": 0,
+"funFact": "Gerd Müller scored 14 goals across just two World Cups (1970 and 1974)."
+},
+{
+"id": "fb-33",
+"clues": [
+"At age 38 at the 1990 World Cup in Italy, I celebrated my goals by dancing the makossa around the corner flag.",
+"Four years later in 1994, at age 42, I became the oldest goalscorer in World Cup history.",
+"I am Cameroon's iconic striker."
+],
+"options": ["Roger Milla", "Patrick Mboma", "Samuel Eto'o", "François Omam-Biyik"],
+"answerIndex": 0,
+"funFact": "Roger Milla had already retired and was living on Réunion Island before Cameroon's president personally persuaded him to return for the 1990 World Cup!"
+},
+{
+"id": "fb-34",
+"clues": [
+"I am a Swedish striker famous for acrobatic martial-arts goals, including a 30-yard overhead kick against England.",
+"I won league titles in the Netherlands, Italy, Spain, and France.",
+"I often speak about myself in the third person."
+],
+"options": ["Henrik Larsson", "Zlatan Ibrahimović", "Freddie Ljungberg", "Alexander Isak"],
+"answerIndex": 1,
+"funFact": "Zlatan Ibrahimović holds a black belt in Taekwondo, which inspired many of his high-flying volley goals."
+},
+{
+"id": "fb-35",
+"clues": [
+"I scored a famous 35-yard screamer for Portugal at the 1966 World Cup, finishing as the tournament's top scorer with 9 goals.",
+"Born in Mozambique, I was nicknamed the 'Black Panther'.",
+"I led Benfica to European Cup glory in 1962."
+],
+"options": ["Eusébio", "Luís Figo", "Rui Costa", "Deco"],
+"answerIndex": 0,
+"funFact": "Eusébio scored 733 goals in 745 professional matches during his career."
+},
+{
+"id": "fb-36",
+"clues": [
+"I am known as the 'Non-Flying Dutchman' because a severe fear of flying kept me off many away trips.",
+"My sublime first-touch pirouette goal against Newcastle United in 2002 is widely voted the greatest in Premier League history.",
+"I wore #10 for Arsenal and the Netherlands."
+],
+"options": ["Dennis Bergkamp", "Robin van Persie", "Arjen Robben", "Wesley Sneijder"],
+"answerIndex": 0,
+"funFact": "Dennis Bergkamp's fear of flying began after a series of terrifying flight incidents, including a 1994 World Cup flight delay due to a bomb scare."
+},
+{
+"id": "fb-37",
+"clues": [
+"I led Senegal to their historic first-ever Africa Cup of Nations title in 2022, scoring the winning penalty.",
+"I scored the fastest hat-trick in Premier League history—in just 2 minutes and 56 seconds—for Southampton.",
+"I formed a legendary Liverpool front three with Salah and Firmino."
+],
+"options": ["Sadio Mané", "El Hadji Diouf", "Kalidou Koulibaly", "Ismaïla Sarr"],
+"answerIndex": 0,
+"funFact": "Sadio Mané has funded the construction of a hospital, secondary school, and 4G network in his hometown village of Bambali, Senegal."
+},
+{
+"id": "fb-38",
+"clues": [
+"I was the last player to win the Ballon d'Or before Lionel Messi and Cristiano Ronaldo began their 10-year duopoly in 2008.",
+"I won the 2002 World Cup with Brazil and the 2007 Champions League with AC Milan.",
+"I am the Brazilian attacking midfielder known by a two-syllable nickname."
+],
+"options": ["Kaká", "Adriano", "Juninho", "Robinho"],
+"answerIndex": 0,
+"funFact": "Kaká's nickname came from his younger brother Rodrigo, who couldn't pronounce 'Ricardo' as a toddler and called him 'Caca' instead."
+},
+{
+"id": "fb-39",
+"clues": [
+"I became the youngest player ever to score in a European Championship when I curled a wonder-goal against France at Euro 2024.",
+"I celebrated my 17th birthday the day before helping Spain win the Euro 2024 Final.",
+"I came through Barcelona's La Masia academy."
+],
+"options": ["Gavi", "Lamine Yamal", "Pedri", "Nico Williams"],
+"answerIndex": 1,
+"funFact": "As a baby, Lamine Yamal was famously photographed being bathed by a 20-year-old Lionel Messi for a 2007 charity calendar!"
+},
+{
+"id": "fb-40",
+"clues": [
+"I am the Premier League's all-time record goalscorer with 260 goals.",
+"I won the Premier League title with Blackburn Rovers in 1995 before returning to my hometown club Newcastle United.",
+"I celebrated goals by running with one arm raised straight in the air."
+],
+"options": ["Alan Shearer", "Wayne Rooney", "Andy Cole", "Thierry Henry"],
+"answerIndex": 0,
+"funFact": "Alan Shearer turned down Manchester United twice in order to play for his boyhood club, Newcastle United."
+},
+{
+"id": "fb-41",
+"clues": [
+"I won the 1966 World Cup with England, though I missed out on playing in the final due to a broken leg.",
+"Later, I managed the Republic of Ireland to their first-ever European Championship (1988) and World Cup (1990) appearances.",
+"I am the older brother of Manchester United legend Bobby Charlton."
+],
+"options": ["Jack Charlton", "Alf Ramsey", "Nobby Stiles", "Gordon Banks"],
+"answerIndex": 0,
+"funFact": "Jack Charlton became so beloved in Ireland that he was granted honorary Irish citizenship in 1996."
+},
+{
+"id": "fb-42",
+"clues": [
+"I am Real Madrid's all-time leading goalscorer in European Cup history and won three consecutive European Cups (1956–1958) alongside Alfredo Di Stéfano.",
+"I captained Hungary's 'Magical Magyars' to the 1954 World Cup Final.",
+"FIFA's annual award for the most beautiful goal of the year is named after me."
+],
+"options": ["Ferenc Puskás", "Sándor Kocsis", "László Kubala", "Nándor Hidegkuti"],
+"answerIndex": 0,
+"funFact": "Ferenc Puskás was nicknamed the 'Galloping Major' because he held the rank of Major in the Hungarian Army."
+},
+{
+"id": "fb-43",
+"clues": [
+"I scored 5 goals in a single World Cup match against Cameroon in 1994—a men's World Cup record that still stands.",
+"Surprisingly, I never scored another international goal before or after that tournament!",
+"I won the shared Golden Boot at USA 1994 for Russia."
+],
+"options": ["Oleg Salenko", "Andrei Kanchelskis", "Hristo Stoichkov", "Valeri Karpin"],
+"answerIndex": 0,
+"funFact": "Oleg Salenko's 6 goals at the 1994 World Cup were the only 6 international goals of his entire senior career!"
+},
+{
+"id": "fb-44",
+"clues": [
+"I am the only manager in history to win all five major European domestic leagues (England, Spain, Italy, Germany, and France).",
+"I have also won a record five UEFA Champions League titles as a manager.",
+"I am the calm, eyebrow-raising Italian coach known as 'Don Carlo'."
+],
+"options": ["Pep Guardiola", "Carlo Ancelotti", "José Mourinho", "Jürgen Klopp"],
+"answerIndex": 1,
+"funFact": "Carlo Ancelotti also won two European Cups as a player with AC Milan in 1989 and 1990."
+},
+{
+"id": "fb-45",
+"clues": [
+"I was nicknamed 'The Little Bird' (O Passarinho) and had one leg six centimeters shorter than the other.",
+"When Pelé was injured in 1962, I single-handedly carried Brazil to the World Cup title in Chile.",
+"Brazil never lost a single match when Pelé and I played together."
+],
+"options": ["Garrincha", "Jairzinho", "Zico", "Sócrates"],
+"answerIndex": 0,
+"funFact": "Garrincha is widely regarded by football historians as the greatest pure dribbler in the history of the sport."
+},
+{
+"id": "fb-46",
+"clues": [
+"I scored in every single round—all six matches—of Brazil's triumphant 1970 World Cup campaign.",
+"I was nicknamed 'The Hurricane' (O Furacão).",
+"I wore #7 for Brazil in Mexico 1970."
+],
+"options": ["Jairzinho", "Tostão", "Rivellino", "Carlos Alberto"],
+"answerIndex": 0,
+"funFact": "Jairzinho is the only player in history to score in every match of a World Cup tournament and win the trophy."
+},
+{
+"id": "fb-47",
+"clues": [
+"I won the 2024 Ballon d'Or after anchoring Manchester City's midfield and helping Spain win Euro 2024.",
+"I scored the winning goal for Manchester City in the 2023 UEFA Champions League Final.",
+"I am a Spanish defensive midfielder famous for tucking in my shirt and having no social media accounts."
+],
+"options": ["Rodri", "Sergio Busquets", "Pedri", "Dani Carvajal"],
+"answerIndex": 0,
+"funFact": "Even after becoming a Champions League winner, Rodri continued completing his university degree in Business Administration and Economics."
+},
+{
+"id": "fb-48",
+"clues": [
+"I was nicknamed 'The King' at Old Trafford and famously wore my collar turned up.",
+"I helped spark Manchester United's 1990s Premier League dominance under Sir Alex Ferguson.",
+"I am a fiery French forward known for philosophical quotes about seagulls and trawlers."
+],
+"options": ["Eric Cantona", "David Ginola", "Laurent Blanc", "Roy Keane"],
+"answerIndex": 0,
+"funFact": "Eric Cantona retired from football at age 30 in 1997 and went on to pursue a career as a film actor and painter."
+},
+{
+"id": "fb-49",
+"clues": [
+"I scored an unforgettable overhead bicycle kick in the 95th minute to save England from elimination at Euro 2024.",
+"I won the Golden Boy award in 2023 and scored in El Clásico on my debut season at Real Madrid.",
+"I celebrate goals by standing still with both arms outstretched wide."
+],
+"options": ["Bukayo Saka", "Jude Bellingham", "Phil Foden", "Cole Palmer"],
+"answerIndex": 1,
+"funFact": "Birmingham City retired Jude Bellingham's #22 jersey when he left the club at just 17 years old!"
+},
+{
+"id": "fb-50",
+"clues": [
+"I am the only footballer in history to score in a World Cup Final, a European Championship Final, a Champions League Final, and a UEFA Cup Final.",
+"Wait—I am actually a German striker who won Euro 1972 and the 1974 World Cup!",
+"No, let's make it unmistakable: I was nicknamed 'The White Pelé', captained Brazil in 1982 and 1986, and am Flamengo's greatest legend."
+],
+"options": ["Zico", "Sócrates", "Falcão", "Romário"],
+"answerIndex": 0,
+"funFact": "Zico scored over 500 career goals despite playing primarily as an attacking midfielder, and later coached Japan to the 2004 Asian Cup title."
+}
+]
+},
+{
+"id": "olympics",
+"title": "Olympic Heroes & Sporting Greats",
+"pillar": "Sports & Champions",
+"ageTag": "Challenge",
+"icon": "medal",
+"cards": [
+{
+"id": "oh-1",
+"clues": [
+"I won eight Olympic gold medals across the 2008, 2012, and 2016 Games.",
+"I still hold the world records in both the 100m (9.58s) and 200m (19.19s).",
+"I am Jamaica's 'Lightning Bolt'."
+],
+"options": ["Carl Lewis", "Usain Bolt", "Asafa Powell", "Noah Lyles"],
+"answerIndex": 1,
+"funFact": "At his peak speed in Berlin in 2009, Usain Bolt reached 44.72 km/h (27.78 mph)."
+},
+{
+"id": "oh-2",
+"clues": [
+"I am the most decorated Olympian of all time with 28 total medals, including 23 golds.",
+"At Beijing 2008, I broke Mark Spitz's record by winning eight gold medals in a single Games.",
+"I am the American swimming legend nicknamed the 'Baltimore Bullet'."
+],
+"options": ["Ryan Lochte", "Michael Phelps", "Ian Thorpe", "Caeleb Dressel"],
+"answerIndex": 1,
+"funFact": "Michael Phelps has an unusually wide arm span (wingspan) of 201 cm (6 ft 7 in)—longer than his height."
+},
+{
+"id": "oh-3",
+"clues": [
+"I won 23 Grand Slam singles titles in the Open Era, plus four Olympic gold medals.",
+"I won the 2017 Australian Open while eight weeks pregnant.",
+"I dominated women's tennis alongside my older sister Venus."
+],
+"options": ["Serena Williams", "Steffi Graf", "Maria Sharapova", "Naomi Osaka"],
+"answerIndex": 0,
+"funFact": "Serena and Venus Williams are undefeated in Olympic women's doubles finals, winning gold in 2000, 2008, and 2012."
+},
+{
+"id": "oh-4",
+"clues": [
+"Born Cassius Clay, I won Olympic light-heavyweight gold at the 1960 Rome Games.",
+"I famously declared I could 'float like a butterfly, sting like a bee'.",
+"I am the three-time world heavyweight boxing champion known as 'The Greatest'."
+],
+"options": ["Mike Tyson", "Muhammad Ali", "George Foreman", "Joe Frazier"],
+"answerIndex": 1,
+"funFact": "Muhammad Ali lit the Olympic cauldron at the opening ceremony of the 1996 Atlanta Olympic Games."
+},
+{
+"id": "oh-5",
+"clues": [
+"I have five signature gymnastics skills named after me in the official Code of Points.",
+"I became the most decorated gymnast in history with 11 Olympic medals and 30 World medals.",
+"I am the 4-foot-8 American gymnastics powerhouse."
+],
+"options": ["Simone Biles", "Nadia Comăneci", "Gabby Douglas", "Sunisa Lee"],
+"answerIndex": 0,
+"funFact": "Simone Biles is the first woman to land a Yurchenko double pike vault in international competition."
+},
+{
+"id": "oh-6",
+"clues": [
+"I won four gold medals at the 1936 Berlin Olympics in the 100m, 200m, long jump, and 4x100m relay.",
+"My victories shattered Adolf Hitler's myth of Aryan athletic supremacy.",
+"I am the legendary African-American track and field star."
+],
+"options": ["Jesse Owens", "Jim Thorpe", "Bob Beamon", "Wilma Rudolph"],
+"answerIndex": 0,
+"funFact": "German long jumper Luz Long befriended Jesse Owens on the field in Berlin and gave him crucial advice on his qualifying mark."
+},
+{
+"id": "oh-7",
+"clues": [
+"At the 1976 Montreal Olympics, I became the first gymnast to score a perfect 10.0.",
+"Because the scoreboard wasn't built for four digits, my score displayed as '1.00'.",
+"I was a 14-year-old prodigy from Romania."
+],
+"options": ["Nadia Comăneci", "Mary Lou Retton", "Olga Korbut", "Svetlana Khorkina"],
+"answerIndex": 0,
+"funFact": "Nadia Comăneci went on to earn seven perfect 10s in total during the 1976 Montreal Games."
+},
+{
+"id": "oh-8",
+"clues": [
+"I won back-to-back Olympic marathon gold medals in 2016 (Rio) and 2020 (Tokyo).",
+"In Vienna in 2019, I became the first human to run a marathon distance in under two hours (1:59:40).",
+"I am Kenya's distance-running legend."
+],
+"options": ["Eliud Kipchoge", "Haile Gebrselassie", "Kenenisa Bekele", "Mo Farah"],
+"answerIndex": 0,
+"funFact": "Eliud Kipchoge's famous personal mantra is 'No human is limited'."
+},
+{
+"id": "oh-9",
+"clues": [
+"I won six NBA championships with the Chicago Bulls without ever losing an NBA Finals series.",
+"I also won two Olympic gold medals, including as a leader of the 1992 'Dream Team' in Barcelona.",
+"I am #23, 'His Airness'."
+],
+"options": ["LeBron James", "Michael Jordan", "Kobe Bryant", "Magic Johnson"],
+"answerIndex": 1,
+"funFact": "Michael Jordan won his first Olympic gold medal in 1984 while still a college amateur before playing a single NBA game."
+},
+{
+"id": "oh-10",
+"clues": [
+"I am the only men's singles tennis player in history to win all four Grand Slams at least three times.",
+"At the 2024 Paris Olympics, I finally won the gold medal to complete the Career Golden Slam.",
+"I am Serbia's record-breaking 24-time Grand Slam champion."
+],
+"options": ["Roger Federer", "Rafael Nadal", "Novak Djokovic", "Andy Murray"],
+"answerIndex": 2,
+"funFact": "Novak Djokovic holds the all-time record for the most weeks spent ranked World No. 1 in tennis history (over 428 weeks)."
+},
+{
+"id": "oh-11",
+"clues": [
+"I won 14 French Open singles titles—an all-time record at any single Grand Slam tournament.",
+"I won two Olympic gold medals (2008 singles and 2016 doubles) for Spain.",
+"I am the left-handed 'King of Clay'."
+],
+"options": ["Carlos Alcaraz", "Rafael Nadal", "David Ferrer", "Juan Carlos Ferrero"],
+"answerIndex": 1,
+"funFact": "Rafael Nadal is naturally right-handed in everyday life, but his uncle Toni trained him to play tennis left-handed to gain a tactical advantage!"
+},
+{
+"id": "oh-12",
+"clues": [
+"I won 20 Grand Slam singles titles, including a record eight Wimbledon men's titles.",
+"I teamed up with Stan Wawrinka to win Olympic doubles gold for Switzerland in 2008.",
+"I am known for my graceful one-handed backhand."
+],
+"options": ["Roger Federer", "Pete Sampras", "Björn Borg", "Stefan Edberg"],
+"answerIndex": 0,
+"funFact": "Roger Federer speaks Swiss German, High German, French, and English fluently."
+},
+{
+"id": "oh-13",
+"clues": [
+"I won nine Olympic gold medals in athletics across four consecutive Games (1984 to 1996).",
+"I dominated both the 100m/200m sprints and the long jump, winning four consecutive Olympic long jump golds.",
+"I am American track legend Carl..."
+],
+"options": ["Carl Lewis", "Michael Johnson", "Maurice Greene", "Justin Gatlin"],
+"answerIndex": 0,
+"funFact": "Carl Lewis was drafted by both the NBA's Chicago Bulls and the NFL's Dallas Cowboys in 1984 despite never playing either sport in college!"
+},
+{
+"id": "oh-14",
+"clues": [
+"I have broken the men's pole vault world record more than a dozen times, clearing over 6.26 meters.",
+"Born in Lafayette, Louisiana, I represent my mother's homeland of Sweden.",
+"I won back-to-back Olympic gold medals in Tokyo 2020 and Paris 2024, nicknamed 'Mondo'."
+],
+"options": ["Renaud Lavillenie", "Armand Duplantis", "Sergey Bubka", "Sam Kendricks"],
+"answerIndex": 1,
+"funFact": "Armand Duplantis began practicing pole vaulting in his backyard in Louisiana at age three!"
+},
+{
+"id": "oh-15",
+"clues": [
+"I am the most decorated female swimmer in Olympic history with 14 Olympic medals, including 9 golds.",
+"I have won the women's 800m freestyle gold medal at four consecutive Olympics (2012, 2016, 2020, and 2024).",
+"I am America's distance-freestyle queen."
+],
+"options": ["Katie Ledecky", "Missy Franklin", "Summer McIntosh", "Ariarne Titmus"],
+"answerIndex": 0,
+"funFact": "Katie Ledecky holds the top 15 fastest times in history in the women's 1500m freestyle."
+},
+{
+"id": "oh-16",
+"clues": [
+"I am the NBA's all-time leading scorer, surpassing Kareem Abdul-Jabbar's 38,387-point record in 2023.",
+"I have won three Olympic gold medals (2008, 2012, and 2024), serving as USA flag bearer in Paris 2024.",
+"I am 'King James', who entered the NBA straight out of high school in Akron, Ohio."
+],
+"options": ["LeBron James", "Kevin Durant", "Stephen Curry", "Kobe Bryant"],
+"answerIndex": 0,
+"funFact": "In 2024, LeBron James and his son Bronny became the first father-son duo to play together in an official NBA game."
+},
+{
+"id": "oh-17",
+"clues": [
+"I won 18 Olympic medals (9 gold, 5 silver, 4 bronze) between 1956 and 1964—holding the all-time Olympic record for 48 years until Michael Phelps broke it.",
+"I represented the Soviet Union in artistic gymnastics.",
+"My surname is Latynina."
+],
+"options": ["Larisa Latynina", "Olga Korbut", "Svetlana Khorkina", "Vera Čáslavská"],
+"answerIndex": 0,
+"funFact": "Larisa Latynina won the all-around world gymnastics title in 1958 while four months pregnant!"
+},
+{
+"id": "oh-18",
+"clues": [
+"Known as 'The Flying Finn', I won nine Olympic gold medals and three silvers in distance running between 1920 and 1928.",
+"I famously ran with a stopwatch in my hand to pace myself evenly.",
+"I lit the Olympic cauldron at the 1952 Helsinki Games."
+],
+"options": ["Paavo Nurmi", "Lasse Virén", "Emil Zátopek", "Hannes Kolehmainen"],
+"answerIndex": 0,
+"funFact": "At the 1924 Paris Olympics, Paavo Nurmi won gold in the 1500m and 5000m finals held just 55 minutes apart!"
+},
+{
+"id": "oh-19",
+"clues": [
+"At the 1952 Helsinki Olympics, I won gold in the 5,000m, 10,000m, and the marathon—a triple never matched since.",
+"Even though I had never run a marathon before in my life, I decided to enter at the last minute and broke the Olympic record!",
+"I was nicknamed the 'Czech Locomotive'."
+],
+"options": ["Emil Zátopek", "Paavo Nurmi", "Abebe Bikila", "Haile Gebrselassie"],
+"answerIndex": 0,
+"funFact": "During the 1952 marathon, Emil Zátopek ran alongside the world record holder Jim Peters and famously asked, 'Excuse me, is the pace fast enough?'"
+},
+{
+"id": "oh-20",
+"clues": [
+"At the 1960 Rome Olympics, I ran the entire 42.2 km marathon barefoot and won gold in world-record time.",
+"Four years later in Tokyo 1964, I became the first athlete to defend the Olympic marathon title (wearing shoes this time!).",
+"I became the first sub-Saharan African athlete to win an Olympic gold medal, representing Ethiopia."
+],
+"options": ["Abebe Bikila", "Haile Gebrselassie", "Kenenisa Bekele", "Mamo Wolde"],
+"answerIndex": 0,
+"funFact": "Abebe Bikila ran barefoot in Rome because the shoe supplier ran out of his size and the spare pairs gave him blisters."
+},
+{
+"id": "oh-21",
+"clues": [
+"I won back-to-back Olympic double gold in the 5,000m and 10,000m in London 2012 and Rio 2016.",
+"Born in Somalia, I grew up in London and celebrated victories with the 'Mobot' pose.",
+"I am Great Britain's most successful Olympic track athlete."
+],
+"options": ["Mo Farah", "Sebastian Coe", "Steve Ovett", "Jonathan Edwards"],
+"answerIndex": 0,
+"funFact": "The 'Mobot' celebration was actually suggested to Mo Farah by James Corden and Clare Balding on a British TV quiz show!"
+},
+{
+"id": "oh-22",
+"clues": [
+"I am the only tennis player in history to achieve the 'Calendar Golden Slam'—winning all four Grand Slams plus Olympic gold in the same year (1988).",
+"I won 22 Grand Slam singles titles and spent a record 377 weeks ranked World No. 1.",
+"I am the German tennis legend married to Andre Agassi."
+],
+"options": ["Steffi Graf", "Martina Navratilova", "Monica Seles", "Chris Evert"],
+"answerIndex": 0,
+"funFact": "Steffi Graf won at least four titles at every single one of the four Grand Slam tournaments."
+},
+{
+"id": "oh-23",
+"clues": [
+"I became the first African-American woman to win three Olympic gold medals in a single Games (1960 Rome).",
+"As a child, I survived polio and wore a leg brace until age 12.",
+"I was nicknamed the 'Tennessee Tornado'."
+],
+"options": ["Wilma Rudolph", "Florence Griffith-Joyner", "Jackie Joyner-Kersee", "Gail Devers"],
+"answerIndex": 0,
+"funFact": "Wilma Rudolph refused to attend her homecoming parade in Clarksville, Tennessee, unless it was integrated—making it the town's first integrated event."
+},
+{
+"id": "oh-24",
+"clues": [
+"In 1988, I set world records in both the 100m (10.49s) and 200m (21.34s) that still stand today.",
+"I was famous for my one-legged running bodysuits and six-inch painted fingernails.",
+"I was known worldwide as 'Flo-Jo'."
+],
+"options": ["Florence Griffith-Joyner", "Marion Jones", "Shelly-Ann Fraser-Pryce", "Elaine Thompson-Herah"],
+"answerIndex": 0,
+"funFact": "Flo-Jo designed all of her own iconic asymmetrical running outfits."
+},
+{
+"id": "oh-25",
+"clues": [
+"At the 1968 Mexico City Olympics, I shattered the long jump world record by an astonishing 55 centimeters (nearly 2 feet), jumping 8.90 meters.",
+"That leap became known simply as 'The Leap of the Century' and stood as a world record for 23 years.",
+"My surname is Beamon."
+],
+"options": ["Bob Beamon", "Mike Powell", "Carl Lewis", "Ralph Boston"],
+"answerIndex": 0,
+"funFact": "The optical measuring device at the 1968 Olympics wasn't even built to measure jumps that far—officials had to bring out a manual steel tape measure!"
+},
+{
+"id": "oh-26",
+"clues": [
+"I won 82 PGA Tour titles (tying Sam Snead's record) and 15 major golf championships.",
+"In 2000–2001, I held all four major championships simultaneously—a feat dubbed the 'Tiger Slam'.",
+"My first name is Eldrick, though everyone knows me by my big-cat nickname."
+],
+"options": ["Tiger Woods", "Jack Nicklaus", "Rory McIlroy", "Phil Mickelson"],
+"answerIndex": 0,
+"funFact": "Tiger Woods appeared on television putting against Bob Hope at just two years old!"
+},
+{
+"id": "oh-27",
+"clues": [
+"I am a three-time Formula 1 World Champion from São Paulo, Brazil, revered for my speed in wet weather.",
+"I won 41 Grand Prix races and 65 pole positions, including six victories at Monaco.",
+"My tragic death at the 1994 San Marino Grand Prix led to major F1 safety reforms."
+],
+"options": ["Ayrton Senna", "Nelson Piquet", "Emerson Fittipaldi", "Rubens Barrichello"],
+"answerIndex": 0,
+"funFact": "Ayrton Senna's charity, Instituto Ayrton Senna, has helped educate millions of underprivileged children across Brazil."
+},
+{
+"id": "oh-28",
+"clues": [
+"I hold the joint-record of seven Formula 1 World Drivers' Championships alongside Michael Schumacher.",
+"I am the only Black driver to race in Formula 1, holding the all-time records for most race wins (over 105) and pole positions.",
+"I moved from Mercedes to Scuderia Ferrari in 2025."
+],
+"options": ["Lewis Hamilton", "Max Verstappen", "Sebastian Vettel", "Fernando Alonso"],
+"answerIndex": 0,
+"funFact": "At age 10, Lewis Hamilton walked up to McLaren boss Ron Dennis at an awards ceremony and said, 'One day I want to be racing your cars.'"
+},
+{
+"id": "oh-29",
+"clues": [
+"I am Jamaica's 'Pocket Rocket', standing 5 feet tall and winning eight Olympic medals including three golds.",
+"I became the first Caribbean woman to win Olympic 100m gold at Beijing 2008 and defended it in London 2012.",
+"I am famous for running in brightly colored wigs and hair ribbons."
+],
+"options": ["Shelly-Ann Fraser-Pryce", "Elaine Thompson-Herah", "Shericka Jackson", "Veronica Campbell-Brown"],
+"answerIndex": 0,
+"funFact": "Shelly-Ann Fraser-Pryce won her fifth World Championship 100m gold medal in 2022 at age 35 after becoming a mother."
+},
+{
+"id": "oh-30",
+"clues": [
+"I am an American NBA superstar who revolutionized basketball with deep three-point shooting.",
+"I hold the all-time NBA record for most three-pointers made and won Olympic gold at Paris 2024 with a flurry of late threes against France.",
+"I have spent my entire career with the Golden State Warriors."
+],
+"options": ["Stephen Curry", "Klay Thompson", "Kevin Durant", "Damian Lillard"],
+"answerIndex": 0,
+"funFact": "Stephen Curry's father, Dell Curry, also played 16 seasons in the NBA as a sharpshooting guard."
+},
+{
+"id": "oh-31",
+"clues": [
+"At the 1968 Mexico City Olympics, I won high jump gold using a revolutionary backward head-first technique.",
+"My technique—known as the 'Fosbury Flop'—became the universal standard for all high jumpers.",
+"My first name is Dick."
+],
+"options": ["Dick Fosbury", "Javier Sotomayor", "Mutaz Essa Barshim", "Gianmarco Tamberi"],
+"answerIndex": 0,
+"funFact": "Dick Fosbury developed his backward jump in high school simply because he couldn't coordinate the traditional straddle technique!"
+},
+{
+"id": "oh-32",
+"clues": [
+"I won back-to-back Olympic men's singles tennis gold medals in 2012 (London) and 2016 (Rio)—the only singles player ever to do so.",
+"In 2013, I ended Great Britain's 77-year wait for a British men's Wimbledon singles champion.",
+"I hail from Dunblane, Scotland."
+],
+"options": ["Andy Murray", "Tim Henman", "Greg Rusedski", "Jack Draper"],
+"answerIndex": 0,
+"funFact": "Andy Murray was knighted by Queen Elizabeth II in 2017, becoming Sir Andy Murray."
+},
+{
+"id": "oh-33",
+"clues": [
+"I am the world's most decorated female boxer, winning Olympic lightweight gold at London 2012.",
+"As a professional, I became a two-weight undisputed world champion, headlining sold-out fights at Madison Square Garden and Dublin's 3Arena.",
+"I hail from Bray, County Wicklow, Ireland."
+],
+"options": ["Katie Taylor", "Kellie Harrington", "Nicola Adams", "Claressa Shields"],
+"answerIndex": 0,
+"funFact": "Before focusing full-time on boxing, Katie Taylor also earned 11 senior international caps playing for the Republic of Ireland women's national football team!"
+},
+{
+"id": "oh-34",
+"clues": [
+"I am a five-time Olympic gold medalist in rowing, winning gold at five consecutive Olympic Games from 1984 to 2000.",
+"Competing for Great Britain, I battled both ulcerative colitis and diabetes during my career.",
+"My surname is Redgrave."
+],
+"options": ["Steve Redgrave", "Matthew Pinsent", "Ben Ainslie", "Bradley Wiggins"],
+"answerIndex": 0,
+"funFact": "After winning his fourth gold in 1996, Steve Redgrave told reporters to 'shoot me' if they ever saw him near a boat again—then came back to win a fifth gold in Sydney 2000!"
+},
+{
+"id": "oh-35",
+"clues": [
+"I won five gold medals at the 1980 Lake Placid Winter Olympics—sweeping every single men's speed skating event.",
+"After retiring from speed skating, I became a professional cyclist and competed in the Tour de France.",
+"I am American speed skating legend Eric..."
+],
+"options": ["Eric Heiden", "Apolo Ohno", "Bonnie Blair", "Shaun White"],
+"answerIndex": 0,
+"funFact": "Eric Heiden later became an orthopedic surgeon and served as team physician for the U.S. Olympic speed skating team."
+},
+{
+"id": "oh-36",
+"clues": [
+"I won three Olympic gold medals in snowboarding halfpipe (2006, 2010, and 2018).",
+"Known as 'The Flying Tomato' for my long red hair early in my career, I also won 15 X Games gold medals.",
+"My surname is White."
+],
+"options": ["Shaun White", "Chloe Kim", "Travis Rice", "Ayumu Hirano"],
+"answerIndex": 0,
+"funFact": "Shaun White was born with Tetralogy of Fallot, a congenital heart defect that required two open-heart surgeries before age five."
+},
+{
+"id": "oh-37",
+"clues": [
+"I won four consecutive Olympic gold medals in the men's discus throw (1956, 1960, 1964, and 1968).",
+"I set an Olympic record in every single one of those four Games.",
+"I am American track and field legend Al..."
+],
+"options": ["Al Oerter", "Ryan Crouser", "Dan O'Brien", "Ashton Eaton"],
+"answerIndex": 0,
+"funFact": "Al Oerter was the first athlete in history to win gold in the same individual event at four consecutive Olympics."
+},
+{
+"id": "oh-38",
+"clues": [
+"I am an Australian swimming icon who won five Olympic gold medals, including three at the 2000 Sydney Games.",
+"Nicknamed the 'Thorpedo', I wore a signature full-body black swimsuit and had size-17 feet.",
+"My first name is Ian."
+],
+"options": ["Ian Thorpe", "Grant Hackett", "Kieren Perkins", "Kyle Chalmers"],
+"answerIndex": 0,
+"funFact": "As a young child, Ian Thorpe was actually allergic to chlorine and had to swim with his head out of the water until he outgrew it!"
+},
+{
+"id": "oh-39",
+"clues": [
+"I won four Olympic gold medals in men's basketball (2012, 2016, 2020, and 2024)—the most of any male basketball player in history.",
+"Standing nearly 7 feet tall, I am USA Basketball's all-time leading Olympic scorer.",
+"I am nicknamed the 'Slim Reaper'."
+],
+"options": ["Kevin Durant", "Carmelo Anthony", "LeBron James", "Anthony Davis"],
+"answerIndex": 0,
+"funFact": "Kevin Durant wore #35 in college and the NBA in honor of his childhood AAU coach Charles Craig, who died at age 35."
+},
+{
+"id": "oh-40",
+"clues": [
+"I am a legendary Spanish golfer who won five major championships (three Open Championships and two Masters) and revitalized the Ryder Cup.",
+"Known for escaping impossible lies from parking lots and trees, I was simply called 'Seve'.",
+"My surname is Ballesteros."
+],
+"options": ["Seve Ballesteros", "Jon Rahm", "Sergio García", "José María Olazábal"],
+"answerIndex": 0,
+"funFact": "Growing up in Pedreña, Spain, Seve Ballesteros learned golf by hitting stones on the beach with a broken 3-iron head tied to a stick!"
+},
+{
+"id": "oh-41",
+"clues": [
+"I won gold in the pentathlon and decathlon at the 1912 Stockholm Olympics, where King Gustav V told me, 'Sir, you are the greatest athlete in the world.'",
+"A member of the Sac and Fox Nation, I was the first Native American to win Olympic gold for the United States.",
+"I also played professional football, baseball, and basketball."
+],
+"options": ["Jim Thorpe", "Billy Mills", "Duke Kahanamoku", "Jesse Owens"],
+"answerIndex": 0,
+"funFact": "Before the 1912 decathlon, someone stole Jim Thorpe's shoes—so he competed wearing two mismatched shoes found in a trash can, one of which needed extra socks to fit!"
+},
+{
+"id": "oh-42",
+"clues": [
+"I am a four-time Olympic gold medalist in swimming from Hungary, winning three golds at Rio 2016.",
+"Known as the 'Iron Lady' for competing in a grueling schedule of events at every meet.",
+"My surname is Hosszú."
+],
+"options": ["Katinka Hosszú", "Krisztina Egerszegi", "Sarah Sjöström", "Federica Pellegrini"],
+"answerIndex": 0,
+"funFact": "Katinka Hosszú shattered the 400m individual medley world record at Rio 2016 by more than two full seconds."
+},
+{
+"id": "oh-43",
+"clues": [
+"I won gold in the 200m and 400m at the 1996 Atlanta Olympics—the first man to achieve that double—wearing golden running shoes.",
+"My unique upright running posture with tiny rapid steps earned me the nickname 'The Duck'.",
+"My name is Michael Johnson."
+],
+"options": ["Michael Johnson", "Jeremy Wariner", "Wayde van Niekerk", "Quincy Watts"],
+"answerIndex": 0,
+"funFact": "Michael Johnson's 400m world record of 43.18s stood for 17 years until South Africa's Wayde van Niekerk broke it at Rio 2016."
+},
+{
+"id": "oh-44",
+"clues": [
+"I became the first woman to win back-to-back Olympic lightweight boxing gold medals, triumphing at Tokyo 2020 and Paris 2024.",
+"I served as Ireland's flag bearer at the Paris 2024 Opening Ceremony.",
+"I hail from Portland Row in Dublin's north inner city."
+],
+"options": ["Kellie Harrington", "Katie Taylor", "Amy Broadhurst", "Michaela Walsh"],
+"answerIndex": 0,
+"funFact": "Throughout her Olympic career, Kellie Harrington continued working part-time as a cleaner at St. Vincent's Psychiatric Hospital in Dublin."
+},
+{
+"id": "oh-45",
+"clues": [
+"I won 18 Grand Slam singles titles each in a legendary rivalry with Martina Navratilova.",
+"I won at least one Grand Slam singles title for 13 consecutive years (1974–1986).",
+"I was nicknamed the 'Ice Maiden' for my calm on-court demeanor."
+],
+"options": ["Chris Evert", "Billie Jean King", "Evonne Goolagong", "Tracy Austin"],
+"answerIndex": 0,
+"funFact": "Chris Evert and Martina Navratilova faced each other an astonishing 80 times in official WTA matches (43–37 to Navratilova)."
+},
+{
+"id": "oh-46",
+"clues": [
+"I won eight Olympic gold medals in cross-country skiing—a Winter Olympics record.",
+"Competing for Norway, I won 15 total Winter Olympic medals between 2002 and 2018.",
+"My surname is Bjørgen."
+],
+"options": ["Marit Bjørgen", "Ole Einar Bjørndalen", "Therese Johaug", "Lindsey Vonn"],
+"answerIndex": 0,
+"funFact": "Marit Bjørgen is the most decorated Winter Olympian in history."
+},
+{
+"id": "oh-47",
+"clues": [
+"At the 2024 Paris Olympics, I thrilled home crowds by winning four individual swimming gold medals (400m IM, 200m butterfly, 200m breaststroke, and 200m IM).",
+"I even won the 200m butterfly and 200m breaststroke on the very same night!",
+"I am France's swimming sensation coached by Michael Phelps's longtime mentor Bob Bowman."
+],
+"options": ["Léon Marchand", "Florent Manaudou", "Caeleb Dressel", "Kristóf Milák"],
+"answerIndex": 0,
+"funFact": "Both of Léon Marchand's parents (Xavier Marchand and Céline Bonnet) were Olympic swimmers for France!"
+},
+{
+"id": "oh-48",
+"clues": [
+"I am a Cuban heavyweight Greco-Roman wrestler who won five consecutive Olympic gold medals (2008, 2012, 2016, 2020, and 2024).",
+"No other athlete in Olympic history has won five straight gold medals in the same individual event.",
+"My surname is López."
+],
+"options": ["Mijaín López", "Teófilo Stevenson", "Félix Savón", "Javier Sotomayor"],
+"answerIndex": 0,
+"funFact": "Immediately after winning his fifth straight gold in Paris 2024, Mijaín López symbolically left his wrestling shoes in the center of the mat to announce his retirement."
+},
+{
+"id": "oh-49",
+"clues": [
+"I won three Olympic gold medals in swimming for Native Hawaiian representation (1912 and 1920).",
+"I am widely credited with popularizing the sport of surfing around the world after demonstrations in California and Australia.",
+"My first name is Duke."
+],
+"options": ["Duke Kahanamoku", "Johnny Weissmuller", "Kelly Slater", "Mark Spitz"],
+"answerIndex": 0,
+"funFact": "In 1925, Duke Kahanamoku used his surfboard to single-handedly rescue eight fishermen from a capsized boat in heavy surf in California!"
+},
+{
+"id": "oh-50",
+"clues": [
+"I am a Kenyan middle-distance runner who broke the 800m world record (1:40.91) while winning gold at the 2012 London Olympics.",
+"Known as 'King David', I won back-to-back Olympic 800m gold medals in 2012 and 2016.",
+"Lord Sebastian Coe called my 2012 London final the greatest 800m race ever run."
+],
+"options": ["David Rudisha", "Wilson Kipketer", "Emmanuel Korir", "Nijel Amos"],
+"answerIndex": 0,
+"funFact": "David Rudisha's father, Daniel Rudisha, won an Olympic silver medal in the 4x400m relay for Kenya at the 1968 Mexico City Games."
+}
+]
+},
+{
+"id": "teams",
+"title": "National Sports Teams & Stadiums",
+"pillar": "Sports & Champions",
+"ageTag": "Challenge",
+"icon": "flag",
+"cards": [
+{
+"id": "ts-1",
+"clues": [
+"Before every international match, we perform a traditional Māori posture dance called the Haka.",
+"We wear an all-black kit featuring a silver fern emblem.",
+"We are New Zealand's world-famous national rugby union team."
+],
+"options": ["The Wallabies", "The All Blacks", "The Springboks", "The Lions"],
+"answerIndex": 1,
+"funFact": "The All Blacks hold one of the highest winning percentages (over 75%) of any national team in any sport."
+},
+{
+"id": "ts-2",
+"clues": [
+"Originally known as the 'Green Eagles', our nickname was upgraded after our 1994 AFCON triumph.",
+"We wear iconic green-and-white kits and reached the World Cup Round of 16 three times.",
+"We are Nigeria's men's national football team."
+],
+"options": ["The Black Stars", "The Super Eagles", "The Indomitable Lions", "The Pharaohs"],
+"answerIndex": 1,
+"funFact": "Nigeria's 2018 World Cup kit received over 3 million pre-orders, selling out within minutes of release."
+},
+{
+"id": "ts-3",
+"clues": [
+"Located in northwest London, my 133-meter-tall steel arch is visible across the city skyline.",
+"I have 90,000 seats, making me the largest stadium in the United Kingdom.",
+"I am the home of England's national football team and the FA Cup Final."
+],
+"options": ["Old Trafford", "Wembley Stadium", "Anfield", "Twickenham"],
+"answerIndex": 1,
+"funFact": "The iconic Twin Towers of the original 1923 Wembley Stadium were replaced by the single giant arch when rebuilt in 2007."
+},
+{
+"id": "ts-4",
+"clues": [
+"I opened in Rio de Janeiro for the 1950 FIFA World Cup, where nearly 200,000 fans packed my stands.",
+"I hosted the 2014 World Cup Final and the 2016 Summer Olympics ceremonies.",
+"I am Brazil's legendary cathedral of football."
+],
+"options": ["Maracanã", "La Bombonera", "Estadio Azteca", "Camp Nou"],
+"answerIndex": 0,
+"funFact": "Pelé scored his 1,000th career goal at the Maracanã Stadium in November 1969."
+},
+{
+"id": "ts-5",
+"clues": [
+"Located in Dublin, Ireland, I am the headquarters of the Gaelic Athletic Association (GAA).",
+"With a capacity of 82,300, I am the third-largest stadium in Europe.",
+"I host the annual All-Ireland Gaelic Football and Hurling Finals."
+],
+"options": ["Aviva Stadium", "Croke Park", "Thomond Park", "RDS Arena"],
+"answerIndex": 1,
+"funFact": "Croke Park's famous Hill 16 terrace was partly built using rubble cleared from O'Connell Street after the 1916 Easter Rising."
+},
+{
+"id": "ts-6",
+"clues": [
+"We are nicknamed the 'Seleção' and the 'Canarinho' (Little Canaries) for our bright yellow jerseys.",
+"We are the only nation to have played in every single FIFA World Cup since 1930.",
+"We hold the record with five World Cup titles."
+],
+"options": ["Argentina", "Brazil", "Germany", "Italy"],
+"answerIndex": 1,
+"funFact": "Brazil originally wore white jerseys until losing the 1950 World Cup final at home, prompting a national design contest won by a 19-year-old."
+},
+{
+"id": "ts-7",
+"clues": [
+"Sitting at 2,200 meters above sea level in Mexico City, I am the first stadium to host two World Cup Finals.",
+"Both Pelé (1970) and Diego Maradona (1986) lifted the World Cup trophy on my pitch.",
+"I am Mexico's colossal national stadium."
+],
+"options": ["Estadio Azteca", "Rose Bowl", "Santiago Bernabéu", "San Siro"],
+"answerIndex": 0,
+"funFact": "The Mexican Wave ('La Ola') gained worldwide fame from the stands of Estadio Azteca during the 1986 World Cup."
+},
+{
+"id": "ts-8",
+"clues": [
+"Named after a type of native antelope, we wear green and gold jerseys.",
+"In 1995, Nelson Mandela wore our #6 captain's jersey to unite South Africa after apartheid.",
+"We are South Africa's four-time Rugby World Cup champion national team."
+],
+"options": ["Bafana Bafana", "The Springboks", "The Proteas", "The Wallabies"],
+"answerIndex": 1,
+"funFact": "South Africa is the only nation to have won four Rugby World Cup titles (1995, 2007, 2019, and 2023)."
+},
+{
+"id": "ts-9",
+"clues": [
+"I am the largest stadium in Europe, undergoing a massive renovation for FC Barcelona.",
+"My name literally translates from Catalan to 'New Field'.",
+"I have been the home of Lionel Messi, Johan Cruyff, and Ronaldinho."
+],
+"options": ["Santiago Bernabéu", "Camp Nou", "Metropolitano", "Mestalla"],
+"answerIndex": 1,
+"funFact": "FC Barcelona's club motto 'Més que un club' (More than a club) is painted across the seats of Camp Nou."
+},
+{
+"id": "ts-10",
+"clues": [
+"My name literally means 'The Chocolate Box' because my steep, flat-sided stands resemble a candy box.",
+"When fans jump in unison, my concrete stands visibly bounce and vibrate.",
+"I am the iconic Buenos Aires home of Boca Juniors."
+],
+"options": ["El Monumental", "La Bombonera", "Estádio do Morumbi", "Estadio Centenario"],
+"answerIndex": 1,
+"funFact": "Both Diego Maradona and Lionel Messi have called La Bombonera one of the loudest, most electric stadiums in world football."
+},
+{
+"id": "ts-11",
+"clues": [
+"Located in Greater Manchester, England, Sir Bobby Charlton famously nicknamed me the 'Theatre of Dreams'.",
+"With over 74,000 seats, I am the largest club football stadium in the United Kingdom.",
+"I have been the home of Manchester United since 1910."
+],
+"options": ["Anfield", "Old Trafford", "Etihad Stadium", "Stamford Bridge"],
+"answerIndex": 1,
+"funFact": "Old Trafford suffered heavy bomb damage during WWII in 1941, forcing Manchester United to share Maine Road with rivals Manchester City until 1949."
+},
+{
+"id": "ts-12",
+"clues": [
+"My famous steep single-tier south stand, the 'Südtribüne', holds 25,000 standing fans and is known as 'The Yellow Wall'.",
+"With a capacity of 81,365, I am the largest stadium in Germany.",
+"I am the home of Borussia Dortmund."
+],
+"options": ["Allianz Arena", "Signal Iduna Park (Westfalenstadion)", "Olympiastadion", "Volksparkstadion"],
+"answerIndex": 1,
+"funFact": "The Yellow Wall at Signal Iduna Park is the largest freestanding grandstand in European football."
+},
+{
+"id": "ts-13",
+"clues": [
+"Located in Milan, Italy, I am famously shared by two fierce local rivals: AC Milan and Inter Milan.",
+"My official name honors two-time World Cup winner Giuseppe Meazza, though fans worldwide call me after the district I sit in.",
+"My distinctive red-girder roof and spiral concrete towers are architectural icons."
+],
+"options": ["Stadio Olimpico", "San Siro", "Allianz Stadium", "Stadio Diego Armando Maradona"],
+"answerIndex": 1,
+"funFact": "AC Milan fans call the stadium San Siro, while Inter Milan fans prefer calling it Stadio Giuseppe Meazza!"
+},
+{
+"id": "ts-14",
+"clues": [
+"Located in Melbourne, Australia, I have a capacity of over 100,000 spectators and towering light-towers.",
+"I hosted the 1956 Summer Olympics, the annual AFL Grand Final, and the iconic Boxing Day Cricket Test.",
+"Australians affectionately call me 'The G'."
+],
+"options": ["Sydney Cricket Ground", "Melbourne Cricket Ground (MCG)", "Optus Stadium", "The Gabba"],
+"answerIndex": 1,
+"funFact": "Cricket has been played on the site of the Melbourne Cricket Ground since 1853."
+},
+{
+"id": "ts-15",
+"clues": [
+"We are named after the five-pointed star on our country's national flag.",
+"In 2010 in South Africa, we came within a single penalty kick of becoming the first African nation to reach a World Cup semifinal.",
+"We are Ghana's men's national football team."
+],
+"options": ["The Super Eagles", "The Black Stars", "The Elephants", "The Teranga Lions"],
+"answerIndex": 1,
+"funFact": "Ghana has won the Africa Cup of Nations four times (1963, 1965, 1978, and 1982)."
+},
+{
+"id": "ts-16",
+"clues": [
+"We wear blue jerseys—even though blue is NOT on our national flag—in honor of the royal House of Savoy.",
+"We have won four FIFA World Cups (1934, 1938, 1982, and 2006).",
+"We are Italy's national football team, known as 'Gli Azzurri'."
+],
+"options": ["Les Bleus", "Gli Azzurri", "La Roja", "Die Mannschaft"],
+"answerIndex": 1,
+"funFact": "Italy's nickname 'Azzurri' comes from 'Azzurro Savoia' (Savoy Blue), the traditional color of the royal dynasty that unified Italy in 1861."
+},
+{
+"id": "ts-17",
+"clues": [
+"Located in southwest London, I am the historic home of the Rugby Football Union and seat 82,000 fans.",
+"Known as the 'Home of England Rugby', I was nicknamed the 'Cabbage Patch' because cabbages grew on the land before purchase.",
+"I am the largest dedicated rugby union stadium in the world."
+],
+"options": ["Murrayfield", "Twickenham Stadium", "Principality Stadium", "Aviva Stadium"],
+"answerIndex": 1,
+"funFact": "Twickenham hosted its very first international rugby match in January 1910 when England defeated Wales."
+},
+{
+"id": "ts-18",
+"clues": [
+"Located in St. John's Wood, London, I have been known since 1814 as the 'Home of Cricket'.",
+"My iconic sloped playing surface drops 2.5 meters from the north side to the south side.",
+"I house the famous Pavilion and the tiny Ashes urn."
+],
+"options": ["The Oval", "Lord's Cricket Ground", "Old Trafford", "Edgbaston"],
+"answerIndex": 1,
+"funFact": "Lord's is named after its founder, Thomas Lord, and hosted archery events during the 2012 London Olympics."
+},
+{
+"id": "ts-19",
+"clues": [
+"We are named after a famous indigenous Australian marsupial and wear gold-and-green jerseys.",
+"We have won the Rugby World Cup twice (1991 and 1999).",
+"We are Australia's national rugby union team."
+],
+"options": ["The Kangaroos", "The Wallabies", "The Socceroos", "The All Blacks"],
+"answerIndex": 1,
+"funFact": "Australia's rugby league team is called the Kangaroos, while its rugby union team is called the Wallabies!"
+},
+{
+"id": "ts-20",
+"clues": [
+"Located in Liverpool, England, my famous 'This Is Anfield' sign hangs above the players' tunnel.",
+"My single-tier Kop grandstand is world-renowned for singing 'You'll Never Walk Alone'.",
+"Surprisingly, I was originally built in 1884 as the home of Liverpool's local rivals Everton!"
+],
+"options": ["Goodison Park", "Anfield", "St James' Park", "Villa Park"],
+"answerIndex": 1,
+"funFact": "Everton left Anfield in 1892 after a rent dispute, prompting stadium owner John Houlding to found Liverpool F.C. to fill the empty ground!"
+},
+{
+"id": "ts-21",
+"clues": [
+"We are nicknamed 'Les Bleus' and wear a Gallic rooster emblem on our chest.",
+"We won the FIFA World Cup on home soil in 1998 and again in Russia in 2018.",
+"We are France's national football team."
+],
+"options": ["Belgium", "France", "Croatia", "Netherlands"],
+"answerIndex": 1,
+"funFact": "The Gallic rooster has been a French national symbol since the Renaissance because 'Gallus' in Latin meant both 'rooster' and 'inhabitant of Gaul'."
+},
+{
+"id": "ts-22",
+"clues": [
+"We are nicknamed 'La Albiceleste' (The White and Sky-Blue) after our iconic striped shirts.",
+"We have won three FIFA World Cups (1978, 1986, and 2022) and a record 16 Copa América titles.",
+"We are Argentina's men's national football team."
+],
+"options": ["Uruguay", "Argentina", "Chile", "Colombia"],
+"answerIndex": 1,
+"funFact": "Argentina and Uruguay contest the oldest international football rivalry outside the British Isles, dating back to 1902."
+},
+{
+"id": "ts-23",
+"clues": [
+"Located in Munich, Germany, my exterior is wrapped in 2,760 inflated ETFE plastic cushions that glow in different colors.",
+"I can light up red for Bayern Munich or white for the German national team.",
+"I hosted the opening match of Euro 2024 and the 2006 World Cup."
+],
+"options": ["Allianz Arena", "Signal Iduna Park", "Mercedes-Benz Arena", "Red Bull Arena"],
+"answerIndex": 0,
+"funFact": "The Allianz Arena was the first stadium in the world with a full color-changing exterior."
+},
+{
+"id": "ts-24",
+"clues": [
+"Located in Boston, Massachusetts, I opened in April 1912—the exact same week the Titanic sank—making me the oldest active Major League Baseball ballpark.",
+"My left field features a towering 37-foot-2-inch wall nicknamed the 'Green Monster'.",
+"I am the home of the Boston Red Sox."
+],
+"options": ["Wrigley Field", "Fenway Park", "Yankee Stadium", "Dodger Stadium"],
+"answerIndex": 1,
+"funFact": "A single red seat in Fenway Park's right-field bleachers marks the spot where Ted Williams hit a 502-foot home run in 1946."
+},
+{
+"id": "ts-25",
+"clues": [
+"We are nicknamed 'La Celeste' (The Sky Blue) and won the very first FIFA World Cup in 1930 on home soil.",
+"Despite having a population of just 3.5 million, we have won two World Cups and two Olympic gold medals (1924 and 1928).",
+"We are Uruguay's national football team."
+],
+"options": ["Paraguay", "Uruguay", "Ecuador", "Peru"],
+"answerIndex": 1,
+"funFact": "Uruguay wears four stars above its crest—two for its 1930 and 1950 World Cups, and two for its 1924 and 1928 Olympic golds, which FIFA recognized as world championships!"
+},
+{
+"id": "ts-26",
+"clues": [
+"Located in New York City, I am known as 'The World's Most Famous Arena'.",
+"I hosted Muhammad Ali vs. Joe Frazier's 'Fight of the Century' in 1971 and am home to the New York Knicks and New York Rangers.",
+"My initials are MSG."
+],
+"options": ["Barclays Center", "Madison Square Garden", "United Center", "Crypto.com Arena"],
+"answerIndex": 1,
+"funFact": "The current Madison Square Garden is actually the fourth building to carry the name in Manhattan, sitting directly atop Penn Station."
+},
+{
+"id": "ts-27",
+"clues": [
+"We wear bright orange jerseys—nicknamed 'Oranje'—in honor of the Dutch royal family, the House of Orange-Nassau.",
+"Despite reaching three FIFA World Cup Finals (1974, 1978, and 2010), we have never lifted the trophy.",
+"We are the Netherlands' national football team."
+],
+"options": ["Belgium", "Netherlands", "Denmark", "Switzerland"],
+"answerIndex": 1,
+"funFact": "The Netherlands' famous 'Clockwork Orange' team of 1974 pioneered Total Football, where any outfield player could take over any position."
+},
+{
+"id": "ts-28",
+"clues": [
+"Located in Madrid, Spain, I feature a retractable roof and a retractable pitch that stores underground in a climate-controlled greenhouse.",
+"I am named after a former club player, coach, and longtime president.",
+"I have been the home of Real Madrid since 1947."
+],
+"options": ["Santiago Bernabéu", "Camp Nou", "Riyadh Air Metropolitano", "Estadio de la Cerámica"],
+"answerIndex": 0,
+"funFact": "The renovated Santiago Bernabéu can host NFL games, tennis matches, and concerts without damaging its grass pitch thanks to its underground turf trays."
+},
+{
+"id": "ts-29",
+"clues": [
+"Located in Indianapolis, Indiana, I am the highest-capacity permanent sports venue in the world, holding over 250,000 seated spectators.",
+"My 2.5-mile oval track originally paved with 3.2 million bricks earned me the nickname 'The Brickyard'.",
+"I host the Indy 500 every May."
+],
+"options": ["Daytona International Speedway", "Indianapolis Motor Speedway", "Silverstone", "Monza"],
+"answerIndex": 1,
+"funFact": "A three-foot strip of the original 1909 bricks remains exposed at the start/finish line—and race winners traditionally kiss the bricks!"
+},
+{
+"id": "ts-30",
+"clues": [
+"We are nicknamed 'Samurai Blue' and have qualified for every FIFA World Cup since 1998.",
+"Our fans became famous worldwide for staying behind after World Cup matches to clean up stadium litter.",
+"We are Japan's men's national football team."
+],
+"options": ["South Korea", "Japan", "China", "Australia"],
+"answerIndex": 1,
+"funFact": "Japan's crest features Yatagarasu, a three-legged crow from Japanese mythology."
+},
+{
+"id": "ts-31",
+"clues": [
+"Located in Saint-Denis just north of Paris, I was built for the 1998 FIFA World Cup.",
+"I hosted the 1998 World Cup Final, the Euro 2016 Final, the 2023 Rugby World Cup Final, and the 2024 Olympic athletics.",
+"I am France's 80,000-seat national stadium."
+],
+"options": ["Parc des Princes", "Stade de France", "Stade Vélodrome", "Groupama Stadium"],
+"answerIndex": 1,
+"funFact": "Stade de France is the only stadium in the world to have hosted both a FIFA World Cup Final and a Rugby World Cup Final."
+},
+{
+"id": "ts-32",
+"clues": [
+"We are nicknamed the 'Taegeuk Warriors' and our passionate supporters are known as the 'Red Devils'.",
+"In 2002, we co-hosted the World Cup and made history as the first Asian team to reach the semifinals.",
+"We are South Korea's men's national football team."
+],
+"options": ["North Korea", "South Korea", "Japan", "Saudi Arabia"],
+"answerIndex": 1,
+"funFact": "South Korea has qualified for 10 consecutive FIFA World Cup tournaments from 1986 through 2022."
+},
+{
+"id": "ts-33",
+"clues": [
+"Located in Kolkata, India, my name means 'Garden of Eden' and I once held over 100,000 fans before renovation.",
+"I am India's oldest and most iconic cricket ground, established in 1864.",
+"I hosted the 1987 Cricket World Cup Final."
+],
+"options": ["Wankhede Stadium", "Eden Gardens", "Narendra Modi Stadium", "M. Chinnaswamy Stadium"],
+"answerIndex": 1,
+"funFact": "Eden Gardens is nicknamed 'Cricket's Answer to the Colosseum' because of its deafening crowd noise."
+},
+{
+"id": "ts-34",
+"clues": [
+"Located in Montevideo, Uruguay, I was built specifically to host the inaugural 1930 FIFA World Cup.",
+"My name commemorates the 100th anniversary of Uruguay's first constitution.",
+"FIFA declared me the first-ever historical monument of world football."
+],
+"options": ["Estadio Centenario", "Estadio Nacional", "Maracanã", "Estadio Monumental"],
+"answerIndex": 0,
+"funFact": "Estadio Centenario was constructed in a record nine months with the help of immigrant laborers working around the clock."
+},
+{
+"id": "ts-35",
+"clues": [
+"We are nicknamed the 'Indomitable Lions' and made history at Italia '90 as the first African nation to reach a World Cup quarterfinal.",
+"We have won five Africa Cup of Nations titles and Olympic gold in 2000.",
+"We are Cameroon's national football team."
+],
+"options": ["Senegal", "Cameroon", "Morocco", "Ivory Coast"],
+"answerIndex": 1,
+"funFact": "At the 2002 Africa Cup of Nations, Cameroon famously wore sleeveless jerseys—until FIFA banned them before the World Cup!"
+},
+{
+"id": "ts-36",
+"clues": [
+"We are nicknamed the 'Atlas Lions' and made history at Qatar 2022 as the first African and Arab nation to reach a FIFA World Cup semifinal.",
+"Along the way, we defeated Belgium, Spain, and Portugal.",
+"We are Morocco's men's national football team."
+],
+"options": ["Tunisia", "Morocco", "Algeria", "Egypt"],
+"answerIndex": 1,
+"funFact": "Morocco conceded only one goal across their first five matches at the 2022 World Cup—and even that was an own goal!"
+},
+{
+"id": "ts-37",
+"clues": [
+"Located in Cardiff, Wales, I was the first stadium in the UK to feature a fully retractable roof.",
+"Opened in 1999 as the Millennium Stadium, I sit right in the heart of the Welsh capital.",
+"I am the home of the Welsh national rugby union team."
+],
+"options": ["Principality Stadium", "Murrayfield", "Aviva Stadium", "Swansea.com Stadium"],
+"answerIndex": 0,
+"funFact": "It takes approximately 20 minutes to fully open or close the Principality Stadium's retractable roof."
+},
+{
+"id": "ts-38",
+"clues": [
+"Located in Nairobi, Kenya, I am a 60,000-seat multi-purpose stadium built in 1987 for the All-Africa Games.",
+"My name in Swahili means 'National Sports Center'.",
+"I am Kenya's premier athletics and football stadium."
+],
+"options": ["Nyayo National Stadium", "Moi International Sports Centre (Kasarani)", "Benjamin Mkapa Stadium", "Mandela National Stadium"],
+"answerIndex": 1,
+"funFact": "Kasarani hosted the 2017 World U18 Athletics Championships and the 2021 World U20 Athletics Championships."
+},
+{
+"id": "ts-39",
+"clues": [
+"We are nicknamed 'The Pharaohs' and hold the all-time record with seven Africa Cup of Nations titles.",
+"Despite our continental dominance, we have only qualified for three FIFA World Cups (1934, 1990, and 2018).",
+"We are Egypt's men's national football team."
+],
+"options": ["Egypt", "Sudan", "Libya", "Algeria"],
+"answerIndex": 0,
+"funFact": "Egypt won three consecutive Africa Cup of Nations titles in 2006, 2008, and 2010—an unmatched feat in African football."
+},
+{
+"id": "ts-40",
+"clues": [
+"Located in Johannesburg, South Africa, my exterior design was inspired by a traditional African calabash pot.",
+"With 94,736 seats, I am the largest stadium in Africa and hosted both the opening match and final of the 2010 FIFA World Cup.",
+"I am known as Soccer City or FNB Stadium."
+],
+"options": ["Ellis Park", "FNB Stadium (Soccer City)", "Cape Town Stadium", "Moses Mabhida Stadium"],
+"answerIndex": 1,
+"funFact": "Nelson Mandela made his first major speech in Johannesburg after his release from prison at FNB Stadium in 1990—and made his final public appearance there at the 2010 World Cup Final."
+},
+{
+"id": "ts-41",
+"clues": [
+"We are nicknamed 'The Three Lions' after the heraldic crest on our white jerseys.",
+"Our men's team won the 1966 World Cup, while our 'Lionesses' women's team won Euro 2022 at Wembley.",
+"We are England's national football teams."
+],
+"options": ["Scotland", "England", "Wales", "Northern Ireland"],
+"answerIndex": 1,
+"funFact": "England and Scotland played the world's very first official international football match in Glasgow in November 1872—which ended 0–0!"
+},
+{
+"id": "ts-42",
+"clues": [
+"Located in Pasadena, California, I am a National Historic Landmark famous for hosting New Year's Day college football games.",
+"I hosted both the 1994 Men's World Cup Final and the 1999 Women's World Cup Final.",
+"My name is shared with a flower."
+],
+"options": ["Rose Bowl", "LA Memorial Coliseum", "SoFi Stadium", "Cotton Bowl"],
+"answerIndex": 0,
+"funFact": "Brandi Chastain's iconic penalty kick celebration after winning the 1999 Women's World Cup Final took place on the Rose Bowl pitch."
+},
+{
+"id": "ts-43",
+"clues": [
+"We are nicknamed 'The Matildas' after Australia's famous bush ballad 'Waltzing Matilda'.",
+"We co-hosted the 2023 FIFA Women's World Cup, reaching the semifinals and drawing massive TV ratings across Australia.",
+"We are Australia's women's national football team."
+],
+"options": ["The Ferns", "The Matildas", "The Opals", "The Diamonds"],
+"answerIndex": 1,
+"funFact": "The Matildas' 2023 World Cup semifinal against England became the most-watched television program in Australian ratings history."
+},
+{
+"id": "ts-44",
+"clues": [
+"Located in Ahmedabad, India, I have a seating capacity of 132,000, making me the largest cricket stadium in the world.",
+"I hosted the 2023 ICC Men's Cricket World Cup Final.",
+"Formerly known as Motera Stadium, I was renamed in 2021."
+],
+"options": ["Narendra Modi Stadium", "Eden Gardens", "Melbourne Cricket Ground", "Perth Stadium"],
+"answerIndex": 0,
+"funFact": "Narendra Modi Stadium features 11 center pitches made from both red and black soil."
+},
+{
+"id": "ts-45",
+"clues": [
+"We are nicknamed 'The Red Devils' (Les Diables Rouges) and held FIFA's #1 world ranking for over three consecutive years (2018–2022).",
+"Our 'Golden Generation' featured Kevin De Bruyne, Eden Hazard, Romelu Lukaku, and Thibaut Courtois.",
+"We are Belgium's men's national football team."
+],
+"options": ["Switzerland", "Belgium", "Austria", "Denmark"],
+"answerIndex": 1,
+"funFact": "Belgium won Olympic football gold on home soil in Antwerp in 1920."
+},
+{
+"id": "ts-46",
+"clues": [
+"Located in Glasgow, Scotland, I am affectionately known as 'Paradise' by home supporters.",
+"With over 60,000 seats, I am the largest football stadium in Scotland.",
+"I have been the home of Celtic F.C. since 1892."
+],
+"options": ["Ibrox Stadium", "Celtic Park", "Hampden Park", "Murrayfield"],
+"answerIndex": 1,
+"funFact": "Celtic Park's record attendance was 83,500 for an Old Firm derby against Rangers in 1938."
+},
+{
+"id": "ts-47",
+"clues": [
+"We are nicknamed 'Los Cafeteros' (The Coffee Growers) and wear bright yellow jerseys.",
+"James Rodríguez won the Golden Boot for us at the 2014 World Cup in Brazil, and we won the 2001 Copa América.",
+"We are Colombia's men's national football team."
+],
+"options": ["Venezuela", "Colombia", "Peru", "Costa Rica"],
+"answerIndex": 1,
+"funFact": "Legendary Colombian goalkeeper René Higuita famously invented the 'Scorpion Kick' save at Wembley Stadium in 1995!"
+},
+{
+"id": "ts-48",
+"clues": [
+"Located in London, England, I am the only tennis Grand Slam tournament still played on natural grass courts.",
+"Players must follow a strict all-white dress code, and spectators eat strawberries and cream.",
+"My main show court is simply called Centre Court."
+],
+"options": ["Roland Garros", "Wimbledon (All England Club)", "Flushing Meadows", "Rod Laver Arena"],
+"answerIndex": 1,
+"funFact": "Wimbledon's grass is kept trimmed to an exact height of 8 millimeters during the championships, and a Harris hawk named Rufus patrols the skies to keep pigeons away!"
+},
+{
+"id": "ts-49",
+"clues": [
+"We are nicknamed 'The Boys in Green' and reached the quarterfinals of the 1990 FIFA World Cup under Jack Charlton.",
+"Ray Houghton's famous goal gave us a historic 1–0 victory over Italy at Giants Stadium in the 1994 World Cup.",
+"We play our home matches at Dublin's Aviva Stadium."
+],
+"options": ["Northern Ireland", "Republic of Ireland", "Scotland", "Wales"],
+"answerIndex": 1,
+"funFact": "Republic of Ireland fans were awarded the Medal of the City of Paris for their joyful, friendly behavior during Euro 2016."
+},
+{
+"id": "ts-50",
+"clues": [
+"Located in Rio de Janeiro, Brazil, I am a 19-meter-wide straight street flanked by grandstands designed by Oscar Niemeyer.",
+"Instead of football or track, I host the world's most famous annual Samba school parade competition during Carnival.",
+"I also hosted archery and marathon finishes during the 2016 Summer Olympics."
+],
+"options": ["Sambadrome Marquês de Sapucaí", "Copacabana Arena", "Maracanãzinho", "Engenhão"],
+"answerIndex": 0,
+"funFact": "During Rio Carnival, over 90,000 spectators pack the Sambadrome overnight to watch competing samba schools dance down the 700-meter avenue."
+}
+]
+}
+]
