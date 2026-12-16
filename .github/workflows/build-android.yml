@@ -22,26 +22,37 @@ jobs:
           npm install
           npm run build
           npx cap sync android
-      - name: Decode Signing Keystore
+      - name: Generate Release Keystore
         env:
-          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
         run: |
-          echo "$KEYSTORE_BASE64" | base64 -d > android/app/cluebite-release.keystore
+          keytool -genkeypair -v \
+            -storetype PKCS12 \
+            -keystore android/app/cluebite-release.keystore \
+            -alias "$KEY_ALIAS" \
+            -keyalg RSA \
+            -keysize 2048 \
+            -validity 10000 \
+            -storepass "$KEYSTORE_PASSWORD" \
+            -keypass "$KEYSTORE_PASSWORD" \
+            -dname "CN=ClueBite, OU=Game, O=ClueBite, L=Dublin, ST=Dublin, C=IE"
       - name: Build Signed Android App Bundle
         working-directory: android
         env:
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
-          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
           chmod +x gradlew
           ./gradlew bundleRelease \
             -Pandroid.injected.signing.store.file="$PWD/app/cluebite-release.keystore" \
             -Pandroid.injected.signing.store.password="$KEYSTORE_PASSWORD" \
             -Pandroid.injected.signing.key.alias="$KEY_ALIAS" \
-            -Pandroid.injected.signing.key.password="$KEY_PASSWORD"
-      - name: Upload Signed AAB Artifact
+            -Pandroid.injected.signing.key.password="$KEYSTORE_PASSWORD"
+      - name: Upload Signed AAB and Keystore Backup
         uses: actions/upload-artifact@v4
         with:
-          name: cluebite-signed-release-aab
-          path: android/app/build/outputs/bundle/release/*.aab
+          name: cluebite-signed-release
+          path: |
+            android/app/build/outputs/bundle/release/*.aab
+            android/app/cluebite-release.keystore
