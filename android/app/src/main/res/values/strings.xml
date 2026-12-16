@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ClueBite</string>
+    <string name="title_activity_main">ClueBite</string>
+    <string name="package_name">com.cluebite.game</string>
+    <string name="custom_url_scheme">com.cluebite.game</string>
+</resources>

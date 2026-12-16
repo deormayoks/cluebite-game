@@ -37,7 +37,6 @@ const STARTERS = {
 const PILLARS = ["Universal & Kid-Friendly", "Pop Culture & Entertainment", "Sports & Champions", "History, Science & Life"];
 const TAGS = ["Family & Kids", "All Ages", "Challenge"];
 // ---------- Lightweight manifest: the lobby renders from this alone ----------
-const ROUND = 5; // cards per solo or multiplayer match
 const PILLAR_FILES = ["pillar1_universal.json", "pillar2_popculture.json", "pillar3_sports.json", "pillar4_history.json"];
 // id:title:pillar:ageTag:icon
 const DECK_MANIFEST = `wildlife:Wildlife & Amazing Animals:0:0:paw
@@ -220,6 +219,7 @@ export default function App() {
   const [profile, setProfile] = useState(START);
   const [loaded, setLoaded] = useState(false);
   const [mode, setMode] = useState("solo");
+  const [roundLen, setRoundLen] = useState(5);
   const [limit, setLimit] = useState(15);
   const [count, setCount] = useState(2);
   const [hub, setHub] = useState("quick");
@@ -356,7 +356,7 @@ export default function App() {
     const lim = mode === "blitz" ? 0 : limit;
     const versus = mode === "versus";
     setCopied(""); setLobby(null);
-    setG({ mode, deck, online: !!rivals, limit: lim, queue: mode === "blitz" ? prep(deck, seen.current[deck.id]) : prep(deck, seen.current[deck.id]).slice(0, ROUND), idx: 0, players, turn: 0, clue: 0, out: [], results: [], saved: false, used50: false,
+    setG({ mode, deck, online: !!rivals, limit: lim, queue: mode === "blitz" ? prep(deck, seen.current[deck.id]) : prep(deck, seen.current[deck.id]).slice(0, roundLen), idx: 0, players, turn: 0, clue: 0, out: [], results: [], saved: false, used50: false,
       time: mode === "blitz" ? 60 : lim, phase: versus ? "pass" : "play", banner: versus ? (rivals ? "You start" : "Player 1, you start") : "" });
   }
   function pick(deck) {
@@ -498,11 +498,17 @@ export default function App() {
           </div>
         )}
         {mode === "blitz" ? <p className="text-base text-indigo-200">60 seconds, +3s for each correct answer.</p> : (
-          <div>
-            <button onClick={() => setLimit(limit ? 0 : 15)} className="mb-2 flex items-center gap-2 font-bold" aria-pressed={!!limit}>
-              <Timer size={18} />Timed mode: {limit ? "on" : "off"}
-            </button>
-            <div className="flex gap-2">{[5, 10, 15, 30, 0].map((s) => <button key={s} onClick={() => setLimit(s)} className={chip(limit === s)}>{s ? `${s}s` : "Off"}</button>)}</div>
+          <div className="space-y-3">
+            <div>
+              <p className="mb-2 font-bold">Cards per round</p>
+              <div className="flex gap-2">{[5, 10].map((n) => <button key={n} onClick={() => setRoundLen(n)} aria-pressed={roundLen === n} className={chip(roundLen === n)}>{n} cards</button>)}</div>
+            </div>
+            <div>
+              <button onClick={() => setLimit(limit ? 0 : 15)} className="mb-2 flex items-center gap-2 font-bold" aria-pressed={!!limit}>
+                <Timer size={18} />Timed mode: {limit ? "on" : "off"}
+              </button>
+              <div className="flex gap-2">{[5, 10, 15, 30, 0].map((s) => <button key={s} onClick={() => setLimit(s)} className={chip(limit === s)}>{s ? `${s}s` : "Off"}</button>)}</div>
+            </div>
           </div>
         )}
         <div className="flex gap-2 overflow-x-auto pb-1" aria-label="Pillars">
